@@ -138,4 +138,44 @@ When something cooked goes in, put a strip of masking tape on the lid with the d
 - **A fridge packed to the back.** Air needs room to move.
 - **Bins before measuring.** They either do not fit, or they waste the height of the shelf.
 
+## The 30-minute fridge reset checklist
+
+Screenshot it and tick it off as you go.
+
+**Before you start**
+
+- Cool bag and ice pack ready for the perishables
+- Bin bag, food-waste caddy, cloth, masking tape and a marker out
+- A thermometer ready for the middle shelf
+
+**Minutes 0–10: empty and judge, one shelf at a time**
+
+- Anything past its date binned
+- Every opened jar checked against the "use within" line
+- Food that needs eating soon moved to the eat-first bin
+- Every lid in the door checked
+
+**Minutes 10–20: clean**
+
+- Shelves wiped with warm soapy water or bicarbonate of soda
+- Glass shelves at room temperature before any hot water
+- Folds of the door seal cleaned
+- Everything dried
+
+**Minutes 20–30: back by zone**
+
+- Leftovers and ready-to-eat food on the top shelves
+- Dairy and eggs in the middle
+- Raw meat and fish sealed, on the bottom shelf
+- Leafy veg in the high-humidity drawer, fruit in the low one
+- Condiments, butter and juice in the door, but not milk
+- Eat-first bin at eye level
+- The back vent clear, and gaps left for air
+
+**Afterwards**
+
+- Thermometer below 5°C (40°F) the next morning
+- Ice box defrosted if the frost is past 5 mm
+- Every leftover dated on masking tape from now on
+
 The fridge is one of the quickest wins in [a January home reset](/post/january-home-reset/). If the rest of the kitchen is short on space too, [small kitchen organization ideas](/post/small-kitchen-organization-ideas/) covers cupboards and counters, and [a rental kitchen makeover](/post/rental-kitchen-makeover/) covers the changes you can take with you.

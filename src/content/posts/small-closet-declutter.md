@@ -128,4 +128,42 @@ Turn every hanger the same way, hooks facing the back wall. Then try the reverse
 - **Off-season clothes stored dirty.** That is how moths start.
 - **A rail packed to the end.** Clothes crease, and the back half stops being worn.
 
+## The small closet reset checklist
+
+Screenshot it and work through one session at a time.
+
+**Before you start**
+
+- Rail length measured
+- Inside depth and the drop under the shelf measured
+- Three bags labelled donate, sell and recycle, plus one box
+
+**Session one: everything off the rail**
+
+- Every item out and laid on the bed
+- Each item put through the five keep-or-go questions
+- Unsure items taped into the maybe box, dated three months ahead
+- Donate and recycle bags in the car or by the door the same day
+
+**Session two: the seasons**
+
+- Off-season clothes washed first
+- Stored under the bed, on the top shelf or in a suitcase
+- Down coats in breathable bags, not vacuum bags
+
+**Session three: rehang**
+
+- Grouped by type, then by colour
+- Long items at one end, short at the other
+- Drawers or a shoe rack under the short end
+- Knitwear folded, no more than four high
+- Matching slim hangers, all facing the back wall
+- A hand's width of slack left on the rail
+
+**Keeping it**
+
+- A donate bag living in the closet
+- One in, one out
+- The reverse-hanger check in three months' time
+
 If there is no closet at all, [a bedroom with no closet](/post/bedroom-with-no-closet/) covers where the clothes actually go. And if this is part of a bigger clear-out, [the January home reset](/post/january-home-reset/) puts it in order with the rest of the house.
