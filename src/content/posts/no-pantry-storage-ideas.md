@@ -4,7 +4,7 @@ description: "How to give a kitchen pantry function without a pantry — one tal
 category: kitchen
 tags: ["kitchen storage", "pantry organization", "small kitchen", "kitchen organization", "organization"]
 publishDate: 2026-11-02
-updatedDate: 2026-11-02
+updatedDate: 2026-11-22
 heroImage: "photo-1556909172-54557c7e4fb7"
 pinImage: "photo-1556909114-f6e7ad7d3136"
 featured: false
@@ -57,6 +57,25 @@ Now pick **one cupboard** and give it the pantry job. Move whatever is in there 
 **Just outside the kitchen.** A hallway cupboard or an under-stairs space works for sealed backups: tins, bottled water, kitchen paper. Keep it cool, dry, and away from heat sources and cleaning chemicals. Everything used weekly stays in the kitchen.
 
 <!-- [ADD YOUR PHOTO: all your dry food out on the table, grouped] {file: photo-1} -->
+
+## Where everything actually goes
+
+A quick map for a kitchen with no pantry, item by item:
+
+| Item | Where it goes | Why |
+|---|---|---|
+| Pasta, rice, cereal, oats | The pantry cupboard, eye level | Used most days |
+| Tins and jars | The pantry cupboard, lowest shelf | Heavy, and safer low |
+| Baking supplies | One lidded bin in the pantry cupboard | Used together, and not often |
+| Spices | A door rack or a drawer near the hob | Within reach while cooking |
+| Oils and vinegar | A cupboard beside the hob, not above it | Heat and light spoil oil |
+| Snacks | A low bin at the front | Grab-and-go, and children can reach them |
+| Bread | A bread bin on the worktop or the trolley top | Used daily |
+| Potatoes and onions | A ventilated basket in the coolest dark spot, kept apart | Onions make potatoes sprout sooner |
+| Foil, cling film, baking paper | A rack inside a cupboard door | Flat and light |
+| Bulk backups | The top of the wall units, or a hall cupboard | Reached for monthly |
+
+The pattern is simple: daily things at eye level near where you use them, heavy things low, and backups as far away as you can bear.
 
 ## Making the one cupboard work
 

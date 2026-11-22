@@ -1,10 +1,10 @@
 ---
-title: "The January Home Reset That Isn't Just Decluttering"
-description: "What to do with a room once the decorations come down — in an order that leaves the house better in February, not just emptier."
+title: "The January Home Reset: A 7-Day Plan, 20 Minutes a Day"
+description: "A seven-day January home reset in 20-minute sessions: decorations down, December's leftovers out, warmth back in, and one storage problem fixed for good."
 category: seasonal
 tags: ["january", "decluttering", "organization", "seasonal decorating", "winter"]
-publishDate: 2026-12-27
-updatedDate: 2026-12-27
+publishDate: 2026-11-28
+updatedDate: 2026-11-28
 heroImage: "photo-1616486338812-3dadae4b4ace"
 pinImage: "photo-1519710164239-da123dc03ef4"
 featured: false
@@ -13,6 +13,7 @@ keyTakeaways:
   - "Deal with what the holidays added before starting on what was already there."
   - "A bare January room needs warmth putting back, not just things taken away."
   - "Fix one storage failure properly rather than tidying the whole house once."
+  - "Twenty minutes a day for a week gets further than one exhausting weekend."
 faqs:
   - q: "Where do you start decluttering in January?"
     a: "With what December added, not with the whole house. Packaging, duplicated gifts, things that replaced older versions, and the decorations themselves. Clearing the seasonal layer first tells you what the room actually looks like before you make decisions about anything permanent."
@@ -22,6 +23,8 @@ faqs:
     a: "Because six weeks of lights, greenery and texture come out in a single afternoon and nothing replaces them. A room stripped back to its ordinary state in the darkest month reads as bare. The fix is to put some warmth back rather than to accept the emptiness as normal."
   - q: "What should you do after taking the decorations down?"
     a: "Clean the surfaces they occupied, then put back fewer things than were there in November. Add warmth that is not seasonal — a lamp, a throw, a plant, dried stems — so the room reads as winter rather than as a space waiting for next Christmas."
+  - q: "How long does a January home reset take?"
+    a: "About a week at twenty minutes a day for a small home, longer if taking the decorations down runs over. Short, fixed sessions work better than one long weekend: each day has one job, it gets finished, and the house never ends up with every cupboard open at once."
   - q: "How do you keep a January reset from undoing itself?"
     a: "Fix one storage failure properly instead of tidying everywhere. Pick the spot that annoys you most, work out why things land there, and solve that. A single system that holds beats a whole-house tidy that reverses within a month."
 ---
@@ -83,7 +86,7 @@ A room stripped to its ordinary state in the darkest month reads as bare. It nee
 
 The surfaces are clear and clean, which is the one moment in the year when it is easy to be honest about what was on them.
 
-Put back noticeably less than was there in November. Whatever you leave in the box for a fortnight and do not miss can usually go. If the stripped-back room turns out to suit you, [a Japandi living room](/post/japandi-living-room-ideas/) is that instinct made deliberate.
+Put back noticeably less than was there in November. Whatever you leave in the box for a fortnight and do not miss can usually go. If the stripped-back room turns out to suit you, [a minimalist living room](/post/minimalist-living-room-guide/) is that instinct made deliberate, without losing the warmth.
 
 ## 6. Fix exactly one storage failure
 
@@ -106,6 +109,39 @@ Depending on where yours is: [narrow hallway decor ideas](/post/narrow-hallway-d
 **Do not strip the room and leave it bare.** That is how January gets its reputation.
 
 <!-- [ADD YOUR PHOTO: the same room once the warmth is back] {file: photo-2} -->
+
+## The seven-day version
+
+The same order, split into twenty-minute sessions. Set a timer, do the day's job, and stop when it rings. In a small home most days finish early; taking the decorations down is the one that may run over.
+
+| Day | The job | Done when |
+|---|---|---|
+| 1 | Decorations down and packed, one room per session | Every box labelled by room |
+| 2 | Clear what December added | Packaging out, duplicates and unwanted gifts bagged |
+| 3 | The fridge and food cupboard | Opened jars checked, leftovers gone, shelves wiped |
+| 4 | Clean what was underneath | Sills, mantel and the floor where the tree stood |
+| 5 | One wardrobe rail | Party clothes washed and put away, nothing on the chair |
+| 6 | Put warmth back, and fewer things | A lamp, a throw, something green; surfaces half as full |
+| 7 | Fix one storage failure | The spot that annoys you most has a home that works |
+
+Day 3 and day 5 are the additions to the six steps above. The fridge is where December lingers longest: opened sauces, cheese ends and leftovers that went in on the 27th. One wardrobe rail is enough to stop party clothes sitting on a chair until February. Neither needs the whole house.
+
+## The checklist
+
+Copy it, or screenshot it and tick it off on your phone.
+
+- Decorations down, packed by room, lights wound flat
+- Packaging recycled
+- Duplicates and unwanted gifts bagged for donation
+- Fridge: opened jars checked against their "use within" dates
+- Fridge: shelves and door seal wiped
+- Surfaces cleaned where decorations stood
+- Floor cleaned where the tree stood
+- Party clothes washed and put away
+- One lamp on in the evening instead of the ceiling light
+- One throw, one plant or dried stems out
+- Fewer objects back on each surface than came off
+- One storage failure fixed properly
 
 ## The order, short
 
