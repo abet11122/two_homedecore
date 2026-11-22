@@ -6,7 +6,7 @@ tags: ["bathroom", "spa bathroom", "styling", "small spaces", "renter-friendly"]
 publishDate: 2026-11-17
 updatedDate: 2026-11-17
 heroImage: "photo-1552321554-5fefe8c9ef14"
-pinImage: "photo-1584622650111-993a426fbf0a"
+pinImage: "photo-1552321554-5fefe8c9ef14"
 featured: false
 keyTakeaways:
   - "An empty counter does more for the feeling than any product you can buy."

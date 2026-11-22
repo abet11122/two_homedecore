@@ -5,8 +5,9 @@ category: bathroom
 tags: ["bathroom storage", "bathroom organization", "small bathroom", "over toilet storage", "small spaces"]
 publishDate: 2026-10-18
 updatedDate: 2026-10-24
-heroImage: "photo-1552321554-5fefe8c9ef14"
-pinImage: "photo-1584622650111-993a426fbf0a"
+heroImage: "photo-1668910225088-1982e77f74b6"
+heroImageAlt: "A small white bathroom with a two-tier wood and metal shelf mounted on the wall above the toilet."
+pinImage: "photo-1668910225088-1982e77f74b6"
 featured: false
 keyTakeaways:
   - "Measure the clear wall width, the height above the cistern lid, and how far your head travels when you stand."

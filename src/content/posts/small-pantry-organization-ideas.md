@@ -5,8 +5,9 @@ category: kitchen
 tags: ["pantry organization", "kitchen organization", "small kitchen", "storage", "organization"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
-heroImage: "photo-1556909114-f6e7ad7d3136"
-pinImage: "photo-1556909172-54557c7e4fb7"
+heroImage: "photo-1590311825160-a6263b093200"
+heroImageAlt: "An open pantry cupboard with jars and baskets on its shelves and a spice rack fixed to the inside of the door."
+pinImage: "photo-1590311825160-a6263b093200"
 featured: false
 keyTakeaways:
   - "Measure each shelf's usable width, depth, and height before choosing a riser, bin, or turntable."

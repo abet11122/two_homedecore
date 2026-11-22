@@ -5,8 +5,9 @@ category: bathroom
 tags: ["bathroom organization", "under sink storage", "bathroom storage", "small bathroom", "organization"]
 publishDate: 2026-10-25
 updatedDate: 2026-10-25
-heroImage: "photo-1552321554-5fefe8c9ef14"
-pinImage: "photo-1584622650111-993a426fbf0a"
+heroImage: "photo-1774578342098-66adff9c1fe1"
+heroImageAlt: "A grey shaker vanity with a bank of drawers and cupboards beneath two sinks and oval mirrors."
+pinImage: "photo-1774578342098-66adff9c1fe1"
 featured: false
 keyTakeaways:
   - "Map the trap, supply lines, shutoff valves, door hinges, and cabinet lip before choosing storage."

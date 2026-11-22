@@ -5,8 +5,9 @@ category: small-spaces
 tags: ["small apartment", "organization", "storage", "small spaces", "decluttering"]
 publishDate: 2026-09-13
 updatedDate: 2026-11-13
-heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "photo-1789381565381-7e7cad6faf1d"
+heroImageAlt: "A wall of flush white built-in cupboards with a small house-shaped open niche."
+pinImage: "photo-1789381565381-7e7cad6faf1d"
 featured: false
 keyTakeaways:
   - "Start at the front door, where clutter enters: hooks, one place for keys, one for post, a fixed number of shoes."

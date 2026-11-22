@@ -5,8 +5,9 @@ category: bedroom
 tags: ["small bedrooms", "storage", "bedroom organization", "small spaces", "decluttering"]
 publishDate: 2026-09-13
 updatedDate: 2026-10-24
-heroImage: "photo-1616486338812-3dadae4b4ace"
-pinImage: "photo-1540518614846-7eded433c457"
+heroImage: "photo-1784651859318-d9300849bf34"
+heroImageAlt: "A bedroom with a floor-to-ceiling light oak wardrobe wall beside the bed and a pendant light."
+pinImage: "photo-1784651859318-d9300849bf34"
 featured: false
 keyTakeaways:
   - "Keep about 60 cm (24 in) beside the bed and 90 cm in front of a wardrobe or chest of drawers."

@@ -5,8 +5,9 @@ category: seasonal
 tags: ["christmas decor", "entryway decor", "seasonal decorating", "holiday decor", "home styling"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
-heroImage: "photo-1512389142860-9c449e58a543"
-pinImage: "photo-1543589077-47d81606c1bf"
+heroImage: "photo-1767464951008-035d0a6effb7"
+heroImageAlt: "A frosted pine wreath with pine cones and ornaments hung on an old dark wooden front door."
+pinImage: "photo-1767464951008-035d0a6effb7"
 featured: false
 keyTakeaways:
   - "Size the front-door wreath to about a third to half the door's width — usually 50–60 cm."

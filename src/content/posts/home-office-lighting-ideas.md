@@ -5,8 +5,9 @@ category: home-office
 tags: ["home office", "lighting", "small spaces", "measuring", "styling"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
-heroImage: "photo-1591382696684-38c427c7547a"
-pinImage: "photo-1550581190-9c1c48d21d6c"
+heroImage: "photo-1526040652367-ac003a0475fe"
+heroImageAlt: "A white desk with a laptop lit by a black adjustable task lamp angled against the wall."
+pinImage: "photo-1526040652367-ac003a0475fe"
 featured: false
 keyTakeaways:
   - "Put the window to one side of the desk — never behind the screen or behind you."

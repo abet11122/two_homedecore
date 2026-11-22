@@ -6,7 +6,7 @@ tags: ["first apartment", "renter-friendly", "budget decor", "small apartments",
 publishDate: 2026-11-05
 updatedDate: 2026-11-05
 heroImage: "photo-1665249934445-1de680641f50"
-pinImage: "photo-1502672023488-70e25813eb80"
+pinImage: "photo-1665249934445-1de680641f50"
 featured: false
 keyTakeaways:
   - "Buy in order of what the day needs: sleep, wash, eat, sit, store."

@@ -5,8 +5,9 @@ category: living-room
 tags: ["rugs", "measuring", "living room", "styling", "small spaces"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "photo-1617103996702-96ff29b1c467"
+heroImageAlt: "A bright living room with a large red patterned rug under the sofa, armchairs and round coffee table."
+pinImage: "photo-1617103996702-96ff29b1c467"
 featured: false
 keyTakeaways:
   - "In a living room, at least the front legs of every seat should sit on the rug."

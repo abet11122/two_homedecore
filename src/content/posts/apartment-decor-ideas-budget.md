@@ -5,8 +5,9 @@ category: "renter"
 tags: ["renter-friendly", "budget", "apartment", "lighting", "textiles"]
 publishDate: 2026-08-29
 updatedDate: 2026-11-13
-heroImage: "photo-1665249934445-1de680641f50"
-pinImage: "photo-1650137938625-11576502aecd"
+heroImage: "photo-1617201929478-8eedff7508f9"
+heroImageAlt: "Wall-mounted wooden shelves lined with plants and framed prints above a mid-century sideboard and armchair."
+pinImage: "photo-1617201929478-8eedff7508f9"
 featured: false
 affiliateDisclosure: false
 keyTakeaways:

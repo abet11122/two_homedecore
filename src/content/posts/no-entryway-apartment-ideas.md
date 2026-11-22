@@ -5,8 +5,9 @@ category: entryway
 tags: ["entryway", "small apartments", "renter-friendly", "furniture layout", "organization"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
-heroImage: "photo-1502672023488-70e25813eb80"
-pinImage: "photo-1519710164239-da123dc03ef4"
+heroImage: "photo-1774271694598-4619fb174764"
+heroImageAlt: "A drop zone made from an oak clothes rail and shelf over a low dresser, with coats, a tote bag and a framed print."
+pinImage: "photo-1774271694598-4619fb174764"
 featured: false
 keyTakeaways:
   - "You need about one square metre next to the door, not a hall."

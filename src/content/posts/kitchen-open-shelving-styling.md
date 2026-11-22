@@ -4,8 +4,9 @@ description: "Open kitchen shelves can be beautiful and functional. The styling 
 category: "kitchen"
 tags: ["kitchen", "open-shelving", "organization", "design", "styling"]
 publishDate: 2026-08-05
-heroImage: "photo-1484154218962-a197022b5858"
-pinImage: "photo-1560185007-cde436f6a4d0"
+heroImage: "photo-1556910602-38f53e68e15d"
+heroImageAlt: "Three open wooden shelves on black brackets holding pans, blue bowls and small plants above a kitchen counter."
+pinImage: "photo-1556910602-38f53e68e15d"
 featured: false
 affiliateDisclosure: false
 faqs:

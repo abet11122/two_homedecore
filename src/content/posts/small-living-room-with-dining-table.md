@@ -5,8 +5,9 @@ category: small-spaces
 tags: ["living room", "dining", "furniture layout", "small spaces", "measuring"]
 publishDate: 2026-11-26
 updatedDate: 2026-11-26
-heroImage: "photo-1502672023488-70e25813eb80"
-pinImage: "photo-1618221195710-dd6b41faaea6"
+heroImage: "photo-1750639258780-6883beec9efd"
+heroImageAlt: "A small round white dining table with black chairs set just in front of the sofa and armchair in a living room."
+pinImage: "photo-1750639258780-6883beec9efd"
 featured: false
 keyTakeaways:
   - "A dining chair needs 60 cm behind it to push back and stand — that is the governing number."

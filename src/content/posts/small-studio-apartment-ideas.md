@@ -5,8 +5,9 @@ category: small-spaces
 tags: ["studio apartment", "small spaces", "apartment living", "small apartment", "organization"]
 publishDate: 2026-10-25
 updatedDate: 2026-11-13
-heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "photo-1702014862053-946a122b920d"
+heroImageAlt: "A studio apartment with the bed behind slatted partitions, a small dining table and a galley kitchen."
+pinImage: "photo-1702014862053-946a122b920d"
 featured: false
 keyTakeaways:
   - "Choose the bed first — it's the biggest object in the room — then plan everything around it."

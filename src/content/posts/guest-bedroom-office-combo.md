@@ -6,7 +6,7 @@ tags: ["home office", "guest room", "small spaces", "furniture layout", "storage
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
 heroImage: "photo-1591382696684-38c427c7547a"
-pinImage: "photo-1595526114035-0d45ed16cfbf"
+pinImage: "photo-1591382696684-38c427c7547a"
 featured: false
 keyTakeaways:
   - "The room is an office roughly 350 days a year and a bedroom for about 15 — design for the 350."

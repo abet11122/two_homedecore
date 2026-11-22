@@ -6,7 +6,7 @@ tags: ["outdoor", "balcony", "small spaces", "privacy", "renter-friendly"]
 publishDate: 2026-08-25
 updatedDate: 2026-11-13
 heroImage: "photo-1486484290742-0ce4eb743a34"
-pinImage: "photo-1708223578831-5c737a3074ab"
+pinImage: "photo-1486484290742-0ce4eb743a34"
 featured: false
 affiliateDisclosure: false
 keyTakeaways:

@@ -6,7 +6,7 @@ tags: ["bathroom", "paint colors", "small spaces", "styling", "renter-friendly"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12
 heroImage: "photo-1763485956235-0f9a1217f58c"
-pinImage: "photo-1552321554-5fefe8c9ef14"
+pinImage: "photo-1763485956235-0f9a1217f58c"
 featured: false
 keyTakeaways:
   - "Use a paint formulated for bathrooms — ordinary matt emulsion fails in steam."

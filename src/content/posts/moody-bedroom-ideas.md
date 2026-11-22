@@ -5,8 +5,9 @@ category: bedroom
 tags: ["moody decor", "bedroom decor", "paint colors", "lighting", "small bedrooms"]
 publishDate: 2026-11-24
 updatedDate: 2026-11-24
-heroImage: "photo-1615874959474-d609969a20ed"
-pinImage: "photo-1499916078039-922301b0eb9b"
+heroImage: "photo-1552858725-2758b5fb1286"
+heroImageAlt: "A dark bedroom lit only by a small bedside lamp glowing over rumpled bedding."
+pinImage: "photo-1552858725-2758b5fb1286"
 featured: false
 keyTakeaways:
   - "A dark bedroom needs more light sources than a pale one, not fewer."

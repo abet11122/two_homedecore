@@ -5,8 +5,9 @@ category: bathroom
 tags: ["bathroom", "lighting", "small spaces", "renter-friendly", "styling"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12
-heroImage: "photo-1552321554-5fefe8c9ef14"
-pinImage: "photo-1584622650111-993a426fbf0a"
+heroImage: "photo-1595514535141-0b20e6615700"
+heroImageAlt: "A floating white vanity with a vessel sink under a round backlit mirror on a pale green wall."
+pinImage: "photo-1595514535141-0b20e6615700"
 featured: false
 keyTakeaways:
   - "Bathroom wiring is regulated and the rules differ by country — fixed fittings are an electrician's job."

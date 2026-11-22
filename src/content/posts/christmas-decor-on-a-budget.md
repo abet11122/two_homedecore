@@ -5,8 +5,9 @@ category: seasonal
 tags: ["christmas decor", "budget decor", "seasonal decorating", "diy", "small spaces"]
 publishDate: 2026-11-10
 updatedDate: 2026-11-10
-heroImage: "photo-1512389142860-9c449e58a543"
-pinImage: "photo-1543589077-47d81606c1bf"
+heroImage: "photo-1544277879-42659615e478"
+heroImageAlt: "A handmade garland of paper tags spelling Merry, strung on twine beside pine branches and red berries."
+pinImage: "photo-1544277879-42659615e478"
 featured: false
 keyTakeaways:
   - "Lights are the one thing worth buying properly — everything else can be improvised."

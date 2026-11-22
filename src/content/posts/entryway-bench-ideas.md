@@ -6,7 +6,7 @@ tags: ["entryway storage", "entryway", "furniture layout", "measuring", "small s
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
 heroImage: "photo-1777305293159-70adab4ea6ef"
-pinImage: "photo-1777460978703-32d290b8f9e3"
+pinImage: "photo-1777305293159-70adab4ea6ef"
 featured: false
 keyTakeaways:
   - "Seat height 42–48 cm, depth 35–40 cm — the same proportions as a dining chair."

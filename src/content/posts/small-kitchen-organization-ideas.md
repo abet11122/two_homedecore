@@ -6,7 +6,7 @@ tags: ["kitchen organization", "small kitchen", "kitchen storage", "organization
 publishDate: 2026-10-11
 updatedDate: 2026-10-24
 heroImage: "photo-1556909114-f6e7ad7d3136"
-pinImage: "photo-1556909172-54557c7e4fb7"
+pinImage: "photo-1556909114-f6e7ad7d3136"
 featured: false
 keyTakeaways:
   - "Organize by zone — prep, cooking, cleaning, food storage — so everything lives where it's used."

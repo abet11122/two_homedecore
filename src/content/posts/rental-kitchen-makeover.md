@@ -6,7 +6,7 @@ tags: ["rental kitchen", "renter-friendly", "small kitchen", "budget decor", "ki
 publishDate: 2026-11-02
 updatedDate: 2026-11-22
 heroImage: "photo-1600489000022-c2086d79f9d4"
-pinImage: "photo-1484154218962-a197022b5858"
+pinImage: "photo-1600489000022-c2086d79f9d4"
 featured: false
 keyTakeaways:
   - "Photograph everything before you change it, and keep every original fitting in a labelled box."

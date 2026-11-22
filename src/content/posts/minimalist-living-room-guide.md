@@ -6,7 +6,7 @@ tags: ["minimalism", "living rooms", "declutter", "small spaces", "living room s
 publishDate: 2026-08-20
 updatedDate: 2026-11-13
 heroImage: "photo-1616486338812-3dadae4b4ace"
-pinImage: "photo-1519710164239-da123dc03ef4"
+pinImage: "photo-1616486338812-3dadae4b4ace"
 featured: true
 affiliateDisclosure: false
 keyTakeaways:

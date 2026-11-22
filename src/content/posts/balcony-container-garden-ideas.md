@@ -5,8 +5,9 @@ category: outdoor
 tags: ["balcony", "container garden", "plants", "small spaces", "outdoor decor"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05
-heroImage: "photo-1486484290742-0ce4eb743a34"
-pinImage: "photo-1708223578831-5c737a3074ab"
+heroImage: "photo-1674504506201-ea058ee111d4"
+heroImageAlt: "A row of terracotta and glazed pots of flowering plants lined up along a balcony ledge."
+pinImage: "photo-1674504506201-ea058ee111d4"
 featured: false
 keyTakeaways:
   - "Wet compost is heavy — a 40-litre pot can weigh 60 kg or more once watered."

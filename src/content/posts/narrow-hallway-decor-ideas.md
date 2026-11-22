@@ -5,8 +5,9 @@ category: entryway
 tags: ["hallway", "entryway", "small spaces", "lighting", "styling"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-13
-heroImage: "photo-1708223578831-5c737a3074ab"
-pinImage: "photo-1697809462690-57bc1601f665"
+heroImage: "photo-1778731525561-7ff97698d242"
+heroImageAlt: "A narrow grey hallway with white wainscoting and a single lit abstract painting on the end wall."
+pinImage: "photo-1778731525561-7ff97698d242"
 featured: false
 keyTakeaways:
   - "Leave 75–90 cm clear to walk; whatever is left over is what you have to decorate with."

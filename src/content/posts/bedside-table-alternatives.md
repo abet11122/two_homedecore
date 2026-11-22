@@ -6,7 +6,7 @@ tags: ["bedroom storage", "small bedrooms", "bedroom decor", "renter-friendly", 
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
 heroImage: "photo-1550581190-9c1c48d21d6c"
-pinImage: "photo-1584622650111-993a426fbf0a"
+pinImage: "photo-1550581190-9c1c48d21d6c"
 featured: false
 keyTakeaways:
   - "A bedside surface has three jobs: a lamp, a drink, and the things you reach for at night."

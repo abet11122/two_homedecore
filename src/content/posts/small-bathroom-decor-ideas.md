@@ -5,8 +5,9 @@ category: bathroom
 tags: ["small bathroom", "bathroom decor", "bathroom styling", "small spaces", "bathroom lighting"]
 publishDate: 2026-11-08
 updatedDate: 2026-11-13
-heroImage: "photo-1552321554-5fefe8c9ef14"
-pinImage: "photo-1584622650111-993a426fbf0a"
+heroImage: "photo-1618236444666-105ec54b5b69"
+heroImageAlt: "A compact bathroom with an arched wood mirror, trailing pothos, a walnut vanity and blue patterned tiles."
+pinImage: "photo-1618236444666-105ec54b5b69"
 featured: false
 keyTakeaways:
   - "Fix the light before the decor: lights either side of the mirror at face height, 2700–3000K, CRI 90 or above."

@@ -5,8 +5,9 @@ category: kitchen
 tags: ["kitchen decor", "kitchen styling", "countertop decor", "kitchen organization", "home styling"]
 publishDate: 2026-11-08
 updatedDate: 2026-11-13
-heroImage: "photo-1556909114-f6e7ad7d3136"
-pinImage: "photo-1556909172-54557c7e4fb7"
+heroImage: "photo-1745794565783-913db01a89b9"
+heroImageAlt: "A butcher-block counter with a brass bridge tap, a peg shelf of small jars and a tea towel, and fresh tomatoes and herbs."
+pinImage: "photo-1745794565783-913db01a89b9"
 featured: false
 keyTakeaways:
   - "Keep one continuous prep stretch of 60–90 cm completely clear, ideally between the sink and the hob."

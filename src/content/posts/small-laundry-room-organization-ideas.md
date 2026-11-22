@@ -5,8 +5,9 @@ category: small-spaces
 tags: ["laundry room", "organization", "small spaces", "storage", "home organization"]
 publishDate: 2026-09-27
 updatedDate: 2026-10-24
-heroImage: "photo-1558618666-fcd25c85cd64"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "photo-1626806787461-102c1bfaaea1"
+heroImageAlt: "A compact laundry corner with a front-loading washer between cube shelves of wicker baskets and a tall towel ladder."
+pinImage: "photo-1626806787461-102c1bfaaea1"
 featured: false
 keyTakeaways:
   - "Follow one load from dirty to put-away and fix the step where it stalls."

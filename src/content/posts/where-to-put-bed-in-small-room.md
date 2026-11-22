@@ -5,8 +5,9 @@ category: bedroom
 tags: ["furniture layout", "small bedrooms", "bedroom decor", "measuring", "small spaces"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
-heroImage: "photo-1615874959474-d609969a20ed"
-pinImage: "photo-1499916078039-922301b0eb9b"
+heroImage: "photo-1619810230359-b2c2f61c49cd"
+heroImageAlt: "A narrow bedroom with the bed pushed against the wall under the window and a long desk running beside it."
+pinImage: "photo-1619810230359-b2c2f61c49cd"
 featured: false
 keyTakeaways:
   - "Leave 60 cm beside a bed two people use, and at least 45 cm on a single access side."

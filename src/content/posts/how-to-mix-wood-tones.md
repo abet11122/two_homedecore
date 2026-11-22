@@ -5,8 +5,9 @@ category: living-room
 tags: ["wood tones", "styling", "living room", "color palette", "bedroom decor"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1512389142860-9c449e58a543"
-pinImage: "photo-1543589077-47d81606c1bf"
+heroImage: "photo-1724026502211-ff953e813194"
+heroImageAlt: "A living room with honey oak floors, dark walnut window trim, a mid-century side table and a gold velvet sofa."
+pinImage: "photo-1724026502211-ff953e813194"
 featured: false
 keyTakeaways:
   - "Match undertone — warm, cool or neutral — rather than trying to match colour."

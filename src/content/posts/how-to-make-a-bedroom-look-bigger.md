@@ -5,8 +5,9 @@ category: bedroom
 tags: ["small bedrooms", "bedroom decor", "styling", "small spaces", "lighting"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
-heroImage: "photo-1616594039964-ae9021a400a0"
-pinImage: "photo-1540518614846-7eded433c457"
+heroImage: "photo-1634207521799-5616b235ac74"
+heroImageAlt: "A small white bedroom with a bright corner window, a white bed, a tall mirror and one large owl print."
+pinImage: "photo-1634207521799-5616b235ac74"
 featured: false
 keyTakeaways:
   - "Visible floor is what the eye measures — furniture on legs reads as more space than a skirted base."

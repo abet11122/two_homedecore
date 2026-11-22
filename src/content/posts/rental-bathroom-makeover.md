@@ -6,7 +6,7 @@ tags: ["bathroom", "rental", "renter-friendly", "budget decor", "small spaces"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12
 heroImage: "photo-1584622650111-993a426fbf0a"
-pinImage: "photo-1763485956235-0f9a1217f58c"
+pinImage: "photo-1584622650111-993a426fbf0a"
 featured: false
 keyTakeaways:
   - "Photograph every surface before you change anything — bathrooms are where deposits go."

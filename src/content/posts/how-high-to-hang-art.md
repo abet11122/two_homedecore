@@ -5,8 +5,9 @@ category: diy-decor
 tags: ["wall decor", "measuring", "styling", "living room", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1594026112284-02bb6f3352fe"
-pinImage: "photo-1595428774223-ef52624120d2"
+heroImage: "photo-1631510083755-11ecb5172d81"
+heroImageAlt: "Two framed abstract prints hung side by side above a green velvet sofa."
+pinImage: "photo-1631510083755-11ecb5172d81"
 featured: false
 keyTakeaways:
   - "Hang art so its centre sits about 145 cm (57 in) from the floor — gallery eye level."

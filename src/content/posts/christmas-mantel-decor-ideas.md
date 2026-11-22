@@ -5,8 +5,9 @@ category: seasonal
 tags: ["christmas decor", "mantel", "seasonal decorating", "styling", "living room"]
 publishDate: 2026-11-03
 updatedDate: 2026-11-03
-heroImage: "photo-1512389142860-9c449e58a543"
-pinImage: "photo-1543589077-47d81606c1bf"
+heroImage: "photo-1512484346026-44def92f7385"
+heroImageAlt: "A white mantel draped with a pine garland, gold ribbon and stacked gifts beneath a Merry Christmas banner."
+pinImage: "photo-1512484346026-44def92f7385"
 featured: false
 keyTakeaways:
   - "Check the manufacturer's clearances before decorating a working fireplace — heat rises onto the shelf."

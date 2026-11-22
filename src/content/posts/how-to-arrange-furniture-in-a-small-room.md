@@ -6,7 +6,7 @@ tags: ["furniture layout", "small spaces", "living room", "measuring", "small ap
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
 heroImage: "photo-1502672023488-70e25813eb80"
-pinImage: "photo-1484101403633-562f891dc89a"
+pinImage: "photo-1502672023488-70e25813eb80"
 featured: false
 keyTakeaways:
   - "Keep main walkways 75–90 cm wide and secondary routes at least 60 cm."

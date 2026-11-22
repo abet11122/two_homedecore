@@ -5,8 +5,9 @@ category: seasonal
 tags: ["christmas decor", "bedroom decor", "seasonal decorating", "holiday decor", "cozy bedroom"]
 publishDate: 2026-10-18
 updatedDate: 2026-10-24
-heroImage: "photo-1512389142860-9c449e58a543"
-pinImage: "photo-1543589077-47d81606c1bf"
+heroImage: "photo-1764606915254-d6291fe60b4a"
+heroImageAlt: "A bed with white linen and a garland-trimmed headboard beside a frosted Christmas tree and wrapped gifts."
+pinImage: "photo-1764606915254-d6291fe60b4a"
 featured: false
 keyTakeaways:
   - "Pick one focal point — headboard lights, a wreath above the bed, or a small tree — and keep the rest of the room quiet."

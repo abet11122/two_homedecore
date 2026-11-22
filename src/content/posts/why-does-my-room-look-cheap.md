@@ -5,8 +5,9 @@ category: living-room
 tags: ["styling", "living room", "budget decor", "lighting", "small spaces"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1665249934445-1de680641f50"
-pinImage: "photo-1650137938625-11576502aecd"
+heroImage: "photo-1613575831056-0acd5da8f085"
+heroImageAlt: "An everyday apartment living room with a dark sofa, a desk by the window, a TV and a leaning shelf of plants."
+pinImage: "photo-1613575831056-0acd5da8f085"
 featured: false
 keyTakeaways:
   - "Lighting is the biggest single lever, and the cheapest to change."

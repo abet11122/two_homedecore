@@ -6,7 +6,7 @@ tags: ["furniture layout", "living room", "styling", "small spaces", "measuring"
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
 heroImage: "photo-1484101403633-562f891dc89a"
-pinImage: "photo-1555041469-a586c61ea9bc"
+pinImage: "photo-1484101403633-562f891dc89a"
 featured: false
 keyTakeaways:
   - "Sit at roughly 1.5 to 2.5 times the screen's diagonal from it."

@@ -5,8 +5,9 @@ category: bedroom
 tags: ["kids bedroom", "shared bedroom", "small bedrooms", "bedroom storage", "storage"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
-heroImage: "photo-1558618666-fcd25c85cd64"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "photo-1722603931794-b92901acd088"
+heroImageAlt: "A bright shared kids' bedroom with a birch bunk bed, a wall of wardrobes and a small desk by the window."
+pinImage: "photo-1722603931794-b92901acd088"
 featured: false
 keyTakeaways:
   - "Each child needs a defined territory, even if it is only a wall, a shelf and a light."

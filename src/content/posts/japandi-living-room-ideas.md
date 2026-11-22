@@ -5,8 +5,9 @@ category: living-room
 tags: ["japandi", "living room", "minimalism", "styling", "wood tones"]
 publishDate: 2026-12-01
 updatedDate: 2026-12-01
-heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "photo-1605774337664-7a846e9cdf17"
+heroImageAlt: "A pale living room with a sage-green sofa, an oval walnut coffee table, a white rug and a potted fig."
+pinImage: "photo-1605774337664-7a846e9cdf17"
 featured: false
 keyTakeaways:
   - "Japandi is Japanese restraint plus Scandinavian warmth — remove either and it stops working."

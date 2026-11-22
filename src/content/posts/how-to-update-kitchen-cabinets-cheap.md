@@ -5,8 +5,9 @@ category: kitchen
 tags: ["kitchen cabinets", "diy", "budget decor", "small kitchen", "rental kitchen"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-02
-heroImage: "photo-1556909114-f6e7ad7d3136"
-pinImage: "photo-1556909172-54557c7e4fb7"
+heroImage: "photo-1601760561441-16420502c7e0"
+heroImageAlt: "A U-shaped kitchen with white shaker cabinets, under-cabinet lights and a farmhouse sink below the window."
+pinImage: "photo-1601760561441-16420502c7e0"
 featured: false
 keyTakeaways:
   - "Preparation is the whole job: degrease, sand, prime. Skipping it is why painted cabinets fail."

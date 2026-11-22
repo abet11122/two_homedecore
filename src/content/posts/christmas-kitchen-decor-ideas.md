@@ -5,8 +5,9 @@ category: seasonal
 tags: ["christmas decor", "kitchen decor", "seasonal decorating", "holiday decor", "kitchen styling"]
 publishDate: 2026-10-25
 updatedDate: 2026-10-25
-heroImage: "photo-1556909114-f6e7ad7d3136"
-pinImage: "photo-1556909172-54557c7e4fb7"
+heroImage: "photo-1774578341757-6396b10b3b9a"
+heroImageAlt: "A kitchen island with a bowl of pine sprigs in front of a counter styled with a small wreath and cookbooks."
+pinImage: "photo-1774578341757-6396b10b3b9a"
 featured: false
 keyTakeaways:
   - "Decorate above and around the work surfaces — windows, cabinet doors, shelves and pendant lights — not on them."

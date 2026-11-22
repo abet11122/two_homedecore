@@ -5,8 +5,9 @@ category: living-room
 tags: ["living room", "furniture layout", "styling", "measuring", "small spaces"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12
-heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "photo-1724582586529-62622e50c0b3"
+heroImageAlt: "A large grey living room with one low sofa and a round table, leaving most of the floor bare."
+pinImage: "photo-1724582586529-62622e50c0b3"
 featured: false
 keyTakeaways:
   - "A room reads as empty when nothing occupies the middle height, between knee and eye level."

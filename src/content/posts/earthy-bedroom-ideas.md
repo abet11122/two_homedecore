@@ -5,8 +5,9 @@ category: bedroom
 tags: ["earthy bedroom", "bedroom decor", "natural bedroom", "bedroom styling", "neutral bedroom"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
-heroImage: "photo-1616594039964-ae9021a400a0"
-pinImage: "photo-1540518614846-7eded433c457"
+heroImage: "photo-1758060215425-303300b1c7e2"
+heroImageAlt: "A bedroom with olive-grey walls, an arched alcove, a wooden desk and mustard and rust cushions on a white bed."
+pinImage: "photo-1758060215425-303300b1c7e2"
 featured: false
 keyTakeaways:
   - "Build the palette from one warm base (sand, clay or mushroom), one green (olive or sage) and one deep accent (terracotta or chocolate)."

@@ -5,8 +5,9 @@ category: bedroom
 tags: ["teenage bedroom", "boys bedrooms", "bedroom decor", "storage", "bedroom styling"]
 publishDate: 2026-09-27
 updatedDate: 2026-10-24
-heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1616486338812-3dadae4b4ace"
+heroImage: "photo-1778731660435-412da1430ddd"
+heroImageAlt: "A grey teenage bedroom with framed sneaker prints over the bed, a black lamp and a basketball on the pillows."
+pinImage: "photo-1778731660435-412da1430ddd"
 featured: false
 keyTakeaways:
   - "Divide the room into a sleep zone, a desk/gaming zone and a storage wall — and keep screens out of the bed zone if you can."

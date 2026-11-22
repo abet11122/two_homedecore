@@ -5,8 +5,9 @@ category: seasonal
 tags: ["january", "decluttering", "organization", "seasonal decorating", "winter"]
 publishDate: 2026-11-28
 updatedDate: 2026-11-28
-heroImage: "photo-1616486338812-3dadae4b4ace"
-pinImage: "photo-1519710164239-da123dc03ef4"
+heroImage: "photo-1565625443865-2c41cdb647d2"
+heroImageAlt: "A bright, uncluttered living room with a grey sofa, a potted plant on the sill and sunlight across the wall."
+pinImage: "photo-1565625443865-2c41cdb647d2"
 featured: false
 keyTakeaways:
   - "Take the decorations down before deciding anything — a room full of them cannot be judged."

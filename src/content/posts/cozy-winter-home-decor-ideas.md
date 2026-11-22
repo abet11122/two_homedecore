@@ -6,7 +6,7 @@ tags: ["winter decor", "cozy home", "seasonal decorating", "home styling", "hygg
 publishDate: 2026-11-21
 updatedDate: 2026-11-21
 heroImage: "photo-1507003211169-0a1dd7228f2d"
-pinImage: "photo-1543589077-47d81606c1bf"
+pinImage: "photo-1507003211169-0a1dd7228f2d"
 featured: false
 keyTakeaways:
   - "Keep the non-Christmas parts of your holiday decor — lights, greenery, throws — and pack away the rest."

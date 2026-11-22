@@ -5,8 +5,9 @@ category: renter
 tags: ["thrift flip", "budget decor", "diy", "renter-friendly", "styling"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05
-heroImage: "photo-1584622650111-993a426fbf0a"
-pinImage: "photo-1550581190-9c1c48d21d6c"
+heroImage: "photo-1560295888-44704dea4ea7"
+heroImageAlt: "Three secondhand chairs in faded pink and olive velvet set out with old picture frames against a stone wall."
+pinImage: "photo-1560295888-44704dea4ea7"
 featured: false
 keyTakeaways:
   - "Solid wood, metal, glass and lamps flip well; veneered chipboard and upholstery rarely do."

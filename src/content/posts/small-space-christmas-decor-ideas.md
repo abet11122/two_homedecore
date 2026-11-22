@@ -5,8 +5,9 @@ category: seasonal
 tags: ["christmas decor", "small spaces", "apartment decor", "seasonal decorating", "holiday decor"]
 publishDate: 2026-10-11
 updatedDate: 2026-10-24
-heroImage: "photo-1512389142860-9c449e58a543"
-pinImage: "photo-1543589077-47d81606c1bf"
+heroImage: "photo-1733590634463-f8e8f9019e44"
+heroImageAlt: "A small potted Christmas tree with a single bell, set in a white bowl against panelled walls."
+pinImage: "photo-1733590634463-f8e8f9019e44"
 featured: false
 keyTakeaways:
   - "Match the tree to the space: tabletop (45–90 cm), slim pencil (base under 60 cm), or a wall tree with no footprint."

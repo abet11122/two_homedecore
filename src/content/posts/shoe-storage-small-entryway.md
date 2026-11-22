@@ -6,7 +6,7 @@ tags: ["entryway storage", "shoe storage", "small spaces", "organization", "rent
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
 heroImage: "photo-1765766599670-a625d0fef258"
-pinImage: "photo-1752061289543-de2e7720b029"
+pinImage: "photo-1765766599670-a625d0fef258"
 featured: false
 keyTakeaways:
   - "Only the shoes in current rotation belong by the door — usually two or three pairs per person."

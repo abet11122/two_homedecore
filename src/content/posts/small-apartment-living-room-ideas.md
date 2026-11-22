@@ -6,7 +6,7 @@ tags: ["small apartment", "living room", "small spaces", "apartment living", "li
 publishDate: 2026-11-19
 updatedDate: 2026-11-19
 heroImage: "photo-1555041469-a586c61ea9bc"
-pinImage: "photo-1484101403633-562f891dc89a"
+pinImage: "photo-1555041469-a586c61ea9bc"
 featured: false
 keyTakeaways:
   - "Measure the room and mark doors, windows, radiators and sockets before choosing a layout."

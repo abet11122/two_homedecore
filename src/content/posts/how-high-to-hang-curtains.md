@@ -5,8 +5,9 @@ category: diy-decor
 tags: ["curtains", "measuring", "styling", "living room", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1616486338812-3dadae4b4ace"
-pinImage: "photo-1519710164239-da123dc03ef4"
+heroImage: "photo-1754611362309-71297e9f42fd"
+heroImageAlt: "A white living room with grey floor-length curtains hung from a rod close to the ceiling, well above the tall window."
+pinImage: "photo-1754611362309-71297e9f42fd"
 featured: false
 keyTakeaways:
   - "Fix the rod 10–15 cm (4–6 in) above the frame, or just under the ceiling in a room with low ceilings."

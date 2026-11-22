@@ -6,7 +6,7 @@ tags: ["wall decor", "diy", "styling", "bedroom decor", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
 heroImage: "photo-1519710164239-da123dc03ef4"
-pinImage: "photo-1616486338812-3dadae4b4ace"
+pinImage: "photo-1519710164239-da123dc03ef4"
 featured: false
 keyTakeaways:
   - "Size first: whatever goes up should be about two-thirds the width of the furniture below it."

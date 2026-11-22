@@ -5,8 +5,9 @@ category: living-room
 tags: ["living room", "furniture layout", "styling", "focal point", "small spaces"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12
-heroImage: "photo-1616486338812-3dadae4b4ace"
-pinImage: "photo-1519710164239-da123dc03ef4"
+heroImage: "photo-1615876234886-fd9a39fda97f"
+heroImageAlt: "A tan leather sofa beneath a gallery wall of framed botanical and line-drawing prints."
+pinImage: "photo-1615876234886-fd9a39fda97f"
 featured: false
 keyTakeaways:
   - "Pick one focal point and arrange everything to face it — two leaves the room unresolved."

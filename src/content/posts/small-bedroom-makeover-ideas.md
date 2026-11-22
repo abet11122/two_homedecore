@@ -5,8 +5,9 @@ category: bedroom
 tags: ["small bedrooms", "bedroom makeover", "bedroom decor", "budget decor", "bedroom styling"]
 publishDate: 2026-10-18
 updatedDate: 2026-10-24
-heroImage: "photo-1616594039964-ae9021a400a0"
-pinImage: "photo-1540518614846-7eded433c457"
+heroImage: "photo-1631048501851-4aa85ffc3be8"
+heroImageAlt: "A small bedroom with a grey landscape mural behind the bed, a rattan pendant and an open closet fitted with shelves."
+pinImage: "photo-1631048501851-4aa85ffc3be8"
 featured: false
 keyTakeaways:
   - "Do the free steps first: declutter, then try a new layout before buying anything."
