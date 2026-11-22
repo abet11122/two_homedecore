@@ -4,7 +4,7 @@ description: "What you can change in a rented kitchen without losing the deposit
 category: kitchen
 tags: ["rental kitchen", "renter-friendly", "small kitchen", "budget decor", "kitchen organization"]
 publishDate: 2026-11-02
-updatedDate: 2026-11-13
+updatedDate: 2026-11-22
 heroImage: "photo-1600489000022-c2086d79f9d4"
 pinImage: "photo-1484154218962-a197022b5858"
 featured: false
@@ -29,6 +29,8 @@ faqs:
     a: "Only if the product is explicitly rated for it, and most are not. Vinyl softens, adhesives fail and some films are flammable. Keep adhesive coverings clear of the hob and use a freestanding metal or toughened-glass splash guard there instead, which also comes with you when you move."
   - q: "What is the best renter-friendly backsplash?"
     a: "A freestanding acrylic, metal or glass panel resting against the wall behind the worktop, because it damages nothing and leaves with you. For full coverage, tile stickers on existing glazed tile are lower risk than film on painted plaster, since glaze releases adhesive more cleanly than paint does."
+  - q: "How do you make peel-and-stick backsplash look like real tile?"
+    a: "Choose a matt finish with raised or textured grout lines, in a pattern scaled to the wall: roughly 15–20 cm per motif in a small kitchen. Lay it out from the centre of the most visible wall so the cut pieces match at both ends, and finish the edges against a cupboard, a corner or a trim strip."
 ---
 
 Start with the lease and a camera. Read what it actually says about fixings, adhesives and redecoration — the wording varies far more than people assume — and photograph every surface before you touch anything, including the inside of the cupboards. Then put every original handle, shelf and fitting you remove into one labelled box that goes in the back of a cupboard until you move out.
@@ -114,7 +116,11 @@ Two things decide this, and neither is how it looks: **what the wall is**, and *
 
 The freestanding panel is the least exciting answer and usually the best one: a sheet cut to size, resting against the wall behind the worktop, held by a bead of removable sealant along the bottom. If the kitchen already has tiles you dislike, stickers sized to the tiles are the next safest, since they sit inside the grout lines and release cleanly from glaze.
 
-**Fitting it so it lasts.** Degrease the wall and let it dry completely, because grease is the usual reason edges lift. Work from a spirit-level line rather than the worktop, which is rarely level. Turn the power off at the consumer unit before working near a socket faceplate, and leave removing one to an electrician. Keep the offcuts for repairs.
+**Making it look like tile, not a sticker.** If you do go with peel-and-stick tile, three details decide whether it passes for the real thing. A matt finish, because encaustic and cement tiles are matt and gloss is the quickest giveaway. Raised or textured grout lines that sit below the tile face and catch the light. And a pattern scaled to the wall: in a small kitchen, a motif of roughly 15–20 cm (6–8 in) reads as tile, where very large prints look like wallpaper. Order a sample and look at it against the worktop by daylight and by lamplight before buying the rest.
+
+**How much to buy.** Measure each section, width times height. A standard backsplash runs about 45 cm (18 in) from worktop to wall cupboards. Add the sections together, then add 10–15% for cuts and pattern matching, more for a large or directional pattern. Buy everything from one batch, since a box bought later can be a shade off.
+
+**Fitting it so it lasts.** Degrease the wall and let it dry completely, because grease is the usual reason edges lift. Work from a spirit-level line rather than the worktop, which is rarely level. Start at the centre of the most visible wall, usually behind the sink, and work outwards in both directions, so the cut pieces at each end are the same width instead of a sliver at one end. Stop at a natural edge such as a cupboard side, a window frame or an inside corner, or finish with a thin matching trim strip. A bead of removable clear sealant along the bottom edge keeps water from getting behind it. Turn the power off at the consumer unit before working near a socket faceplate, and leave removing one to an electrician. Keep the offcuts for repairs.
 
 **Taking it off.** Warm the surface with a hairdryer on low, then peel slowly back on itself at a shallow angle rather than pulling outwards. The shallow angle is what leaves the paint on the wall. The longer it has been up, the harder this gets, so weigh that when you stick it on, not when you move out.
 

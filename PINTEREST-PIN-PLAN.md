@@ -4,13 +4,16 @@ Built from the Pinterest niche research of 21 Nov 2026. Its figures were re-chec
 
 **Rule: only pin a URL once it returns 200.** Scheduled posts go live at the first deploy on or after their date. Until the Vercel deploy hook is set up, that means a push, not the date alone.
 
-All 15 research ideas now have a post. One existing post was improved and 14 are new or rescheduled. The pace stays at 2–3 a week, never in batches.
+All 15 research ideas are covered. Two existing posts were improved and 13 are new or rescheduled. The pace stays at 2–3 a week, never in batches.
+
+Idea 15 (peel-and-stick backsplash) was folded into `rental-kitchen-makeover` on 22 Nov instead of getting its own post, because the November cleanup had already merged a backsplash post there.
 
 ## Schedule
 
 | Live from | Post | Idea |
 |---|---|---|
 | 22 Nov | `/post/no-pantry-storage-ideas/`: existing post, now with an item-by-item map | 2 |
+| 22 Nov | `/post/rental-kitchen-makeover/`: existing post, now covers making peel-and-stick tile look real | 15 |
 | 28 Nov | `/post/january-home-reset/`: now a 7-day plan with a checklist | 1 |
 | 5 Dec | `/post/small-fridge-organization/` | 6 |
 | 8 Dec | `/post/small-closet-declutter/` | 7 |
@@ -24,9 +27,8 @@ All 15 research ideas now have a post. One existing post was improved and 14 are
 | 29 Dec | `/post/moody-neutral-living-room/` | 14 |
 | 31 Dec | `/post/sage-green-and-cream-kitchen/` | 11 |
 | 2 Jan | `/post/dark-cottagecore-kitchen/` | 12 |
-| 5 Jan | `/post/peel-and-stick-backsplash-rental/` | 15 |
 
-**After Pinterest Predicts 2027 is published on 8 Dec:** reread the four trend posts (27 Dec – 5 Jan) and adjust their angles if the new report points elsewhere.
+**After Pinterest Predicts 2027 is published on 8 Dec:** reread the three trend posts (27 Dec – 2 Jan) and adjust their angles if the new report points elsewhere.
 
 ## Pin titles
 
@@ -48,7 +50,7 @@ Make 3–5 fresh pins per post. Use a bold text overlay on a real room photo, an
 | Moody living room | `moody neutral living room decor` | Moody Neutral Living Room for Under $150 · Refresh My Living Room: Olive, Chocolate and Cream · Moody Living Room Without Painting |
 | Sage kitchen | `sage green and cream kitchen` | Sage Green and Cream Kitchen — No Painting · Sage Green Kitchen Ideas for Renters · Which Sage Goes With Cream? |
 | Dark cottagecore | `dark cottagecore kitchen` | Dark Cottagecore Kitchen, Rental Edition · Grandma Core Kitchen on a Budget · A Moody Green Kitchen Without Painting the Cabinets |
-| Backsplash | `vintage tiles` | Peel-and-Stick Backsplash That Looks Like Real Tile · Vintage Tile Look, Zero Renovation · The Patch Test to Do Before Any Peel-and-Stick Tile |
+| Backsplash (rental kitchen post) | `vintage tiles` | Peel-and-Stick Backsplash That Looks Like Real Tile · Rental Kitchen Makeover: Changes That Come Off Clean · The Patch Test to Do Before Any Peel-and-Stick Tile |
 
 ## Links to add once the targets are live
 
@@ -63,4 +65,3 @@ Older posts can link to the new ones, but only after the new post is live. Befor
 | 22 Dec | `small-studio-apartment-ideas` (dividers) | `bookcase-room-divider` |
 | 27 Dec | `what-to-put-on-an-empty-wall` | `diy-canvas-wall-art` |
 | 2 Jan | `sage-green-and-cream-kitchen` | `dark-cottagecore-kitchen` |
-| 5 Jan | `rental-kitchen-makeover` (backsplash) | `peel-and-stick-backsplash-rental` |
