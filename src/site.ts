@@ -243,9 +243,17 @@ export function formatDate(date: Date): string {
   });
 }
 
-/** Keep scheduled articles out of every public archive until their publish date. */
+/**
+ * When this build ran. Post pages are prerendered, so a post has a page only
+ * if it was due at build time. Search, tags, RSS, llms.txt, saved and 404 are
+ * rendered per request; judged against the live clock they listed posts that
+ * had become due since the build and linked to pages that did not exist.
+ */
+const BUILT_AT = Number(import.meta.env.BUILD_TIME) || Date.now();
+
+/** Keep scheduled articles out of every public archive until a build on or after their date. */
 export function isPublishedPost(post: { data: { publishDate: Date } }): boolean {
-  return post.data.publishDate.getTime() <= Date.now();
+  return post.data.publishDate.getTime() <= BUILT_AT;
 }
 
 /** Posts that belong in site-wide discovery surfaces such as archives and search. */

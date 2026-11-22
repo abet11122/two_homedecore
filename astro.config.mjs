@@ -92,6 +92,11 @@ export default defineConfig({
   output: 'server',
   adapter: vercel(),
   trailingSlash: 'always',
+  vite: {
+    // Frozen into the bundle so request-time pages agree with the prerendered
+    // post routes about which posts exist (see isPublishedPost in src/site.ts).
+    define: { 'import.meta.env.BUILD_TIME': JSON.stringify(String(Date.now())) },
+  },
   redirects: {
     // Some third-party tools only look for the non-canonical path.
     '/sitemap.xml': { status: 301, destination: '/sitemap-index.xml' },
