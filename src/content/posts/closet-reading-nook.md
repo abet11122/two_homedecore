@@ -86,7 +86,7 @@ A closet is a small, enclosed space full of fabric, which changes the lighting r
 - **Warm white, 2700–3000K, around 800 lumens** for reading. Lower is cosy; you need enough to read without squinting.
 - **Do not wire anything in** if you rent. Plug-in lights leave with you.
 
-[No overhead light?](/post/living-room-no-overhead-light/) covers switching lamps from the door, and the same smart plug can run a nook light.
+A smart plug can switch a plug-in nook lamp from outside the closet. For more on lamp placement and bulb colour, see [how to brighten a dark room](/post/how-to-make-a-dark-room-brighter/).
 
 ## In a rental
 
@@ -102,7 +102,7 @@ One more thing to check before committing: **a closet on an outside wall can be 
 
 ## Where the closet's contents go
 
-The catch with a closet nook is that the closet was storing something. Before giving it up, find those things a home. [The small closet declutter](/post/small-closet-declutter/) is the place to start, and [a bedroom with no closet](/post/bedroom-with-no-closet/) covers living without one.
+Before giving up a closet, decide where its contents will go. [Small bedroom storage](/post/small-bedroom-storage-ideas/) can help you find room, and [a bedroom with no closet](/post/bedroom-with-no-closet/) covers alternatives for hanging and folded clothes.
 
 ## No spare closet: the corner version
 

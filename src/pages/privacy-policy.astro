@@ -11,7 +11,7 @@ export const prerender = true;
   eyebrow="Legal"
   description={`How ${SITE.name} collects, uses and protects your information.`}
   lede="What this site stores in your browser and what outside services may receive."
-  updated="November 7, 2026"
+  updated="November 29, 2026"
 >
   <p>
     This policy explains how {SITE.name} ("we", "us") handles information when you visit
@@ -42,7 +42,7 @@ export const prerender = true;
       <strong>Outside services.</strong> The site loads a Google Analytics 4 tag to measure visits.
       In the EEA, the UK and Switzerland it sets no analytics cookies until you agree, though Google
       may still receive limited signals; elsewhere it uses cookies to count visits and page views.
-      The site shows ads through Google AdSense, and Google and its partners use
+      The site uses Google AdSense on some pages. When ads are served, Google and its partners may use
       cookies or similar technologies as described below. The site also loads Pinterest's sharing script;
       Pinterest may process information under its own
       <a href="https://policy.pinterest.com/privacy-policy" rel="nofollow noopener" target="_blank">privacy policy</a>.
@@ -54,11 +54,11 @@ export const prerender = true;
     <li>To operate, maintain, and protect the site.</li>
     <li>To understand site usage through Google Analytics, subject to the consent settings in use.</li>
     <li>To reply to messages you send us directly.</li>
-    <li>To display advertising through Google AdSense, which pays for the site.</li>
+    <li>To support the site through advertising when available.</li>
   </ul>
   <h2>Advertising and Google AdSense</h2>
   <p>
-    This site displays ads served by Google AdSense. Google and its advertising partners use
+    When Google AdSense serves ads on this site, Google and its advertising partners may use
     cookies, web beacons, IP addresses, or similar identifiers to serve, measure, and personalise
     ads. Third-party vendors, including Google, use cookies to serve ads based on your prior visits
     to this website and to other websites. Google's use of advertising cookies enables it and its
@@ -90,11 +90,11 @@ export const prerender = true;
 
   <h2 id="consent">Consent in the EEA, UK and Switzerland</h2>
   <p>
-    For visitors in these regions, advertising and analytics consent starts at denied. They are
-    shown Google's consent message, a consent management platform certified under the IAB
-    Transparency and Consent Framework, and nothing that needs consent is used until you choose.
-    You can change that choice at any time with the <strong>Privacy settings</strong> link in the
-    footer of every page. For any other question about consent, contact
+    For visitors in these regions, the site sets Google's advertising and analytics consent
+    defaults to denied. If Google shows a consent message, use it to set your preferences.
+    The <strong>Privacy settings</strong> link in the footer opens Google's controls when
+    available. If those controls are unavailable, the link takes you to this section. For questions
+    about consent, contact
     <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
   </p>
 
@@ -130,9 +130,9 @@ export const prerender = true;
       <strong>California residents (CCPA/CPRA)</strong> have the right to know what personal
       information is collected, to delete it, to correct it, and to opt out of its "sale" or
       "sharing" for cross-context behavioural advertising. We do not sell personal information for
-      money. Advertising cookies may count as "sharing" under California law; you can opt out using
-      the browser controls above, a Global Privacy Control signal, or by emailing us. We will not
-      treat you differently for exercising these rights.
+      money. Advertising cookies may count as "sharing" under California law. To request an opt-out
+      of sharing, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We will not treat you
+      differently for exercising these rights.
     </li>
   </ul>
   <p>

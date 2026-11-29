@@ -122,4 +122,4 @@ The line between cottagecore and a cluttered kitchen is thin.
 - **Decorative pieces on open shelves** that never get washed.
 - **Painting the landlord's cupboards** without written permission.
 
-For the lighter end of the same idea, [sage green and cream kitchen](/post/sage-green-and-cream-kitchen/) covers a softer palette built the same way.
+If you prefer a lighter palette, try cream textiles with sage green on pieces you own. Our [rental kitchen makeover guide](/post/rental-kitchen-makeover/) covers more ways to change the look with removable finishes and lighting.
