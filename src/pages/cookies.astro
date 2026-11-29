@@ -1,0 +1,61 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE } from '../site';
+
+export const prerender = true;
+---
+
+<PageLayout
+  title="Cookie Policy"
+  eyebrow="Legal"
+  description={`How ${SITE.name} uses cookies and browser storage, and how to manage your preferences.`}
+  lede="What your browser stores when you use this site, and where to change your settings."
+  updated="November 29, 2026"
+>
+  <p>
+    Cookies are small pieces of data that a website or an outside service can save in your browser.
+    This site also uses local storage, a separate feature that keeps your reading preferences on
+    your device.
+  </p>
+
+  <h2>What the site uses</h2>
+  <ul>
+    <li>
+      <strong>Saved ideas and text size.</strong> When you save an article or change the reading
+      size, this site keeps that choice in your browser's local storage. Clearing site data removes
+      those choices from that browser.
+    </li>
+    <li>
+      <strong>Google Analytics 4.</strong> We use Google Analytics to see which pages readers visit.
+      When analytics storage is permitted, Google may set cookies such as <code>_ga</code>.
+    </li>
+    <li>
+      <strong>Google AdSense.</strong> When Google serves ads on the site, Google and its advertising
+      partners may use cookies or similar technology to deliver and measure ads and, where permitted,
+      personalise them.
+      <a href="https://policies.google.com/technologies/partner-sites">How Google uses data on partner sites</a>.
+    </li>
+    <li>
+      <strong>Pinterest.</strong> The site loads Pinterest's save button to make it easier to share
+      ideas. Pinterest may use cookies as described in its
+      <a href="https://policy.pinterest.com/privacy-policy">privacy policy</a>.
+    </li>
+  </ul>
+
+  <h2>Manage your choices</h2>
+  <p>
+    In the EEA, UK and Switzerland, the site sets Google's advertising and analytics consent
+    defaults to denied. Use the <a href="/#privacy-settings" data-privacy-settings>Privacy settings</a>
+    link to open Google's controls when they're available. If they aren't available, the link opens
+    the consent section of the Privacy Policy.
+  </p>
+  <p>
+    You can block or delete cookies in your browser settings. Clearing this site's data also clears
+    saved ideas and text size on that device. You can manage Google ad personalisation in
+    <a href="https://www.google.com/settings/ads">Google Ads Settings</a>.
+  </p>
+  <p>
+    Read the <a href="/privacy-policy/">Privacy Policy</a> for more about how we handle personal
+    information, or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with any questions.
+  </p>
+</PageLayout>

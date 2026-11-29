@@ -100,6 +100,7 @@ export default defineConfig({
   redirects: {
     // Some third-party tools only look for the non-canonical path.
     '/sitemap.xml': { status: 301, destination: '/sitemap-index.xml' },
+    '/cookies.js': { status: 301, destination: '/cookies/' },
     '/author/sophie-lane/': '/about/',
     // The house byline hub, replaced by the named author's page.
     '/author/editorial-team/': { status: 301, destination: '/author/mubashar-shahzad/' },
