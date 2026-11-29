@@ -3,8 +3,8 @@ title: "Neutral Bedroom Ideas That Feel Calm, Not Flat"
 description: "Neutral bedroom ideas that avoid the beige box: choosing warm vs cool whites, tonal layering, texture, contrast and lighting — with paint and fabric pairings."
 category: bedroom
 tags: ["neutral bedroom", "bedroom decor", "bedroom styling", "calm bedroom", "natural bedroom"]
-publishDate: 2026-12-03
-updatedDate: 2026-12-03
+publishDate: 2026-11-29
+updatedDate: 2026-11-29
 heroImage: "photo-1616594039964-ae9021a400a0"
 pinImage: "photo-1540518614846-7eded433c457"
 featured: false
