@@ -1,10 +1,11 @@
 ---
 import { articleImage } from '../lib/articleImages';
+import { stockPhotoUrl } from '../lib/photoCdn';
 /**
  * Responsive image.
  *
- * `src` accepts either a bare Unsplash photo id ("photo-1600210492486-...")
- * or any absolute URL. For Unsplash we append `auto=format`, which makes their
+ * `src` accepts a bare Unsplash photo id ("photo-1600210492486-..."), a Pexels
+ * id ("pexels-5137986") or any absolute URL. For Unsplash we append `auto=format`, which makes their
  * CDN negotiate AVIF → WebP → JPEG from the browser's Accept header, so modern
  * browsers get AVIF and everything else falls back automatically.
  *
@@ -33,13 +34,12 @@ const {
   class: className = '',
 } = Astro.props;
 
-const isUnsplashId = src.startsWith('photo-');
+const isStock = stockPhotoUrl(src, 1, 1) !== undefined;
 const localImage = articleImage(src);
 const ratio = height / width;
 
-function unsplash(id: string, w: number) {
-  const h = Math.round(w * ratio);
-  return `https://images.unsplash.com/${id}?w=${w}&h=${h}&fit=crop&crop=entropy&auto=format&q=72`;
+function stock(id: string, w: number) {
+  return stockPhotoUrl(id, w, Math.round(w * ratio))!;
 }
 
 // Candidate widths up to 2× the layout size, so small tiles don't pull a
@@ -47,8 +47,8 @@ function unsplash(id: string, w: number) {
 const widths = [240, 360, 480, 720, 960, 1280, 1600].filter((w) => w <= width * 2);
 if (widths.length === 0) widths.push(width);
 
-const srcset = isUnsplashId ? widths.map((w) => `${unsplash(src, w)} ${w}w`).join(', ') : localImage?.srcset;
-const finalSrc = isUnsplashId ? unsplash(src, Math.min(width * 2, 1600)) : src;
+const srcset = isStock ? widths.map((w) => `${stock(src, w)} ${w}w`).join(', ') : localImage?.srcset;
+const finalSrc = isStock ? stock(src, Math.min(width * 2, 1600)) : src;
 ---
 
 <img

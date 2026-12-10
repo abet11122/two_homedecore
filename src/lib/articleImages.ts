@@ -1,5 +1,6 @@
 import imageData from '../data/article-images.json';
 import unsplashCredits from '../data/unsplash-credits.json';
+import { pexelsId } from './photoCdn';
 
 interface ArticleImage {
   width: number;
@@ -45,5 +46,7 @@ export function photoCredit(src: string): PhotoCredit | undefined {
       ? { label: `Photo: ${known.photographer} / Unsplash`, href: known.sourceUrl }
       : { label: 'Photo: Unsplash', href: 'https://unsplash.com/' };
   }
+  const pexels = pexelsId(src);
+  if (pexels) return { label: 'Photo: Pexels', href: `https://www.pexels.com/photo/${pexels}/` };
   return undefined;
 }

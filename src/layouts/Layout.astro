@@ -1,4 +1,5 @@
 ---
+import { stockPhotoUrl } from '../lib/photoCdn';
 import '../styles/global.css';
 import '../styles/editorial.css';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -53,11 +54,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE.url).href;
 
 const abs = (path: string) => new URL(path, origin).href;
 
-/** Unsplash id → CDN URL at the crop we want; absolute URLs pass through. */
+/** Stock photo id → CDN URL at the crop we want; absolute URLs pass through. */
 function photo(src: string, w: number, h: number) {
-  return src.startsWith('photo-')
-    ? `https://images.unsplash.com/${src}?w=${w}&h=${h}&fit=crop&auto=format&q=75`
-    : abs(src);
+  return stockPhotoUrl(src, w, h, 75) ?? abs(src);
 }
 
 const DEFAULT_PHOTO = 'photo-1600210492486-724fe5c67fb0';
@@ -201,6 +200,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
     <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-wght-normal.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-display-latin-wght-normal.woff2" crossorigin />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="preconnect" href="https://images.pexels.com" crossorigin />
 
     {/* Open Graph — og:image is the vertical 2:3 pin on post pages */}
     <meta property="og:type" content={type} />
