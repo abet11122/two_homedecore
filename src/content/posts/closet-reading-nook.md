@@ -1,6 +1,6 @@
 ---
 title: "Turn a Closet Into a Reading Nook (With a Seat That Fits)"
-description: "A standard closet is too shallow for an armchair. What fits instead, the measurements to check, how to light it safely, and the corner version if there is no spare closet."
+description: "A closet is too shallow for an armchair. What fits instead, the measurements to check, safe lighting, and a corner version if you have no spare closet."
 category: small-spaces
 tags: ["reading nook", "small spaces", "renter-friendly", "lighting", "storage"]
 publishDate: 2026-11-29

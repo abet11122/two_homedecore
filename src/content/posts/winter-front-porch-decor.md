@@ -4,7 +4,6 @@ description: "Give a small porch a winter refresh with a simple wreath, an everg
 category: outdoor
 tags: ["winter decor", "front porch", "small spaces"]
 publishDate: 2026-11-29
-noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 heroImage: "photo-1759561488994-1003f03e8fdd"
 heroImageAlt: "A teal front door with a winter wreath and snow at the threshold"
 pinImage: "photo-1759561488994-1003f03e8fdd"

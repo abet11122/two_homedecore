@@ -4,7 +4,6 @@ description: "Set up a small kitchen coffee station with room to brew, refill an
 category: kitchen
 tags: ["small kitchen", "kitchen organization", "coffee station"]
 publishDate: 2026-11-29
-noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 heroImage: "photo-1772442363790-8daec20b5df0"
 heroImageAlt: "A shiny espresso machine on a kitchen counter in natural light"
 pinImage: "photo-1772442363790-8daec20b5df0"

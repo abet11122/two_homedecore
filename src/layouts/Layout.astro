@@ -48,7 +48,10 @@ const {
   allowAds = false,
 } = Astro.props;
 
-const pageTitle = title ? `${title} — ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
+// The brand suffix is added only when the whole title still fits Google's ~60-character display.
+const pageTitle = title
+  ? (`${title} — ${SITE.name}`.length <= 60 ? `${title} — ${SITE.name}` : title)
+  : `${SITE.name} — ${SITE.tagline}`;
 const origin = (Astro.site ?? new URL(SITE.url)).origin;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE.url).href;
 
@@ -199,8 +202,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
     */}
     <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin-wght-normal.woff2" crossorigin />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/playfair-display-latin-wght-normal.woff2" crossorigin />
-    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
-    <link rel="preconnect" href="https://images.pexels.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.pexels.com" />
 
     {/* Open Graph — og:image is the vertical 2:3 pin on post pages */}
     <meta property="og:type" content={type} />

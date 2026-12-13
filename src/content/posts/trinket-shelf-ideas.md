@@ -4,7 +4,6 @@ description: "Style a tiny shelf with keepsakes, small ceramics and framed postc
 category: diy-decor
 tags: ["shelf styling", "small spaces", "home decor"]
 publishDate: 2026-11-29
-noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 heroImage: "photo-1771002469961-5447007e2896"
 heroImageAlt: "Books and small decorative objects on a softly lit shelf"
 pinImage: "photo-1771002469961-5447007e2896"

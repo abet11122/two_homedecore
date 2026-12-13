@@ -4,7 +4,6 @@ description: "What actually produces the feeling — warmth, texture, low light 
 category: bathroom
 tags: ["bathroom", "spa bathroom", "styling", "small spaces", "renter-friendly"]
 publishDate: 2026-11-17
-noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-11-17
 heroImage: "photo-1552321554-5fefe8c9ef14"
 pinImage: "photo-1552321554-5fefe8c9ef14"

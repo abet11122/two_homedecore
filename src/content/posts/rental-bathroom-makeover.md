@@ -4,7 +4,6 @@ description: "The reversible changes that transform a rented bathroom, ranked by
 category: bathroom
 tags: ["bathroom", "rental", "renter-friendly", "budget decor", "small spaces"]
 publishDate: 2026-11-12
-noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-11-12
 heroImage: "photo-1584622650111-993a426fbf0a"
 pinImage: "photo-1584622650111-993a426fbf0a"

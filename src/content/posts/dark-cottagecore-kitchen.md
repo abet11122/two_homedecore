@@ -1,6 +1,6 @@
 ---
 title: "Dark Cottagecore Kitchen, Rental Edition: Moody Without Paint"
-description: "The dark cottagecore and grandma-core kitchen look without renovating: deep green and aubergine you can take with you, vintage crockery, warm light, and what to keep away from the hob."
+description: "The dark cottagecore kitchen look without renovating: deep green you can take with you, vintage crockery, warm light, and what to keep away from the hob."
 category: kitchen
 tags: ["kitchen", "color", "renter-friendly", "vintage", "thrifting"]
 publishDate: 2026-11-29

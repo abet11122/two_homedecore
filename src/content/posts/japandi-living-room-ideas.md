@@ -4,7 +4,6 @@ description: "The two traditions behind the look, the materials and proportions 
 category: living-room
 tags: ["japandi", "living room", "minimalism", "styling", "wood tones"]
 publishDate: 2026-12-01
-noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-01
 heroImage: "photo-1605774337664-7a846e9cdf17"
 heroImageAlt: "A pale living room with a sage-green sofa, an oval walnut coffee table, a white rug and a potted fig."
