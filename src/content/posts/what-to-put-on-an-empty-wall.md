@@ -42,7 +42,7 @@ So before the list: whatever goes up should be roughly **two-thirds the width of
 
 **A mirror.** Does double duty, especially in a dark room — a mirror on the wall beside a window spreads daylight into the room. [How to make a dark room brighter](/post/how-to-make-a-dark-room-brighter/) covers the placement properly.
 
-**A shelf, or three.** A wall can hold storage instead of decoration. A floating shelf with books, a plant and one object does more for a room than a mediocre print. Measure and fix it properly first — the [floating shelf checklist](/post/diy-floating-shelves/) goes through wall types and loads.
+**A shelf, or three.** A wall can hold storage instead of decoration. A floating shelf with books, a plant and one object does more for a room than a mediocre print. Measure and fix it properly first — the [floating shelf checklist](/post/diy-floating-shelves/) goes through wall types and loads. For a small display shelf, see [trinket shelf ideas](/post/trinket-shelf-ideas/).
 
 **Lighting.** A wall light, a swing-arm lamp beside a bed, a picture light over a print. Light on a wall changes a room in the evening in a way that nothing hanging flat against it can.
 

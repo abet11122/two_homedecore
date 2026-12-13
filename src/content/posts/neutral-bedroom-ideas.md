@@ -108,7 +108,7 @@ Warm white (2700K) bulbs in bedside lamps and a low lamp on the dresser. Linen o
 
 ### 11. Add blackout lining
 
-Pale curtains let light through. A blackout or thermal lining on linen curtains keeps the soft look by day and the room dark at night.
+Pale curtains let light through. A blackout or thermal lining on linen curtains keeps the soft look by day and the room dark at night. For a cold room, [Department of Energy research on cellular shades](https://www.energy.gov/sites/default/files/2021-12/bto-cellular-shades-factsheet-112221.pdf) found they insulate a window better than ordinary blinds.
 
 ## Art and Accessories
 

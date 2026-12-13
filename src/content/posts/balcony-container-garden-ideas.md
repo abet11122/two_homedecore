@@ -31,7 +31,7 @@ Three things kill balcony plants, and none of them is a lack of gardening skill:
 
 ## Weight comes first
 
-Saturated compost weighs roughly **1.5 to 2 kg per litre**. A 40-litre container — not a large one — can therefore weigh **60 kg or more** after watering, before you add the pot and the plant.
+Saturated compost weighs roughly **1.5 to 2 kg per litre**. A 40-litre container — not a large one — can therefore weigh **60 kg or more** after watering, before you add the pot and the plant. The [RHS guide to growing plants in containers](https://www.rhs.org.uk/container-gardening/growing-plants-in-containers) covers drainage, pot size and compost in more detail.
 
 Six of those is the weight of several people standing in one spot.
 

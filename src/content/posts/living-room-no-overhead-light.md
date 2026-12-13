@@ -43,7 +43,7 @@ If you find a switched socket, plug your main lamp into it, or a power strip fee
 
 The usual mistake is one lamp, then wondering why the room still feels dark.
 
-A common guide for general living-room light is **about 100–200 lumens per square metre (10–20 per square foot)**. The lumen figure is printed on every bulb box; an ordinary "60-watt equivalent" LED bulb gives about 800.
+A common guide for general living-room light is **about 100–200 lumens per square metre (10–20 per square foot)**. The lumen figure is printed on every bulb box; an ordinary "60-watt equivalent" LED bulb gives about 800. The U.S. Department of Energy's [guide to efficient lighting](https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf) explains why lumens, not watts, measure brightness.
 
 | Room size | Lumens in total | Roughly |
 |---|---|---|

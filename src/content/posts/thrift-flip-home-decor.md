@@ -73,7 +73,7 @@ Then measure — the piece, your doorway, your stairs, and the space it is going
 
 Two things worth knowing.
 
-**Old paint.** Domestic lead paint was restricted decades ago, but older furniture can still carry it, and sanding turns it into dust you breathe. When a finish is old and unknown, do not dry-sand it. Check the current guidance for your country, and prefer a liquid deglosser or a primer formulated to bond over existing paint.
+**Old paint.** Domestic lead paint was restricted decades ago, but older furniture can still carry it, and sanding turns it into dust you breathe. When a finish is old and unknown, do not dry-sand it. The EPA explains [where lead paint is still found at home](https://www.epa.gov/lead/protect-your-family-sources-lead). Check the current guidance for your country, and prefer a liquid deglosser or a primer formulated to bond over existing paint.
 
 **Preparation decides the result.** Degrease, key the surface, prime for the material you have, then two or three thin coats of a paint made for furniture rather than walls. The full sequence — and why skipping it causes peeling — is in [how to update kitchen cabinets cheaply](/post/how-to-update-kitchen-cabinets-cheap/); the same method applies to any furniture.
 

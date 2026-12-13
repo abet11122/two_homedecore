@@ -47,7 +47,7 @@ This guide covers the whole apartment. For room-specific ideas, see [Christmas b
 
 **How tall:** leave 15–30 cm between the top of the tree and the ceiling for the topper.
 
-A real tree needs water every day; a cut tree can drink a liter or more a day in the first week. Check the stand's water level each morning — dry trees drop needles fast and become a fire risk.
+A real tree needs water every day; a cut tree can drink a liter or more a day in the first week. Check the stand's water level each morning — dry trees drop needles fast and become a fire risk. The NFPA's [winter holiday safety advice](https://www.nfpa.org/education-and-research/home-fire-safety/winter-holidays) is to keep a tree at least 3 feet (about 1 m) from any heat source.
 
 ## Decorate One Spot per Room
 

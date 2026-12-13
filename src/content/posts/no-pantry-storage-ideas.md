@@ -28,7 +28,7 @@ faqs:
 
 A pantry is not a room. It is a function: **one place where dry food lives, where you can see all of it, close to where you cook**. Plenty of kitchens with a walk-in pantry do this badly, and plenty of kitchens without one do it well.
 
-The problem in a kitchen with no pantry is almost never the total volume. It is that the food is distributed across four cupboards, a drawer and a box on top of the fridge, so nobody can see what they own, things get bought twice, and the pasta at the back goes out of date unnoticed.
+The problem in a kitchen with no pantry is almost never the total volume. It is that the food is distributed across four cupboards, a drawer and a box on top of the fridge, so nobody can see what they own, things get bought twice, and the pasta at the back goes out of date unnoticed. The fridge has the same problem, and [small fridge organization](/post/small-fridge-organization/) fixes it shelf by shelf.
 
 So the first move costs nothing.
 

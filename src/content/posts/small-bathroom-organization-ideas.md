@@ -56,7 +56,7 @@ The trap usually splits the cabinet into a left and a right zone, so organize ea
 
 **Example:** a vanity has 48 cm of internal width, but the trap and hinges leave two 18 cm side zones. A 45 cm drawer unit chosen from the product listing would not fit. Two 15 cm bins would.
 
-Make a paper template of any organizer's footprint and lay it in the cabinet to check that the doors close and the bin lifts out past the hinges. Never block the shutoff valves, and if you find damp or swollen board, fix the leak before filling the cabinet.
+Make a paper template of any organizer's footprint and lay it in the cabinet to check that the doors close and the bin lifts out past the hinges. Never block the shutoff valves, and if you find damp or swollen board, fix the leak before filling the cabinet ([EPA guidance on moisture and mold](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
 
 Inside, group by broad category — hair, skin, dental, first aid, cleaning, backups — so everyone in the house can put things back without thinking. Clear bins show what's running low; opaque baskets look calmer on open shelves. Cleaning products go in a lockable cabinet or on a high shelf, out of children's reach.
 

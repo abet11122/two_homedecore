@@ -51,7 +51,7 @@ Holiday lighting in a bedroom should be lower and warmer than the rest of the ho
 - Put lights on a **plug-in timer** set to switch off by bedtime, or buy a battery set with a built-in 6-hours-on timer.
 - Keep transformers and plugs on the floor or a shelf, never on the bed or under a pillow.
 - Buy lights with a recognized safety mark (UL or ETL in the US, CE/UKCA in Europe and the UK), and throw out any set with cracked bulbs or bare wire.
-- Use flameless LED candles instead of real ones. Bedrooms are full of fabric, and people fall asleep.
+- Use flameless LED candles instead of real ones. Bedrooms are full of fabric, and people fall asleep. The U.S. Fire Administration's [winter holiday fire safety advice](https://www.usfa.fema.gov/downloads/pdf/publications/winter_holiday_fire_safety_flyer.pdf) recommends battery candles wherever possible.
 
 A single dimmable bedside lamp with a warm bulb, plus one string of lights, is enough. Turn off the overhead light for the season and the room changes immediately.
 

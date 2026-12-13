@@ -91,7 +91,7 @@ Drying is where most small laundry spaces fail.
 - **Tension rod or hanging rail** — hang shirts on hangers straight from the machine.
 - **Freestanding wing rack** — cheapest, but takes floor space. Store it behind a door.
 
-Damp laundry indoors adds a lot of moisture to the air. Open a window, run an extractor fan or use a dehumidifier to avoid condensation and mold on cold walls.
+Damp laundry indoors adds a lot of moisture to the air. Open a window, run an extractor fan or use a dehumidifier to avoid condensation and mold on cold walls. The EPA's [guide to mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) explains why.
 
 <!-- [ADD YOUR PHOTO: your drying setup in use] {file: photo-2} -->
 

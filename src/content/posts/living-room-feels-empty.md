@@ -39,7 +39,7 @@ A room is read vertically as well as in plan. Most rooms that feel empty have pl
 
 What fills it:
 
-- **A floor lamp.** The single most effective object, because it occupies height and throws light onto the wall behind it.
+- **A floor lamp.** The single most effective object, because it occupies height and throws light onto the wall behind it. No ceiling light? See [how to light a living room from the sockets](/post/living-room-no-overhead-light/).
 - **A tall plant,** or a small tree in a heavy pot.
 - **A bookcase or tall shelf unit.**
 - **Art hung at the right height** — centred at about 145 cm, which is exactly the band in question. [How high to hang art](/post/how-high-to-hang-art/) has the arithmetic.

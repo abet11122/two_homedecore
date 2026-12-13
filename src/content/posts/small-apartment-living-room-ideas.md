@@ -99,7 +99,7 @@ For more space-finding ideas, see [small apartment organization ideas](/post/sma
 
 1. **Overhead:** a simple fitting for cleaning and daytime.
 2. **Mid-height:** a table lamp on a side table or console.
-3. **Floor lamp:** beside the sofa or in a corner, for reading and evening light.
+3. **Floor lamp:** beside the sofa or in a corner, for reading and evening light. With a spare cupboard, you can [turn a closet into a reading nook](/post/closet-reading-nook/) instead.
 
 Warm-white 2700K bulbs. Turn off the overhead in the evening and the room immediately feels larger and calmer.
 

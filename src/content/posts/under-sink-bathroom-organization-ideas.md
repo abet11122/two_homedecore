@@ -35,7 +35,7 @@ The difficult part of under-sink bathroom storage is the space you cannot use. P
 
 ## Empty, inspect, and sort the cabinet
 
-Remove everything. If the base is damp, stained, or soft, address the leak or damage before putting products back. Check product dates and labels, and dispose of unwanted items according to their packaging and local guidance. Keep daily toiletries, occasional supplies, and cleaning products in separate groups so you can see how much space each really needs.
+Remove everything. If the base is damp, stained, or soft, address the leak or damage before putting products back. The EPA's [guide to mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) says to fix leaks and dry wet materials within 24–48 hours. Check product dates and labels, and dispose of unwanted items according to their packaging and local guidance. Keep daily toiletries, occasional supplies, and cleaning products in separate groups so you can see how much space each really needs.
 
 Check cleaning-product labels for storage directions. Keep them in their original containers, never mix products, and choose a location that children and pets cannot access. A cabinet lock or a higher secured location may be needed in your household.
 

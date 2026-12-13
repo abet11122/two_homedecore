@@ -95,7 +95,7 @@ The pattern, as in [rental kitchen makeover](/post/rental-kitchen-makeover/): sp
 
 ## One thing worth raising with the landlord
 
-If the extractor fan is weak or missing, that is their problem and it is worth reporting in writing. Poor ventilation causes mould, mould causes disputes at the end of a tenancy, and a documented report protects you. It also does more for the room than anything in this article.
+If the extractor fan is weak or missing, that is their problem and it is worth reporting in writing. Poor ventilation causes mould, mould causes disputes at the end of a tenancy, and a documented report protects you. The EPA's [guide to mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) explains why moisture control is the fix. It also does more for the room than anything in this article.
 
 <!-- [ADD YOUR PHOTO: the same view after the changes] {file: photo-2} -->
 

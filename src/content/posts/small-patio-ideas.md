@@ -70,7 +70,7 @@ Floor space is the thing you do not have, so the planting goes up the walls.
 
 Wall-mounted pots, a vertical planter, a shelf of herbs by the kitchen door, hanging baskets on sturdy brackets. The ground stays clear for people, and the greenery still reads as a garden.
 
-The weight and watering notes in [balcony container garden ideas](/post/balcony-container-garden-ideas/) apply here too — large containers are far more forgiving than small ones, and anything wall-mounted needs a fixing rated for the wet weight.
+The weight and watering notes in [balcony container garden ideas](/post/balcony-container-garden-ideas/) apply here too — large containers are far more forgiving than small ones, and anything wall-mounted needs a fixing rated for the wet weight. For pot sizes and compost, see the [RHS guide to growing plants in containers](https://www.rhs.org.uk/container-gardening/growing-plants-in-containers).
 
 ## Light it, or lose half the year
 

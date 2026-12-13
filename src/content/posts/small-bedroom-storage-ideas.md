@@ -43,7 +43,7 @@ Pull out one category at a time and sort it into three groups:
 
 Get rid of what you don't need before buying anything. Then note the size of what remains: a stack of jumpers needs a 30 cm deep shelf, a spare duvet needs a 60 × 40 × 20 cm bag, a pair of boots needs 40 cm of height.
 
-Daily things go at waist-to-shoulder height near where you use them. Seasonal things can go under the bed, on top of the wardrobe or in an ottoman bed.
+Daily things go at waist-to-shoulder height near where you use them. Seasonal things can go under the bed, on top of the wardrobe or in an ottoman bed. Before buying more storage, a [small closet declutter](/post/small-closet-declutter/) often frees more space than any organizer.
 
 ## Step 2: Map the Room's Moving Parts
 

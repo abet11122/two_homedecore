@@ -90,7 +90,7 @@ Balconies are built for a certain load, and that varies with the building's age 
 
 - **Wet soil weighs about 1–1.5 kg per liter.** A 50-liter planter can weigh 60 kg or more after watering.
 - **Heavy pots go against the building wall**, not at the outer edge or on the railing.
-- **Use lightweight potting mix** and plastic or fiberglass pots for anything large.
+- **Use lightweight potting mix** and plastic or fiberglass pots for anything large. The [RHS container guide](https://www.rhs.org.uk/container-gardening/growing-plants-in-containers) notes that plastic is lighter than terracotta and holds moisture better.
 - **No open flames or charcoal barbecues** where building or fire rules prohibit them, which many apartment buildings do.
 
 Which plants survive balcony wind, how often containers need water, and how to stop runoff dripping on the neighbor below are covered in [balcony container garden ideas](/post/balcony-container-garden-ideas/). One check before buying anything green: count the hours of direct sun. A north-facing balcony in the northern hemisphere is a shade garden.

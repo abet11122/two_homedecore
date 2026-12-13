@@ -120,7 +120,7 @@ Unlined or lightly lined linen curtains in sand or oatmeal filter daylight softl
 
 ### 15. Leave space
 
-Earthy rooms look calm when objects have room around them. Keep the dresser to three or four things and leave one wall mostly bare.
+Earthy rooms look calm when objects have room around them. Keep the dresser to three or four things and leave one wall mostly bare. For a paler take on the same idea, see [neutral bedroom ideas that feel calm, not flat](/post/neutral-bedroom-ideas/).
 
 ## Getting the Look in a Rental
 

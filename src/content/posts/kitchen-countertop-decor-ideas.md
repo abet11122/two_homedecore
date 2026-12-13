@@ -34,7 +34,7 @@ A counter is a work surface first, so decor that has to be moved every time you 
 
 ## First: clear it, then put back only daily things
 
-Take everything off the counters and wipe them. Put back only what gets used every day — usually the kettle or coffee maker and a utensil crock. Appliances used weekly or less, like a mixer, toaster or blender, go into a cupboard. What's left is the base you're decorating around, and in most kitchens it's less than you expect. [Small kitchen organization ideas](/post/small-kitchen-organization-ideas/) covers where the rest goes.
+Take everything off the counters and wipe them. Put back only what gets used every day — usually the kettle or coffee maker and a utensil crock. Appliances used weekly or less, like a mixer, toaster or blender, go into a cupboard. What's left is the base you're decorating around, and in most kitchens it's less than you expect. [Small kitchen organization ideas](/post/small-kitchen-organization-ideas/) covers where the rest goes. If coffee is the daily ritual, a [small home coffee station](/post/home-coffee-station-small-kitchen/) gives it one tidy corner.
 
 ## The counter, zone by zone
 

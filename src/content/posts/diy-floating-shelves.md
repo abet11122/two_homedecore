@@ -37,7 +37,7 @@ A floating shelf hides its supports, which makes its real capacity difficult to 
 
 List the objects you intend to store and weigh the heaviest group, including books, planters, and containers. Add the shelf's own weight. If the objects may change later, plan for the heavier likely use rather than the decorative items in a product photo. Keep the load within the complete system's rating for your wall type, including the bracket and fixings.
 
-A shelf for a few small objects has a different job from a book shelf. If you cannot find a rating for the proposed combination of wall, bracket, and fixings, choose a supported or freestanding unit or ask a qualified installer to assess the wall.
+A shelf for a few small objects has a different job from a book shelf. If you cannot find a rating for the proposed combination of wall, bracket, and fixings, choose a supported or freestanding unit or ask a qualified installer to assess the wall. For styling a shelf that only holds small objects, see [trinket shelf ideas](/post/trinket-shelf-ideas/).
 
 ## 2. Measure the Full Space
 

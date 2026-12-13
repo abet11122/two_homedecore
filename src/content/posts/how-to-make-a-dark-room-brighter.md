@@ -65,7 +65,7 @@ Some other surface decisions that matter more than they sound:
 
 ## 3. Build the evening light
 
-Once the sun is down, the room is only as good as its lamps, and one bright ceiling fitting is the worst possible answer. It flattens everything and throws shadows upward.
+Once the sun is down, the room is only as good as its lamps, and one bright ceiling fitting is the worst possible answer. It flattens everything and throws shadows upward. If there is no ceiling light at all, [lighting a living room from the sockets](/post/living-room-no-overhead-light/) covers how many lamps and lumens you need.
 
 Use **three sources at three heights**:
 

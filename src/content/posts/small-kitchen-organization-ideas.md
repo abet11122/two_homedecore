@@ -124,11 +124,11 @@ The space under base cabinets, behind the kick plate, is usually 8–10 cm tall.
 
 ### 17. Slide a rolling cart into a narrow gap
 
-A 12–20 cm wide rolling cart fits between the fridge and the wall or beside the cooker. It holds oils, spices, cans or cleaning supplies. Measure the gap at its narrowest point, including skirting and any hose or cable.
+A 12–20 cm wide rolling cart fits between the fridge and the wall or beside the cooker. It holds oils, spices, cans or cleaning supplies. Measure the gap at its narrowest point, including skirting and any hose or cable. Inside the fridge, [small fridge organization](/post/small-fridge-organization/) sorts food by the coldest and warmest shelves.
 
 ## Set a Counter Limit
 
-Decide how many things can stay on the counter — two or three is a good target. Usually the kettle or coffee maker, a utensil crock and maybe a fruit bowl. The toaster, blender and mixer go into a base cabinet or onto a shelf. A clear counter is more usable for cooking and quicker to wipe.
+Decide how many things can stay on the counter — two or three is a good target. Usually the kettle or coffee maker, a utensil crock and maybe a fruit bowl. The toaster, blender and mixer go into a base cabinet or onto a shelf. A clear counter is more usable for cooking and quicker to wipe. Grouping the coffee things into one [coffee station](/post/home-coffee-station-small-kitchen/) keeps them off the rest of the counter.
 
 ## Why Kitchen Organizers Fail
 - **Buying organizers before decluttering.** You'll organize things you don't use.

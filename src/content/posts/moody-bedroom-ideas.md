@@ -53,7 +53,7 @@ If painting the ceiling feels like a step too far, a tone or two lighter than th
 
 Deep green, ink blue, charcoal, aubergine, oxblood, dark olive. All work. What decides whether the result feels intimate or chilly is the undertone.
 
-A green with some yellow in it, a blue leaning slightly warm or grey, a brown-black rather than a blue-black. Pure cool darks can read as severe, particularly in a north-facing room where the daylight is already cool.
+A green with some yellow in it, a blue leaning slightly warm or grey, a brown-black rather than a blue-black. Pure cool darks can read as severe, particularly in a north-facing room where the daylight is already cool. The same warm darks work in a kitchen: see the [dark cottagecore kitchen, rental edition](/post/dark-cottagecore-kitchen/).
 
 Test large samples — A4 at minimum — on the darkest wall, and look at them under your own bulbs at night as well as in daylight. Dark colours shift far more between light sources than pale ones do. The testing method in [small bathroom paint colors](/post/small-bathroom-paint-colors/) applies here too.
 

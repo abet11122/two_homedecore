@@ -83,7 +83,7 @@ A closet is a small, enclosed space full of fabric, which changes the lighting r
 - **LED only.** LED bulbs run far cooler than halogen or incandescent ones, and a hot bulb near a cushion is a fire risk.
 - **Keep every bulb clear of fabric**, cushions and books.
 - **A plug-in or rechargeable wall light** mounted on a side wall, about 30–40 cm above your shoulder when seated, so it falls over your shoulder onto the page. Rechargeable ones need no socket at all.
-- **Warm white, 2700–3000K, around 800 lumens** for reading. Lower is cosy; you need enough to read without squinting.
+- **Warm white, 2700–3000K, around 800 lumens** for reading. Lower is cosy; you need enough to read without squinting. The U.S. Department of Energy's [guide to efficient lighting](https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921.pdf) explains how to shop by lumens rather than watts.
 - **Do not wire anything in** if you rent. Plug-in lights leave with you.
 
 A smart plug can switch a plug-in nook lamp from outside the closet. For more on lamp placement and bulb colour, see [how to brighten a dark room](/post/how-to-make-a-dark-room-brighter/).

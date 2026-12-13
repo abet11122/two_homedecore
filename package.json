@@ -12,7 +12,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "photos": "node scripts/process-photos.mjs",
-    "halloween": "node scripts/halloween-noindex.mjs"
+    "halloween": "node scripts/halloween-noindex.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.3.8",

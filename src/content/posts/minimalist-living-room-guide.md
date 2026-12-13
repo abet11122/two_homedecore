@@ -54,7 +54,7 @@ You need four things: somewhere to sit, somewhere to put things down, somewhere 
 
 **Extra seating.** One accent chair, or a pair of simple wooden chairs. That's enough for most days. A pouf or stool that tucks under a console covers guests.
 
-**The coffee table.** About two-thirds the length of the sofa, with visible legs. Natural wood or stone ages well. Round tables are easier to walk around in a tight room.
+**The coffee table.** About two-thirds the length of the sofa, with visible legs. Natural wood or stone ages well. Round tables are easier to walk around in a tight room. For a warmer, wood-led version of this look, see [what defines a Japandi living room](/post/japandi-living-room-ideas/).
 
 **Storage.** One closed unit — a sideboard, low cabinet or media console with doors. This is where minimalism actually lives. Open shelves are fine, but style them with space between objects.
 

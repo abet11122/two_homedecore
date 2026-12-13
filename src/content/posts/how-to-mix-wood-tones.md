@@ -39,7 +39,7 @@ Hold a sheet of plain white printer paper against the wood in daylight. The whit
 
 - **Warm** — red, orange or yellow against the white. Cherry, teak, mahogany, most pine, honey oak.
 - **Cool** — grey, violet or ashy. Grey-washed oak, some walnut, limed ash, driftwood finishes.
-- **Neutral** — neither. Untreated white oak, maple, much new birch ply.
+- **Neutral** — neither. Untreated white oak, maple, much new birch ply. Pale neutral woods like these are the base of a [Japandi living room](/post/japandi-living-room-ideas/).
 
 A dark warm walnut and a pale warm oak will sit together comfortably despite being nothing like the same colour, because they are leaning the same way. A warm honey pine next to a cool grey oak will fight, even though they are closer in value.
 

@@ -77,7 +77,7 @@ Cut 2–3 cm off the trunk before putting it in the stand, fill it with water st
 
 ### 6. Turn off the ceiling light
 
-In the evening, use the tree, lamps and candles only. A bright overhead light makes even the best-decorated room feel flat.
+In the evening, use the tree, lamps and candles only. A bright overhead light makes even the best-decorated room feel flat. Keep a real tree at least 3 feet (about 1 m) from radiators, fires and candles, as the [U.S. Fire Administration advises](https://www.usfa.fema.gov/downloads/pdf/publications/winter_holiday_fire_safety_flyer.pdf).
 
 ### 7. Add lights at different heights
 

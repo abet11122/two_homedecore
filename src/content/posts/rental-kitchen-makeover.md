@@ -47,7 +47,7 @@ Two changes:
 
 **Add light under the cabinets.** A rechargeable or plug-in LED strip under the wall units lights the worktop where you actually work and makes the counter read as a surface rather than a shadow. No wiring, no fixings beyond adhesive clips.
 
-More on bulb choice in [how to make a dark room brighter](/post/how-to-make-a-dark-room-brighter/).
+More on bulb choice in [how to make a dark room brighter](/post/how-to-make-a-dark-room-brighter/). For a moody look that still comes off at move-out, see the [dark cottagecore kitchen, rental edition](/post/dark-cottagecore-kitchen/).
 
 ## 2. The handles
 

@@ -131,7 +131,7 @@ A small pan of water with orange peel, cinnamon sticks, cloves and a little rose
 - **Decorating the prep counter.** Keep it clear for cooking.
 - **Garland above the cooker.** Heat and steam rise.
 - **Felt and paper decorations near the sink.** They won't survive.
-- **Real candles near tea towels or paper.** Use LED candles.
+- **Real candles near tea towels or paper.** Use LED candles. The NFPA's [candle safety advice](https://www.nfpa.org/education-and-research/home-fire-safety/candles) is to keep a flame at least 12 inches (30 cm) from anything that can burn.
 - **Cables trailing across the counter.** Use battery lights.
 
 <!-- [ADD YOUR PHOTO: your kitchen fully decorated] {file: photo-3} -->

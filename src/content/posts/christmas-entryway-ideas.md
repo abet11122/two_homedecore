@@ -60,7 +60,7 @@ A plain coir mat on top of a larger plaid or striped outdoor rug looks smart and
 
 ### 4. Frame the door (if you have space)
 
-A garland around the door frame, held with clear adhesive hooks, makes a big impact. Keep it clear of the hinges and lock. Planters with small fir trees or winter greenery on each side of the door work on a wide step, but don't block a shared hallway or fire route.
+A garland around the door frame, held with clear adhesive hooks, makes a big impact. Keep it clear of the hinges and lock. Planters with small fir trees or winter greenery on each side of the door work on a wide step, but don't block a shared hallway or fire route. To keep the doorstep looking good after Christmas, see [winter front porch decor](/post/winter-front-porch-decor/).
 
 ## Inside the Entry
 

@@ -100,7 +100,7 @@ A full-size fridge can give each category a shelf. A small or under-counter one 
 
 **Defrost the ice box.** Many small fridges have a freezer compartment that frosts up. Once the ice is about 5 mm (¼ in) thick, it is wasting space and making the fridge work harder, so defrost it.
 
-Check the temperature while you are at it. UK food safety guidance says below 5°C; US guidance says 40°F (4°C) or lower. The number on the dial is not a temperature, so put a thermometer on the middle shelf and read it the next morning.
+Check the temperature while you are at it. UK food safety guidance says below 5°C; [US guidance](https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety) says 40°F (4°C) or lower. The number on the dial is not a temperature, so put a thermometer on the middle shelf and read it the next morning.
 
 ## Containers worth buying, and the ones that are not
 

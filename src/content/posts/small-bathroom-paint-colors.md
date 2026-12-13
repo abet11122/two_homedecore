@@ -43,7 +43,7 @@ Sheen, from most to least suitable:
 | Gloss | Durable, but shows every flaw in the wall |
 | Matt emulsion | Avoid, whatever the colour |
 
-Ventilation does more for a bathroom's walls than any paint. If the extractor is weak or there isn't one, that is the actual problem.
+Ventilation does more for a bathroom's walls than any paint. If the extractor is weak or there isn't one, that is the actual problem. The EPA's [guide to mold and moisture](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) puts it simply: control the moisture and you control the mold.
 
 ## Then reflectance, not colour
 

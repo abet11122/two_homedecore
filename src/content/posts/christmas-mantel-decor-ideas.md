@@ -71,7 +71,7 @@ Then stop. **Leave about a third of the shelf visible.** Empty shelf is what mak
 
 A mantel is usually at eye level in a dark corner of the room in December, which makes it the single best place in a living room for warm light.
 
-- **Candles** in varied heights, if the clearances allow it. LED tapers where they do not, or where the room has children or pets.
+- **Candles** in varied heights, if the clearances allow it. LED tapers where they do not, or where the room has children or pets. The NFPA's [candle safety advice](https://www.nfpa.org/education-and-research/home-fire-safety/candles) is to keep a flame at least 12 inches (30 cm) from anything that can burn.
 - **A string of warm white lights** worked through the garland. Battery-powered avoids a cable down the chimney breast.
 - **2700K bulbs**, not cool white. Cold light makes greenery look grey and metallics look cheap — [how to make a dark room brighter](/post/how-to-make-a-dark-room-brighter/) covers why.
 
