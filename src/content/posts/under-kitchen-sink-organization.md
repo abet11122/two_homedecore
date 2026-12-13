@@ -4,6 +4,7 @@ description: "How to organize the cupboard under a kitchen sink: measure around 
 category: kitchen
 tags: ["kitchen organization", "kitchen storage", "small kitchen", "organization", "renter-friendly"]
 publishDate: 2026-12-17
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-17
 heroImage: "photo-1554190797-85a5ca43f7f6"
 heroImageAlt: "A bright kitchen sink with a stainless basin, white cabinets below and a window above"

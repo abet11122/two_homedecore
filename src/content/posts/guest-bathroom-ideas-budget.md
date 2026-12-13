@@ -4,6 +4,7 @@ description: "Guest bathroom ideas on a budget: fresh towels, a hook, a clear sh
 category: bathroom
 tags: ["small bathrooms", "bathroom ideas", "budget decor"]
 publishDate: 2027-04-02
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5860599"
 heroImageAlt: "A bathroom with green tiled walls, a sink with soap bottles, plants and white towels"
 pinImage: "pexels-5860599"

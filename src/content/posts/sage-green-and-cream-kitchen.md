@@ -4,6 +4,7 @@ description: "Get the sage green and cream kitchen look in a rental or on a budg
 category: kitchen
 tags: ["kitchen", "color", "renter-friendly", "small kitchen", "budget decor"]
 publishDate: 2026-12-31
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-31
 heroImage: "photo-1770989231010-c736f3aeffd2"
 heroImageAlt: "A bright kitchen with pale sage green cabinets, white walls, open shelves and a round wooden table"

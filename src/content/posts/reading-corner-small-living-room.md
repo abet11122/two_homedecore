@@ -4,6 +4,7 @@ description: "Create a reading corner in a small living room: the right chair, a
 category: living-room
 tags: ["living room ideas", "reading nook", "small apartments"]
 publishDate: 2027-03-17
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-14540918"
 heroImageAlt: "A leather armchair in a corner beside a bookshelf and a floor lamp"
 pinImage: "pexels-14540918"

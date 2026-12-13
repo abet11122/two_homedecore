@@ -4,6 +4,7 @@ description: "Dorm room storage ideas that respect housing rules: bed risers, un
 category: small-spaces
 tags: ["storage", "small spaces", "renter friendly", "bedroom organization"]
 publishDate: 2027-04-14
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5137986"
 heroImageAlt: "A shared dorm room with bunk beds, privacy curtains and built-in drawers"
 pinImage: "pexels-5137986"

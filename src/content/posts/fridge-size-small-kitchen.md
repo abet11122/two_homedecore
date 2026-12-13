@@ -4,6 +4,7 @@ description: "Choose a fridge for a small kitchen: measure the space, door swing
 category: kitchen
 tags: ["small kitchens", "measurements", "appliances"]
 publishDate: 2027-02-10
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5825422"
 heroImageAlt: "A light apartment kitchen with a refrigerator beside white cabinets and the stove"
 pinImage: "pexels-5825422"

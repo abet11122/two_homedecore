@@ -4,6 +4,7 @@ description: "Will a queen bed fit? Small bedroom layouts for a queen bed by roo
 category: bedroom
 tags: ["small bedrooms", "furniture layout", "bedroom ideas"]
 publishDate: 2027-01-18
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-27363157"
 heroImageAlt: "A bed with a nightstand beside it in a compact bedroom"
 pinImage: "pexels-27363157"

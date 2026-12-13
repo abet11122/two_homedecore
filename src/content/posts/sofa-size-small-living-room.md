@@ -4,6 +4,7 @@ description: "Choose a sofa size for a small living room: width, depth, arm widt
 category: living-room
 tags: ["living room ideas", "measurements", "small apartments", "furniture layout"]
 publishDate: 2027-02-17
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-18470969"
 heroImageAlt: "A small apartment living room with a beige sofa, coffee table and TV"
 pinImage: "pexels-18470969"

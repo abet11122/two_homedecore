@@ -4,6 +4,7 @@ description: "Under-bed storage ideas for small bedrooms by clearance: what fits
 category: bedroom
 tags: ["bedroom organization", "small bedrooms", "storage"]
 publishDate: 2027-01-13
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-10024090"
 heroImageAlt: "A white bed frame with built-in storage drawers underneath in a modern bedroom"
 pinImage: "pexels-10024090"

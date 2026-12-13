@@ -4,6 +4,7 @@ description: "Small bathroom tile ideas that make the room look bigger: large-fo
 category: bathroom
 tags: ["small bathrooms", "bathroom ideas", "tile"]
 publishDate: 2027-03-12
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5316972"
 heroImageAlt: "A small bathroom with white subway tile walls and a black and white patterned feature wall in the shower"
 pinImage: "pexels-5316972"

@@ -4,6 +4,7 @@ description: "Breakfast nook ideas for small kitchens: corner benches, round tab
 category: kitchen
 tags: ["small kitchens", "kitchen ideas", "dining"]
 publishDate: 2027-03-05
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-14715829"
 heroImageAlt: "A wooden table and chairs next to kitchen cabinets"
 pinImage: "pexels-14715829"

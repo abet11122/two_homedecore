@@ -4,6 +4,7 @@ description: "Warm white vs bright white paint by room and light direction: what
 category: diy-decor
 tags: ["paint colors", "color", "small spaces"]
 publishDate: 2027-03-03
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5691707"
 heroImageAlt: "A paint roller and brush resting on a tray of white paint"
 pinImage: "pexels-5691707"

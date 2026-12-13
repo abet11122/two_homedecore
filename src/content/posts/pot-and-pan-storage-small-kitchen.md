@@ -4,6 +4,7 @@ description: "Pot and pan storage for small kitchens: deep drawers, vertical rac
 category: kitchen
 tags: ["kitchen organization", "small kitchens", "storage"]
 publishDate: 2027-01-29
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-2868977"
 heroImageAlt: "Frying pans and pots in stainless steel and copper hanging from a kitchen pot rack"
 pinImage: "pexels-2868977"

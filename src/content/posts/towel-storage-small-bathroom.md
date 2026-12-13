@@ -4,6 +4,7 @@ description: "Towel storage for small bathrooms: hooks, bars and rails for towel
 category: bathroom
 tags: ["bathroom organization", "small bathrooms", "storage"]
 publishDate: 2027-02-05
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-4210315"
 heroImageAlt: "Towels hanging on a wooden hanger above a basket of bathroom products"
 pinImage: "pexels-4210315"

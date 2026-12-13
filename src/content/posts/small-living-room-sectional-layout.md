@@ -4,6 +4,7 @@ description: "Small living room layouts with a sectional: corner, floating and f
 category: living-room
 tags: ["living room ideas", "furniture layout", "small apartments"]
 publishDate: 2027-03-08
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-7160605"
 heroImageAlt: "A beige sectional sofa in a bright contemporary living room"
 pinImage: "pexels-7160605"

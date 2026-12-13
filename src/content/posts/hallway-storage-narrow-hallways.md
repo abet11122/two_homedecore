@@ -4,6 +4,7 @@ description: "Storage for narrow hallways by depth: hooks, shallow shoe cabinets
 category: entryway
 tags: ["entryway ideas", "storage", "small apartments"]
 publishDate: 2027-02-22
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-8112993"
 heroImageAlt: "Coats and a hat hanging on a wall above a rattan bench with boots"
 pinImage: "pexels-8112993"

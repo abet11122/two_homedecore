@@ -4,6 +4,7 @@ description: "What size curtains for a small window: rod width, curtain width fo
 category: living-room
 tags: ["window treatments", "curtains", "small spaces", "measurements"]
 publishDate: 2027-02-03
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-15686993"
 heroImageAlt: "Sunlight coming through a sheer curtain at a window with a wooden frame"
 pinImage: "pexels-15686993"

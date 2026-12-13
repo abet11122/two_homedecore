@@ -4,6 +4,7 @@ description: "Walk-in shower ideas for small bathrooms: minimum sizes, fixed gla
 category: bathroom
 tags: ["small bathrooms", "bathroom ideas", "renovation"]
 publishDate: 2027-03-24
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-8583810"
 heroImageAlt: "A white tiled walk-in shower with a mosaic floor and a glass panel"
 pinImage: "pexels-8583810"

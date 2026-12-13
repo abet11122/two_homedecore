@@ -4,6 +4,7 @@ description: "Paper clutter organization for small homes: an inbox, a to-do tray
 category: small-spaces
 tags: ["organization", "decluttering", "january", "small apartments", "home office"]
 publishDate: 2027-01-08
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5668469"
 heroImageAlt: "Notebook, clipboard and papers on a desk beside coloured folders and pens"
 pinImage: "pexels-5668469"

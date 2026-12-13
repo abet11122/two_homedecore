@@ -4,6 +4,7 @@ description: "A spring cleaning checklist for small apartments: top-to-bottom or
 category: small-spaces
 tags: ["cleaning", "small apartments", "spring", "organization"]
 publishDate: 2027-03-01
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-7447684"
 heroImageAlt: "Bottles of household cleaning products lined up together"
 pinImage: "pexels-7447684"

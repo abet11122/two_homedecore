@@ -4,6 +4,7 @@ description: "Which paint survives steam, why light reflectance beats colour cho
 category: bathroom
 tags: ["bathroom", "paint colors", "small spaces", "styling", "renter-friendly"]
 publishDate: 2026-11-12
+noindex: true # index-freeze-2026-12 (thin): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-11-12
 heroImage: "photo-1763485956235-0f9a1217f58c"
 pinImage: "photo-1763485956235-0f9a1217f58c"

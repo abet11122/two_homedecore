@@ -4,6 +4,7 @@ description: "Make a small primary bedroom feel calm: clear surfaces, a limited 
 category: bedroom
 tags: ["small bedrooms", "bedroom ideas", "calm home"]
 publishDate: 2027-02-26
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-19836792"
 heroImageAlt: "A minimalist bedroom with neutral tones, soft bedding and modern art"
 pinImage: "pexels-19836792"

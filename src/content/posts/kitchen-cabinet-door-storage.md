@@ -4,6 +4,7 @@ description: "Twelve ways to use the inside of kitchen cabinet doors without dri
 category: kitchen
 tags: ["kitchen storage", "kitchen organization", "small kitchen", "renter-friendly", "organization"]
 publishDate: 2026-12-15
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-15
 heroImage: "photo-1769028420184-b9108e2a32d8"
 heroImageAlt: "A woman reaching into an open upper kitchen cabinet with a wooden door"

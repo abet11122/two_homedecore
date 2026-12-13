@@ -4,6 +4,7 @@ description: "Storage headboard ideas for small bedrooms: bookcase headboards, s
 category: bedroom
 tags: ["small bedrooms", "storage", "bedroom ideas"]
 publishDate: 2027-02-01
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-7535034"
 heroImageAlt: "A bed with an upholstered headboard against the wall near a mirror and bedside table"
 pinImage: "pexels-7535034"

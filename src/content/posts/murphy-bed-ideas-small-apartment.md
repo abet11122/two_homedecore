@@ -4,6 +4,7 @@ description: "Murphy bed ideas for small apartments: how much floor and ceiling 
 category: small-spaces
 tags: ["small apartments", "studio apartment", "furniture layout", "bedroom ideas"]
 publishDate: 2027-03-31
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-6447393"
 heroImageAlt: "A contemporary studio apartment with a brick wall, bed and a counter with stools by a window"
 pinImage: "pexels-6447393"

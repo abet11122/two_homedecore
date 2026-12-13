@@ -4,6 +4,7 @@ description: "Corner bedroom ideas for the awkward empty corner: a reading chair
 category: bedroom
 tags: ["small bedrooms", "bedroom ideas", "furniture layout"]
 publishDate: 2027-02-08
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5825409"
 heroImageAlt: "A wicker chair in the corner of a bright room with a plant beside it"
 pinImage: "pexels-5825409"

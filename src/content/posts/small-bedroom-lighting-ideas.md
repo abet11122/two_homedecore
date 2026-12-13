@@ -4,6 +4,7 @@ description: "Light a small bedroom with no overhead light: plug-in wall lights,
 category: bedroom
 tags: ["lighting", "small bedrooms", "renter friendly", "bedroom ideas"]
 publishDate: 2027-01-25
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-4913538"
 heroImageAlt: "A glowing lamp on a bedside table in a cosy bedroom with soft textiles"
 pinImage: "pexels-4913538"

@@ -4,6 +4,7 @@ description: "Blackout vs room-darkening curtains: what each blocks, who needs w
 category: bedroom
 tags: ["window treatments", "curtains", "sleep", "bedroom ideas"]
 publishDate: 2027-01-20
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5834026"
 heroImageAlt: "A dim room with curtains drawn closed across the window"
 pinImage: "pexels-5834026"

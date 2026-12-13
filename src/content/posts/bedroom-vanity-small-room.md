@@ -4,6 +4,7 @@ description: "Bedroom vanity ideas for small rooms: compact and wall-mounted van
 category: bedroom
 tags: ["small bedrooms", "bedroom ideas", "storage"]
 publishDate: 2027-02-15
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-7018392"
 heroImageAlt: "An empty vanity table under a round mirror next to a cosy armchair in a bedroom"
 pinImage: "pexels-7018392"

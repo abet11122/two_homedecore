@@ -4,6 +4,7 @@ description: "Spice storage ideas for small kitchens: compare a drawer insert, d
 category: kitchen
 tags: ["kitchen organization", "small kitchens", "storage"]
 publishDate: 2027-01-22
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-4112617"
 heroImageAlt: "Glass spice jars and wooden containers on a blue kitchen spice rack"
 pinImage: "pexels-4112617"

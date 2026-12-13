@@ -4,6 +4,7 @@ description: "Paint a large abstract canvas that suits the room: the size to buy
 category: diy-decor
 tags: ["diy", "wall art", "living room", "renter-friendly", "budget decor"]
 publishDate: 2026-12-27
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-27
 heroImage: "photo-1646987916641-1f3c8992daa2"
 heroImageAlt: "A large abstract painting in navy, white and gold hanging above a pale sofa in a living room"

@@ -4,6 +4,7 @@ description: "Refresh a living room with deep olive, chocolate and warm cream fo
 category: living-room
 tags: ["living room", "living room decor", "color", "budget decor", "renter-friendly"]
 publishDate: 2026-12-29
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-29
 heroImage: "photo-1618219740975-d40978bb7378"
 heroImageAlt: "A brown sofa with patterned cushions in a living room with dark green walls and warm lamps"

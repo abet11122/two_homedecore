@@ -4,6 +4,7 @@ description: "No linen closet? Store sheets and towels by the room they are used
 category: small-spaces
 tags: ["storage", "small apartments", "bedroom organization", "bathroom organization"]
 publishDate: 2027-01-11
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-31902663"
 heroImageAlt: "A neat stack of folded white bed linen on a plain surface"
 pinImage: "pexels-31902663"

@@ -4,6 +4,7 @@ description: "Bathroom mirror ideas for small bathrooms: how wide and how high t
 category: bathroom
 tags: ["small bathrooms", "bathroom ideas", "measurements"]
 publishDate: 2027-02-24
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-20314957"
 heroImageAlt: "A round mirror above a sleek sink in a bathroom with green walls"
 pinImage: "pexels-20314957"

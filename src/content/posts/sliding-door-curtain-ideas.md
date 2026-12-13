@@ -4,6 +4,7 @@ description: "Curtain ideas for sliding glass doors: rod width and height, singl
 category: living-room
 tags: ["window treatments", "curtains", "living room ideas"]
 publishDate: 2027-03-29
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-7507143"
 heroImageAlt: "White curtains hanging beside glass sliding doors"
 pinImage: "pexels-7507143"

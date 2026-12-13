@@ -4,6 +4,7 @@ description: "Hidden storage for a small living room: storage ottomans, lift-top
 category: living-room
 tags: ["living room ideas", "storage", "small apartments"]
 publishDate: 2027-02-12
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-6489097"
 heroImageAlt: "A living room with built-in cupboards and shelves beside a window"
 pinImage: "pexels-6489097"

@@ -4,6 +4,7 @@ description: "Curtains or blinds for a small bedroom: compare light control, flo
 category: bedroom
 tags: ["window treatments", "small bedrooms", "curtains"]
 publishDate: 2027-01-15
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-6289053"
 heroImageAlt: "Grey bedroom with daylight coming through window blinds onto a bed and a desk"
 pinImage: "pexels-6289053"

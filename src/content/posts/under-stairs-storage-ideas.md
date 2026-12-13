@@ -4,6 +4,7 @@ description: "Under-stairs storage ideas for small homes: pull-out drawers, a de
 category: entryway
 tags: ["storage", "entryway ideas", "small spaces"]
 publishDate: 2027-03-10
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-6670861"
 heroImageAlt: "A seat and shelves built into the space under a staircase"
 pinImage: "pexels-6670861"

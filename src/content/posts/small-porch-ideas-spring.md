@@ -4,6 +4,7 @@ description: "Small porch ideas for spring: pots of bulbs and hardy plants, a sl
 category: outdoor
 tags: ["porch decor", "spring", "outdoor", "small spaces"]
 publishDate: 2027-03-22
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5967865"
 heroImageAlt: "A sunny porch with comfortable chairs and potted plants"
 pinImage: "pexels-5967865"

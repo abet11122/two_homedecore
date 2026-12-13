@@ -4,6 +4,7 @@ description: "Small kitchen island ideas sized by the aisle around them: rolling
 category: kitchen
 tags: ["small kitchens", "kitchen ideas", "measurements"]
 publishDate: 2027-02-19
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-7147288"
 heroImageAlt: "A compact studio apartment kitchen with high stools at an island-style counter"
 pinImage: "pexels-7147288"

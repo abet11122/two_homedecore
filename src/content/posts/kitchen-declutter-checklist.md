@@ -4,6 +4,7 @@ description: "A kitchen declutter checklist for January: clear the counter, then
 category: kitchen
 tags: ["kitchen organization", "decluttering", "january", "small kitchens"]
 publishDate: 2027-01-04
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-8580786"
 heroImageAlt: "Glass jars and clear food containers lined up on a tidy kitchen counter"
 pinImage: "pexels-8580786"

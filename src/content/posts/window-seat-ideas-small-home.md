@@ -4,6 +4,7 @@ description: "Window seat ideas for small homes: seat height and depth, cushions
 category: small-spaces
 tags: ["small spaces", "storage", "reading nook", "living room ideas"]
 publishDate: 2027-04-05
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-15226810"
 heroImageAlt: "A cushioned bench seat with built-in bookshelves in a window bay"
 pinImage: "pexels-15226810"

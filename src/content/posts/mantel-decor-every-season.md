@@ -4,6 +4,7 @@ description: "Fireplace mantel decor for every season: keep a year-round base of
 category: seasonal
 tags: ["mantel decor", "seasonal decor", "living room ideas", "spring"]
 publishDate: 2027-04-12
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-34318082"
 heroImageAlt: "A fireplace with an elegantly decorated mantel"
 pinImage: "pexels-34318082"

@@ -4,6 +4,7 @@ description: "Set up a desk in a small space: screen height and distance, chair 
 category: home-office
 tags: ["home office", "small spaces", "desk setup", "work from home"]
 publishDate: 2027-01-27
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-30116608"
 heroImageAlt: "A white desk with a laptop and a large monitor in a minimalist workspace"
 pinImage: "pexels-30116608"

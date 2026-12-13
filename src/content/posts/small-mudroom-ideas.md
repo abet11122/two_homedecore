@@ -4,6 +4,7 @@ description: "Small mudroom ideas for a back door, side entry or corner: bench a
 category: entryway
 tags: ["entryway ideas", "storage", "spring", "small spaces"]
 publishDate: 2027-03-19
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-33622447"
 heroImageAlt: "A modern wooden coat rack with hooks above a shelf of shoe boxes"
 pinImage: "pexels-33622447"

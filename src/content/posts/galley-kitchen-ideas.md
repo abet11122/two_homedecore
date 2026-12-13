@@ -4,6 +4,7 @@ description: "Galley kitchen ideas that make a narrow kitchen feel wider: light 
 category: kitchen
 tags: ["small kitchens", "kitchen ideas", "galley kitchen"]
 publishDate: 2027-03-15
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-19857263"
 heroImageAlt: "A narrow white apartment kitchen with large windows at the far end"
 pinImage: "pexels-19857263"

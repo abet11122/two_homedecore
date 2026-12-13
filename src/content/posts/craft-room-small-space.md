@@ -4,6 +4,7 @@ description: "Craft room ideas for small spaces: a fold-down table or cart, pegb
 category: home-office
 tags: ["home office", "storage", "small spaces", "diy"]
 publishDate: 2027-04-09
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-6665039"
 heroImageAlt: "Sewing materials and tools laid out on a wooden table"
 pinImage: "pexels-6665039"

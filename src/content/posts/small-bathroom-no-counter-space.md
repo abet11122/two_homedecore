@@ -4,6 +4,7 @@ description: "Where things go when the basin has no counter: a shelf you will no
 category: bathroom
 tags: ["bathroom", "bathroom organization", "small spaces", "renter-friendly", "storage"]
 publishDate: 2026-12-19
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-19
 heroImage: "photo-1714399417136-d328f3ea14c7"
 heroImageAlt: "A small white basin with a narrow ledge holding a soap dispenser and cotton jars below a round mirror"

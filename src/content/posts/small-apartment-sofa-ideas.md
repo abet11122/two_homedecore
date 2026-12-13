@@ -4,6 +4,7 @@ description: "Small apartment sofa ideas by type: loveseat, apartment-size sofa,
 category: living-room
 tags: ["living room ideas", "small apartments", "studio apartment"]
 publishDate: 2027-04-07
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-5825536"
 heroImageAlt: "A sofa with cushions placed near a window in an apartment"
 pinImage: "pexels-5825536"

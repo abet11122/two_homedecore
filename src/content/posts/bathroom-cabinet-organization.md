@@ -4,6 +4,7 @@ description: "Organize a mirror cabinet and vanity drawers in a small bathroom: 
 category: bathroom
 tags: ["bathroom organization", "small bathrooms", "january", "decluttering"]
 publishDate: 2027-01-06
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-6487949"
 heroImageAlt: "Light bathroom with a white counter, a mirror above the sink and open shelves holding towels and containers"
 pinImage: "pexels-6487949"

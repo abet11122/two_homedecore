@@ -4,6 +4,7 @@ description: "How to use a bookcase to divide a studio or open-plan room: which 
 category: small-spaces
 tags: ["studio apartments", "small spaces", "furniture layout", "storage", "renter-friendly"]
 publishDate: 2026-12-22
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 updatedDate: 2026-12-22
 heroImage: "photo-1777896067223-9990008a07d7"
 heroImageAlt: "A living room with floor-to-ceiling wooden bookshelves, a grey sofa and a coffee table by the windows"

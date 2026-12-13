@@ -4,6 +4,7 @@ description: "Small kitchen color ideas that work in real light: light uppers wi
 category: kitchen
 tags: ["small kitchens", "paint colors", "kitchen ideas", "color"]
 publishDate: 2027-03-26
+noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
 heroImage: "pexels-28055253"
 heroImageAlt: "A kitchen with green cabinets, white countertops and natural light"
 pinImage: "pexels-28055253"
