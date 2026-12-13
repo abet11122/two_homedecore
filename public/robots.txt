@@ -1,29 +1,34 @@
+# Search engines and answer engines are all welcome. They are named
+# explicitly so a future blanket rule cannot shut them out by accident.
+# One shared group: a crawler named in its own group ignores the * rules,
+# so the private paths are listed once here for every crawler.
+
+# Search engines
+User-agent: Googlebot
+User-agent: Bingbot
+# OpenAI (ChatGPT)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+# Anthropic (Claude)
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+# Google Gemini and Apple AI
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+# Others
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: CCBot
+# Everyone else
 User-agent: *
 Allow: /
-
-# Answer engines are a real referral channel for this kind of content, and
-# each of these obeys robots.txt. They are allowed explicitly so a future
-# blanket rule cannot shut them out by accident.
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 # Keep the sitemap host aligned with SITE_URL in astro.config.mjs.
 Sitemap: https://www.smallcozyhome.store/sitemap-index.xml
