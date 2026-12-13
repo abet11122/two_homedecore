@@ -3,9 +3,9 @@ title: "Small Bathroom, No Counter Space: Storage for a Pedestal Sink"
 description: "Where things go when the basin has no counter: a shelf you will not hit your head on, a sink skirt, a mirror cabinet, and the five things that earn a place by the tap."
 category: bathroom
 tags: ["bathroom", "bathroom organization", "small spaces", "renter-friendly", "storage"]
-publishDate: 2026-12-19
+publishDate: 2026-12-13
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
-updatedDate: 2026-12-19
+updatedDate: 2026-12-13
 heroImage: "photo-1714399417136-d328f3ea14c7"
 heroImageAlt: "A small white basin with a narrow ledge holding a soap dispenser and cotton jars below a round mirror"
 pinImage: "photo-1714399417136-d328f3ea14c7"

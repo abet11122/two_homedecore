@@ -3,9 +3,9 @@ title: "DIY Canvas Wall Art: A Large Abstract for a Blank Rental Wall"
 description: "Paint a large abstract canvas that suits the room: the size to buy, a three-colour palette, the method step by step, and how to hang it without nail holes."
 category: diy-decor
 tags: ["diy", "wall art", "living room", "renter-friendly", "budget decor"]
-publishDate: 2026-12-27
+publishDate: 2026-12-13
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers
-updatedDate: 2026-12-27
+updatedDate: 2026-12-13
 heroImage: "photo-1646987916641-1f3c8992daa2"
 heroImageAlt: "A large abstract painting in navy, white and gold hanging above a pale sofa in a living room"
 pinImage: "photo-1618331833071-ce81bd50d300"
