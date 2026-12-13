@@ -2,12 +2,11 @@
 title: "17 Haunted House Decor Ideas — DIY Spooky Setup for Halloween"
 description: "Turn your home into a haunted house with 17 DIY spooky setup ideas using cobwebs, fog machines, eerie lighting, props, and room-by-room styling for Halloween."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "haunted house", "diy halloween", "spooky decor", "halloween 2026"]
 publishDate: 2026-09-22
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5435182"
+heroImageAlt: "A room decorated for Halloween with a skeleton, carved pumpkins, cobwebs and dim light"
+pinImage: "pexels-5435182"
 featured: false
 keyTakeaways:
   - "Lighting is the most important element of a haunted house — green, purple and red bulbs change a room the moment you switch them on."
