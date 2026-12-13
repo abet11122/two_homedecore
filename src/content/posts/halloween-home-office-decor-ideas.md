@@ -2,12 +2,11 @@
 title: "15 Halloween Home Office Decor Ideas — Spooky Without Distraction"
 description: "Halloween atmosphere for a desk you still have to work at: a small pumpkin, a dark candle behind you, a seasonal mug and a clear worktop."
 category: home-office
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "home office decor", "seasonal decorating", "desk decor", "halloween 2026"]
 publishDate: 2026-09-27
-heroImage: "photo-1591382696684-38c427c7547a"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5607526"
+heroImageAlt: "A table with Halloween decorations and a bucket of candy"
+pinImage: "pexels-5607526"
 featured: false
 keyTakeaways:
   - "The home office needs seasonal atmosphere without visual clutter — one or two well-chosen pieces are enough."

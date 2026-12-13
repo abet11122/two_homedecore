@@ -2,12 +2,11 @@
 title: "15 Pink Halloween Decor Ideas — The Pink-o-ween Trend"
 description: "Embrace the Pink-o-ween trend with 15 pink Halloween decor ideas using blush pumpkins, pastel bats, rose gold accents, and soft seasonal styling for 2026."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "pink halloween", "pink-o-ween", "seasonal decorating", "halloween 2026"]
 publishDate: 2026-09-06
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5545738"
+heroImageAlt: "Hand-painted Halloween pumpkins stacked against a pink background"
+pinImage: "pexels-5545738"
 featured: false
 keyTakeaways:
   - "Pink-o-ween replaces the traditional black-and-orange palette with blush, dusty rose, and rose gold."

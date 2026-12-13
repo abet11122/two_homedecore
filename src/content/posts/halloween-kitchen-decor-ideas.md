@@ -2,13 +2,12 @@
 title: "20 Halloween Kitchen Decor Ideas — Pumpkin & Black Cat Accents"
 description: "Style your kitchen for Halloween with 20 ideas using pumpkin displays, black cat accents, dark candles, spooky dish towels, and seasonal counter styling."
 category: kitchen
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "kitchen decor", "seasonal decorating", "halloween 2026", "autumn kitchen"]
 publishDate: 2026-09-07
 updatedDate: 2026-10-13
-heroImage: "photo-1600489000022-c2086d79f9d4"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-7097778"
+heroImageAlt: "Garlic and pomegranate beside lit candles on a kitchen table"
+pinImage: "pexels-7097778"
 featured: false
 keyTakeaways:
   - "The kitchen counter and open shelving are the two best surfaces for Halloween styling — they are visible and functional."

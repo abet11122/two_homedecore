@@ -2,13 +2,12 @@
 title: "15 Halloween Bathroom Decor Ideas — Small Space Seasonal Styling"
 description: "Style your bathroom for Halloween with 15 small-space ideas: towel swaps, a ceramic pumpkin, flameless candles and details that wipe clean."
 category: bathroom
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "bathroom decor", "seasonal decorating", "small spaces", "renter friendly"]
 publishDate: 2026-09-25
 updatedDate: 2026-10-13
-heroImage: "photo-1763485956235-0f9a1217f58c"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-9260658"
+heroImageAlt: "A close-up of a carved Halloween pumpkin"
+pinImage: "pexels-9260658"
 featured: false
 keyTakeaways:
   - "The bathroom is the most overlooked room for Halloween decor — a few small changes create a surprising seasonal moment."

@@ -2,12 +2,11 @@
 title: "20 Halloween Bedroom Decor Ideas — Spooky But Still Cozy"
 description: "Decorate your bedroom for Halloween without losing the cozy feel with 20 ideas using dark textiles, moody lighting, pumpkins, and restrained seasonal styling."
 category: bedroom
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "bedroom decor", "seasonal decorating", "cozy bedroom", "halloween 2026"]
 publishDate: 2026-09-02
-heroImage: "photo-1595526114035-0d45ed16cfbf"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-6180679"
+heroImageAlt: "A cozy bedroom with warm lighting and soft textiles"
+pinImage: "pexels-6180679"
 featured: false
 keyTakeaways:
   - "Swap one or two cushion covers for dark velvet or jacquard versions — it reads as Halloween without any obvious themed pieces."

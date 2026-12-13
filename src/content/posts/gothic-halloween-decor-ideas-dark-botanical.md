@@ -2,12 +2,11 @@
 title: "17 Gothic Halloween Decor Ideas — Dark Botanical Style"
 description: "Create a moody, sophisticated Halloween display with 17 gothic Halloween decor ideas using dark botanicals, black candles, dried flowers, and deep jewel tones."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "gothic decor", "dark botanical", "seasonal decorating", "halloween 2026"]
 publishDate: 2026-09-10
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-3151977"
+heroImageAlt: "A dark Halloween still life with a skull, candles and old books"
+pinImage: "pexels-3151977"
 featured: false
 keyTakeaways:
   - "Gothic Halloween decor is built on dark botanicals, black candles, dried flowers, and deep jewel tones — not plastic skeletons."

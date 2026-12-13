@@ -2,12 +2,11 @@
 title: "15 Halloween Wreath Ideas — Front Door Styling for Every Style"
 description: "Find the perfect Halloween wreath with 15 front door styling ideas covering dark botanicals, vintage, pink-o-ween, gothic, and DIY wreath designs for 2026."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "wreath ideas", "front door decor", "seasonal decorating", "halloween 2026"]
 publishDate: 2026-09-24
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-14225174"
+heroImageAlt: "A front doorway with an autumn wreath and pumpkins on the step"
+pinImage: "pexels-14225174"
 featured: false
 keyTakeaways:
   - "A Halloween wreath is the single highest-impact seasonal change you can make to the exterior of your home."

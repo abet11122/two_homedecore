@@ -2,13 +2,12 @@
 title: "17 Elegant Halloween Decor Ideas for a Sophisticated Home"
 description: "Create a stylish seasonal display with 17 elegant Halloween decor ideas using muted palettes, matte pumpkins, taper candles, and restrained styling."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "seasonal decorating", "elegant decor", "autumn", "home styling"]
 publishDate: 2026-09-13
 updatedDate: 2026-10-13
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-10107436"
+heroImageAlt: "A black candle beside a pine branch with cones in a dark still life"
+pinImage: "pexels-10107436"
 featured: false
 affiliateDisclosure: true
 keyTakeaways:

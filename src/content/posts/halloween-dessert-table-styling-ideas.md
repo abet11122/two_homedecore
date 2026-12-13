@@ -2,12 +2,11 @@
 title: "15 Halloween Dessert Table Styling Ideas for a Spooky Sweet Spread"
 description: "Style a Halloween dessert table with 15 ideas covering backdrops, tiered stands, themed treats, colour palettes, and display techniques for 2026."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween food", "dessert table", "halloween party", "halloween entertaining", "seasonal decorating"]
 publishDate: 2026-09-30
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5589835"
+heroImageAlt: "Halloween treats laid out on a wooden table"
+pinImage: "pexels-5589835"
 featured: false
 keyTakeaways:
   - "A dessert table needs a backdrop, a colour palette, and varying heights — everything else is detail."

@@ -2,12 +2,11 @@
 title: "20 Neon Y2K Apocalypse Halloween Party Decor Ideas"
 description: "Throw a Y2K Apocalypse Halloween party with neon LED strips, silver tablecloths, metallic pumpkins, glitch prints and a fog machine."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "y2k decor", "party decor", "neon halloween", "halloween 2026"]
 publishDate: 2026-09-21
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-13765792"
+heroImageAlt: "Pink, orange and blue pumpkin-shaped Halloween buckets"
+pinImage: "pexels-13765792"
 featured: true
 keyTakeaways:
   - "Y2K Apocalypse decor is the top-searched Halloween party theme of 2026 — neon lighting, metallic textures, and sci-fi props."

@@ -2,12 +2,11 @@
 title: "13 Outdoor Halloween Decor Ideas for Small Yards & Balconies"
 description: "Decorate a small yard, patio, or balcony for Halloween with 13 outdoor ideas using pumpkins, string lights, wreaths, and weather-resistant seasonal styling."
 category: outdoor
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "outdoor decor", "balcony decor", "small spaces", "seasonal decorating"]
 publishDate: 2026-09-11
-heroImage: "photo-1693643449872-67f203f99560"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-13620529"
+heroImageAlt: "Lit jack-o'-lanterns on a front porch at night"
+pinImage: "pexels-13620529"
 featured: false
 keyTakeaways:
   - "Weather-resistant materials are essential for outdoor Halloween decor — real pumpkins last two to three weeks outside, ceramic ones last indefinitely."

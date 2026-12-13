@@ -2,13 +2,12 @@
 title: "17 Small Apartment Halloween Decor Ideas — Renter-Friendly"
 description: "Decorate a small rental apartment for Halloween with tabletop displays, clear walkways, and a checklist for lease, surface, and adhesive restrictions."
 category: renter
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "renter friendly", "small spaces", "apartment decor", "seasonal decorating"]
 publishDate: 2026-09-03
 updatedDate: 2026-10-13
-heroImage: "photo-1502672023488-70e25813eb80"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-9857024"
+heroImageAlt: "Orange pumpkins and small skeletons arranged on stairs"
+pinImage: "pexels-9857024"
 featured: false
 keyTakeaways:
   - "Check your lease, wall finish, and the adhesive maker's instructions before attaching decor."

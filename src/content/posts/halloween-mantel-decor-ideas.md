@@ -2,12 +2,11 @@
 title: "15 Halloween Mantel Decor Ideas — Elegant Seasonal Styling"
 description: "Style a grown-up Halloween mantel with 15 elegant ideas using candles, pumpkins, garlands, dark florals, and restrained seasonal styling for every fireplace."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "mantel decor", "fireplace decor", "seasonal decorating", "halloween 2026"]
 publishDate: 2026-09-23
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5749961"
+heroImageAlt: "A carved jack-o'-lantern glowing with lit candles"
+pinImage: "pexels-5749961"
 featured: false
 keyTakeaways:
   - "The mantel is the natural focal point of any room — a well-styled Halloween mantel does more than decorating every surface."

@@ -2,12 +2,11 @@
 title: "15 Halloween Entryway Decor Ideas for a Spooky First Impression"
 description: "Create a spooky first impression with 15 Halloween entryway decor ideas using wreaths, pumpkin displays, lanterns, and seasonal styling for every size entry."
 category: entryway
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "entryway decor", "seasonal decorating", "halloween 2026", "front door decor"]
 publishDate: 2026-09-09
-heroImage: "photo-1765766599670-a625d0fef258"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-3142467"
+heroImageAlt: "Pumpkins and greenery on the steps in front of a front door"
+pinImage: "pexels-3142467"
 featured: false
 keyTakeaways:
   - "The entryway is the first thing guests see and the last thing you see when you leave — it sets the tone for the whole house."

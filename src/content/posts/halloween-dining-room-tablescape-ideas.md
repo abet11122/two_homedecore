@@ -2,12 +2,11 @@
 title: "17 Halloween Dining Room & Tablescape Ideas — Elegant Entertaining"
 description: "Set a moody Halloween table with dark linens, candlelight and a pumpkin centrepiece — plus one small detail at every place setting."
 category: seasonal
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "tablescape", "dining room decor", "halloween entertaining", "seasonal decorating"]
 publishDate: 2026-09-26
-heroImage: "photo-1508193638397-1c4234db14d8"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5477629"
+heroImageAlt: "A Halloween table with pumpkin pie and candies on orange plates"
+pinImage: "pexels-5477629"
 featured: false
 keyTakeaways:
   - "A dark tablecloth is the single most impactful tablescape change — it changes the whole table in one move."

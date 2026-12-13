@@ -2,13 +2,12 @@
 title: "11 Non-Scary Halloween Decor Ideas for Toddler Rooms"
 description: "Decorate a toddler's bedroom for Halloween with 11 contained ideas and a checklist for age guidance, small parts, breakable items, and cords."
 category: bedroom
-noindex: true
-excludeFromListings: true
 tags: ["halloween decor", "toddler room", "kids bedroom", "non-scary halloween", "family halloween"]
 publishDate: 2026-10-02
 updatedDate: 2026-10-13
-heroImage: "photo-1595526114035-0d45ed16cfbf"
-pinImage: "photo-1572635196237-14b3f281503f"
+heroImage: "pexels-5581091"
+heroImageAlt: "A girl in pink painting a pumpkin"
+pinImage: "pexels-5581091"
 featured: false
 keyTakeaways:
   - "A toddler's bedroom should stay calm and familiar — the seasonal styling goes on one shelf or one corner, not throughout the whole room."
