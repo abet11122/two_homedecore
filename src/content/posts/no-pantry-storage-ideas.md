@@ -2,6 +2,7 @@
 title: "No Pantry? Where Dry Food Goes in a Kitchen Without One"
 description: "How to give a kitchen pantry function without a pantry — one tall cupboard, a trolley in a gap, door racks and the shelf above the counter."
 category: kitchen
+hideFromSearch: true
 tags: ["kitchen storage", "pantry organization", "small kitchen", "kitchen organization", "organization"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-22

@@ -2,6 +2,7 @@
 title: "Why Your Living Room Feels Empty (and What Actually Fills It)"
 description: "An empty-feeling room is usually a scale problem, not a shortage of furniture — here is what to measure and what to add, in order."
 category: living-room
+hideFromSearch: true
 tags: ["living room", "furniture layout", "styling", "measuring", "small spaces"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12

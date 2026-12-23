@@ -2,6 +2,7 @@
 title: "K-Pop Demon Hunters Rumi Halloween Costume Ideas"
 description: "Recreate Rumi's iconic look from K-Pop Demon Hunters with dragon braids, pink argyle, and bold accessories in this 2026 breakout Halloween costume guide."
 category: seasonal
+hideFromSearch: true
 tags: ["halloween costume", "kpop", "costume ideas", "seasonal", "halloween 2026"]
 publishDate: 2026-09-01
 heroImage: "pexels-18472967"

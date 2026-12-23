@@ -2,6 +2,7 @@
 title: "Moody Neutral Living Room: A Refresh for Under $150"
 description: "Refresh a living room with deep olive, chocolate and warm cream for under $150: what to swap, what to take out, and why moody only works with the right light."
 category: living-room
+paused: true
 tags: ["living room", "living room decor", "color", "budget decor", "renter-friendly"]
 publishDate: 2026-12-29
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -36,7 +36,7 @@ export const GET: APIRoute = async ({ request }) => {
 	const due = posts
 		.filter((post) => {
 			const at = post.data.publishDate.getTime();
-			return at <= now && at > now - LOOK_BACK_MS;
+			return !post.data.paused && at <= now && at > now - LOOK_BACK_MS;
 		})
 		.map((post) => post.id);
 

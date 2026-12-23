@@ -2,6 +2,7 @@
 title: "How to Arrange Furniture in a Small Room"
 description: "Walkway widths, the focal point rule and why pushing everything against the wall makes a small room feel smaller, not bigger."
 category: small-spaces
+hideFromSearch: true
 tags: ["furniture layout", "small spaces", "living room", "measuring", "small apartments"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

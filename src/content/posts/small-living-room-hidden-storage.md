@@ -2,6 +2,7 @@
 title: "Small Living Room Storage Ideas: Hidden Storage That Looks Like Furniture"
 description: "Hidden storage for a small living room: storage ottomans, lift-top coffee tables, closed media units, sofa-back consoles and window seats that keep clutter out of sight."
 category: living-room
+paused: true
 tags: ["living room ideas", "storage", "small apartments"]
 publishDate: 2027-02-12
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

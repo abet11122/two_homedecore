@@ -2,6 +2,7 @@
 title: "Small Pantry Organization: A Practical Shelf-by-Shelf Plan"
 description: "Plan a small pantry around shelf measurements, daily food zones, deep corners, and containers that are worth the extra upkeep."
 category: kitchen
+hideFromSearch: true
 tags: ["pantry organization", "kitchen organization", "small kitchen", "storage", "organization"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01

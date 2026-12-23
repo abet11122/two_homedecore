@@ -2,6 +2,7 @@
 title: "Teenage Boy Bedroom Ideas: Zones for Sleep, Study and Gaming"
 description: "Teenage boy bedroom ideas built around three zones — sleep, desk and gaming, and storage — with desk ergonomics, cable control, lighting and budgets."
 category: bedroom
+hideFromSearch: true
 tags: ["teenage bedroom", "boys bedrooms", "bedroom decor", "storage", "bedroom styling"]
 publishDate: 2026-09-27
 updatedDate: 2026-10-24

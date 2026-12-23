@@ -2,6 +2,7 @@
 title: "Galley Kitchen Ideas That Make It Feel Wider"
 description: "Galley kitchen ideas that make a narrow kitchen feel wider: light colours, open shelves on one side, a bright end wall, under-cabinet lights and a clear aisle."
 category: kitchen
+paused: true
 tags: ["small kitchens", "kitchen ideas", "galley kitchen"]
 publishDate: 2027-03-15
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

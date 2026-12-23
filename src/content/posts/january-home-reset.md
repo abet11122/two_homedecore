@@ -2,6 +2,7 @@
 title: "The January Home Reset: A 7-Day Plan, 20 Minutes a Day"
 description: "A seven-day January home reset in 20-minute sessions: decorations down, December's leftovers out, warmth back in, and one storage problem fixed for good."
 category: seasonal
+hideFromSearch: true
 tags: ["january", "decluttering", "organization", "seasonal decorating", "winter"]
 publishDate: 2026-11-28
 updatedDate: 2026-11-28

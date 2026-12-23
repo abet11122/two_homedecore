@@ -2,6 +2,7 @@
 title: "Small Bedroom Lighting Ideas When There Is No Overhead Light"
 description: "Light a small bedroom with no overhead light: plug-in wall lights, reading lamps, a floor lamp in the dark corner, and switched sockets so one switch still works."
 category: bedroom
+paused: true
 tags: ["lighting", "small bedrooms", "renter friendly", "bedroom ideas"]
 publishDate: 2027-01-25
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

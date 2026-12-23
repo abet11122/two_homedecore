@@ -2,6 +2,7 @@
 title: "A Kitchen With No Upper Cabinets: Do the Storage Maths First"
 description: "Removing wall cabinets opens a kitchen up and costs you roughly a third of its storage — here is how to work out whether it balances."
 category: kitchen
+hideFromSearch: true
 tags: ["kitchen storage", "open shelving", "small kitchen", "kitchen organization", "styling"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-02

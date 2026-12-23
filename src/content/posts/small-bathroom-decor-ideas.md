@@ -2,6 +2,7 @@
 title: "Small Bathroom Decor Ideas: Mirror, Light, Paint and One Pattern"
 description: "Small bathroom decor that makes the room feel bigger and survives steam: mirror size, light at face height, paint finish, a high curtain and one pattern."
 category: bathroom
+hideFromSearch: true
 tags: ["small bathroom", "bathroom decor", "bathroom styling", "small spaces", "bathroom lighting"]
 publishDate: 2026-11-08
 updatedDate: 2026-11-13

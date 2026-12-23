@@ -2,6 +2,7 @@
 title: "How to Update Kitchen Cabinets Cheaply (Without It Peeling)"
 description: "Handles, paint, film and replacement doors compared on cost and effort, plus the preparation that decides whether painted cabinets last."
 category: kitchen
+hideFromSearch: true
 tags: ["kitchen cabinets", "diy", "budget decor", "small kitchen", "rental kitchen"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-02

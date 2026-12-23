@@ -2,6 +2,7 @@
 title: "Small Porch Ideas for Spring: Plants, a Seat and a Fresh Door"
 description: "Small porch ideas for spring: pots of bulbs and hardy plants, a slim seat, a fresh doormat and wreath, and lighting, all sized to keep the doorway clear."
 category: outdoor
+paused: true
 tags: ["porch decor", "spring", "outdoor", "small spaces"]
 publishDate: 2027-03-22
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

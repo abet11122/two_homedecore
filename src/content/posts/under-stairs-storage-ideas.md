@@ -2,6 +2,7 @@
 title: "Under-Stairs Storage Ideas: Cupboard, Drawers or a Nook"
 description: "Under-stairs storage ideas for small homes: pull-out drawers, a deeper cupboard, open shelves, a coat area or a small desk, plus meters, access and safety."
 category: entryway
+paused: true
 tags: ["storage", "entryway ideas", "small spaces"]
 publishDate: 2027-03-10
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

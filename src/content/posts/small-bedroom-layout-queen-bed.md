@@ -2,6 +2,7 @@
 title: "Small Bedroom Layout Ideas for a Queen Bed (With Room Sizes)"
 description: "Will a queen bed fit? Small bedroom layouts for a queen bed by room size, with the clearances for walkways, wardrobe doors, drawers and bedside tables."
 category: bedroom
+paused: true
 tags: ["small bedrooms", "furniture layout", "bedroom ideas"]
 publishDate: 2027-01-18
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

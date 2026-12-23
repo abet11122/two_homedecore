@@ -2,6 +2,7 @@
 title: "Where to Put the Bed in a Small Room"
 description: "The clearances a bed actually needs, which wall to choose, and what to do about windows, radiators and doors that open the wrong way."
 category: bedroom
+hideFromSearch: true
 tags: ["furniture layout", "small bedrooms", "bedroom decor", "measuring", "small spaces"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

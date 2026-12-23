@@ -2,6 +2,7 @@
 title: "Small Closet Declutter: A Wardrobe Reset Without a Walk-In"
 description: "Reset a small closet or wardrobe in three short sessions: measure the rail, sort into three bags, swap the seasons, and keep it from refilling."
 category: bedroom
+hideFromSearch: true
 tags: ["bedroom organization", "decluttering", "small bedrooms", "storage", "january"]
 publishDate: 2026-12-08
 updatedDate: 2026-12-08

@@ -2,6 +2,7 @@
 title: "Balcony Container Garden Ideas: Weight, Wind and Watering First"
 description: "What a balcony can actually carry, why small pots fail, and which plants cope with the most exposed few square metres of your home."
 category: outdoor
+hideFromSearch: true
 tags: ["balcony", "container garden", "plants", "small spaces", "outdoor decor"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05

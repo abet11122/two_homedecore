@@ -2,6 +2,7 @@
 title: "What Size Curtains for a Small Window? Width, Length and Rod"
 description: "What size curtains for a small window: rod width, curtain width for fullness, and length to the sill, below it or the floor, with a worked example."
 category: living-room
+paused: true
 tags: ["window treatments", "curtains", "small spaces", "measurements"]
 publishDate: 2027-02-03
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

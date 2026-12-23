@@ -2,6 +2,7 @@
 title: "15 Bunny Halloween Costume Ideas — Cute & Trendy for 2026"
 description: "Put together the perfect bunny Halloween costume with 15 cute and trendy ideas covering ears, outfits, makeup, colour variations, and styling tips for 2026."
 category: seasonal
+hideFromSearch: true
 tags: ["halloween costume", "bunny costume", "cute halloween", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-18
 heroImage: "pexels-7281874"

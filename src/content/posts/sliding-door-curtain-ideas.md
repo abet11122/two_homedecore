@@ -2,6 +2,7 @@
 title: "Curtain Ideas for Living Room Sliding Doors"
 description: "Curtain ideas for sliding glass doors: rod width and height, single vs pair of panels, sheer and lined layers, traverse rods and alternatives like panel tracks."
 category: living-room
+paused: true
 tags: ["window treatments", "curtains", "living room ideas"]
 publishDate: 2027-03-29
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

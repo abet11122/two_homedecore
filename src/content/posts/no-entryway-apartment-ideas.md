@@ -2,6 +2,7 @@
 title: "No Entryway? Building a Drop Zone Where the Door Opens"
 description: "When the front door opens straight into the living room, you have to make an entry rather than decorate one. Here is the square metre it takes."
 category: entryway
+hideFromSearch: true
 tags: ["entryway", "small apartments", "renter-friendly", "furniture layout", "organization"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01

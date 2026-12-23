@@ -2,6 +2,7 @@
 title: "Winter Front Porch Decor Ideas That Last Past Christmas"
 description: "Give a small porch a winter refresh with a simple wreath, an evergreen pot and practical lighting. Keep steps and door swings clear."
 category: outdoor
+hideFromSearch: true
 tags: ["winter decor", "front porch", "small spaces"]
 publishDate: 2026-11-29
 heroImage: "photo-1759561488994-1003f03e8fdd"

@@ -2,6 +2,7 @@
 title: "Desk Setup Ideas for Small Spaces: Screen, Chair, Cables and Light"
 description: "Set up a desk in a small space: screen height and distance, chair and desk heights, laptop stands, cable routing and lighting that works on video calls."
 category: home-office
+paused: true
 tags: ["home office", "small spaces", "desk setup", "work from home"]
 publishDate: 2027-01-27
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

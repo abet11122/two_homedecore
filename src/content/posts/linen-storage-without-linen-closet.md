@@ -2,6 +2,7 @@
 title: "Linen Storage Without a Linen Closet: Where Sheets and Towels Go"
 description: "No linen closet? Store sheets and towels by the room they are used in, keep two sets per bed, and use under-bed boxes, wardrobe tops and bathroom walls."
 category: small-spaces
+paused: true
 tags: ["storage", "small apartments", "bedroom organization", "bathroom organization"]
 publishDate: 2027-01-11
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

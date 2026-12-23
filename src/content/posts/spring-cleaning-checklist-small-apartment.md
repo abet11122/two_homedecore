@@ -2,6 +2,7 @@
 title: "Spring Cleaning Checklist for Small Apartments: Room by Room"
 description: "A spring cleaning checklist for small apartments: top-to-bottom order, a room-by-room list, the jobs people skip, and a two-weekend plan that fits around work."
 category: small-spaces
+paused: true
 tags: ["cleaning", "small apartments", "spring", "organization"]
 publishDate: 2027-03-01
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

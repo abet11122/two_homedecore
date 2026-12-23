@@ -2,6 +2,7 @@
 title: "17 Toy Story 5 & Inside Out 2 Group Halloween Costume Ideas"
 description: "Plan the perfect group Halloween costume with 17 Toy Story 5 and Inside Out 2 ideas for families and friend groups, including budget tips and character assignments."
 category: seasonal
+hideFromSearch: true
 tags: ["halloween costume", "group costume", "toy story", "inside out", "family halloween", "halloween 2026"]
 publishDate: 2026-09-08
 heroImage: "pexels-18725268"

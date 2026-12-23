@@ -2,6 +2,7 @@
 title: "Bookcase Room Divider: One Shelf, Two Zones, No Wall"
 description: "How to use a bookcase to divide a studio or open-plan room: which kind, how tall, where it goes, how to stop it tipping, and how to style both sides."
 category: small-spaces
+paused: true
 tags: ["studio apartments", "small spaces", "furniture layout", "storage", "renter-friendly"]
 publishDate: 2026-12-22
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -21,6 +21,17 @@ const posts = defineCollection({
     ]),
     tags: z.array(z.string()).default([]),
     noindex: z.boolean().default(false),
+    /**
+     * Keep the post out of search engines but leave it in this site's own menus
+     * and lists. `noindex` drops it from both, which would leave most category
+     * pages with one or two guides.
+     */
+    hideFromSearch: z.boolean().default(false),
+    /**
+     * Hold the post back whatever its publishDate says. Give it a new date before
+     * removing this: a paused post whose date has passed goes live on the next build.
+     */
+    paused: z.boolean().default(false),
     /** Keep a direct article URL available while omitting it from site-wide discovery surfaces. */
     excludeFromListings: z.boolean().default(false),
     publishDate: z.date(),

@@ -2,6 +2,7 @@
 title: "Small Space Christmas Decor Ideas for Apartments"
 description: "Christmas decor for small apartments: which tree fits, stockings without a mantel, damage-free hanging and decorations that store in one box."
 category: seasonal
+hideFromSearch: true
 tags: ["christmas decor", "small spaces", "apartment decor", "seasonal decorating", "holiday decor"]
 publishDate: 2026-10-11
 updatedDate: 2026-10-24

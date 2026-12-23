@@ -2,6 +2,7 @@
 title: "Bedroom Vanity Ideas for Small Rooms: Size, Light and Storage"
 description: "Bedroom vanity ideas for small rooms: compact and wall-mounted vanities, the right light for make-up, stool heights and where to fit one without losing floor space."
 category: bedroom
+paused: true
 tags: ["small bedrooms", "bedroom ideas", "storage"]
 publishDate: 2027-02-15
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

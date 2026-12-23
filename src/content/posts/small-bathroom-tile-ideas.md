@@ -2,6 +2,7 @@
 title: "Small Bathroom Tile Ideas That Make It Look Bigger"
 description: "Small bathroom tile ideas that make the room look bigger: large-format tiles, matching grout, vertical layouts, one feature wall and the same tile on floor and walls."
 category: bathroom
+paused: true
 tags: ["small bathrooms", "bathroom ideas", "tile"]
 publishDate: 2027-03-12
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

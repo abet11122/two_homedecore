@@ -2,6 +2,7 @@
 title: "Home Office Lighting: Fixing Glare, Shadows and Video Calls"
 description: "Where the desk lamp goes, why the window should be beside you, and the bulb numbers that stop a screen washing out your face on calls."
 category: home-office
+hideFromSearch: true
 tags: ["home office", "lighting", "small spaces", "measuring", "styling"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

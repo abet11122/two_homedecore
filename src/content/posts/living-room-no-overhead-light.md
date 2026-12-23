@@ -2,6 +2,7 @@
 title: "No Overhead Light? How to Light a Living Room From the Sockets"
 description: "A living room with no ceiling light can look better than one with: how many lamps, which kinds, where they go, and how to turn them all on from the door."
 category: living-room
+hideFromSearch: true
 tags: ["lighting", "living room", "renter-friendly", "small spaces", "apartment"]
 publishDate: 2026-12-10
 updatedDate: 2026-12-10

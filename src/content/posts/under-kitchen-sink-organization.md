@@ -2,6 +2,7 @@
 title: "Under the Kitchen Sink: Organizing Around the Pipes"
 description: "How to organize the cupboard under a kitchen sink: measure around the trap, keep the shut-off valves clear, store cleaning products safely, and catch leaks early."
 category: kitchen
+paused: true
 tags: ["kitchen organization", "kitchen storage", "small kitchen", "organization", "renter-friendly"]
 publishDate: 2026-12-17
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

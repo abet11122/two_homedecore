@@ -2,6 +2,7 @@
 title: "How High to Hang Art: The 145 cm Rule and When to Ignore It"
 description: "Where to hang pictures above a sofa, a bed or a console, how big the piece should be, and how to space a gallery wall without guessing."
 category: diy-decor
+hideFromSearch: true
 tags: ["wall decor", "measuring", "styling", "living room", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

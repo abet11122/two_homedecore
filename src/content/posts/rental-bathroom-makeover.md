@@ -2,6 +2,7 @@
 title: "Rental Bathroom Makeover: What Comes Off Again Cleanly"
 description: "The reversible changes that transform a rented bathroom, ranked by effect — and the ones that take the landlord's surface with them."
 category: bathroom
+hideFromSearch: true
 tags: ["bathroom", "rental", "renter-friendly", "budget decor", "small spaces"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12

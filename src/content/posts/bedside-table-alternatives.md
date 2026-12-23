@@ -2,6 +2,7 @@
 title: "Bedside Table Alternatives for When There Is No Room"
 description: "Eleven things that do a nightstand's job in under 40 cm, with the dimensions, the fixings and what each one can realistically hold."
 category: bedroom
+hideFromSearch: true
 tags: ["bedroom storage", "small bedrooms", "bedroom decor", "renter-friendly", "storage"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

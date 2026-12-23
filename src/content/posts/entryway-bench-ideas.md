@@ -2,6 +2,7 @@
 title: "Entryway Bench Ideas: The Dimensions That Decide It"
 description: "Seat height, depth and the knee room a bench actually needs, plus what to use instead when the hall cannot spare 90 cm."
 category: entryway
+hideFromSearch: true
 tags: ["entryway storage", "entryway", "furniture layout", "measuring", "small spaces"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01

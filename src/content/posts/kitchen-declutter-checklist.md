@@ -2,6 +2,7 @@
 title: "Kitchen Declutter Checklist for January: Drawer by Drawer"
 description: "A kitchen declutter checklist for January: clear the counter, then work through drawers, cupboards, pantry and fridge in an order that actually finishes."
 category: kitchen
+paused: true
 tags: ["kitchen organization", "decluttering", "january", "small kitchens"]
 publishDate: 2027-01-04
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

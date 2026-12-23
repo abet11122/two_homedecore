@@ -2,6 +2,7 @@
 title: "Shoe Storage for a Small Entryway: Count First, Then Measure"
 description: "How many pairs actually need to live by the door, what depth each storage type needs, and why wet boots change the answer."
 category: entryway
+hideFromSearch: true
 tags: ["entryway storage", "shoe storage", "small spaces", "organization", "renter-friendly"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01

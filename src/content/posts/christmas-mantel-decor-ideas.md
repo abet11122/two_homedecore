@@ -2,6 +2,7 @@
 title: "Christmas Mantel Decor Ideas That Still Clear the Fire"
 description: "Garland proportions, the three-height method applied to December, and the clearances a working fireplace needs before anything goes on the shelf."
 category: seasonal
+hideFromSearch: true
 tags: ["christmas decor", "mantel", "seasonal decorating", "styling", "living room"]
 publishDate: 2026-11-03
 updatedDate: 2026-11-03

@@ -2,6 +2,7 @@
 title: "Walk-In Shower Ideas for Small Bathrooms: Sizes, Screens and Drains"
 description: "Walk-in shower ideas for small bathrooms: minimum sizes, fixed glass panel widths, splash zones, linear drains, floor falls and storage niches."
 category: bathroom
+paused: true
 tags: ["small bathrooms", "bathroom ideas", "renovation"]
 publishDate: 2027-03-24
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

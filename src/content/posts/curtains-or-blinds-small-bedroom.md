@@ -2,6 +2,7 @@
 title: "Curtains or Blinds for a Small Bedroom? How to Choose"
 description: "Curtains or blinds for a small bedroom: compare light control, floor space, radiators and cost, and see when using both together is the best answer."
 category: bedroom
+paused: true
 tags: ["window treatments", "small bedrooms", "curtains"]
 publishDate: 2027-01-15
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

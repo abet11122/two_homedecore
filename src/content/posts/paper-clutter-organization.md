@@ -2,6 +2,7 @@
 title: "Paper Clutter Organization for Small Homes: A Simple Three-Tray System"
 description: "Paper clutter organization for small homes: an inbox, a to-do tray and one file box, plus what to scan, what to shred and how to stop the pile coming back."
 category: small-spaces
+paused: true
 tags: ["organization", "decluttering", "january", "small apartments", "home office"]
 publishDate: 2027-01-08
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

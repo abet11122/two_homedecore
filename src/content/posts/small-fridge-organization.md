@@ -2,6 +2,7 @@
 title: "Small Fridge Organization: A 30-Minute January Reset"
 description: "Reset a small or rental fridge in half an hour: what goes on which shelf, what to throw out after December, and which containers are worth buying."
 category: kitchen
+hideFromSearch: true
 tags: ["kitchen organization", "small kitchen", "organization", "january", "renter-friendly"]
 publishDate: 2026-12-05
 updatedDate: 2026-12-05

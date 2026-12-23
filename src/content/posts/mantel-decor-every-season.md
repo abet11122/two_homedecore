@@ -2,6 +2,7 @@
 title: "Fireplace Mantel Decor Ideas for Every Season (One Base, Four Swaps)"
 description: "Fireplace mantel decor for every season: keep a year-round base of a mirror or art, candlesticks and a vase, then swap a few pieces for spring, summer, autumn and winter."
 category: seasonal
+paused: true
 tags: ["mantel decor", "seasonal decor", "living room ideas", "spring"]
 publishDate: 2027-04-12
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

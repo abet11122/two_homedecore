@@ -2,6 +2,7 @@
 title: "A Small Living Room With a Dining Table in It"
 description: "The clearances two functions need in one room, which table shapes survive it, and how to stop the whole space reading as a waiting area."
 category: small-spaces
+hideFromSearch: true
 tags: ["living room", "dining", "furniture layout", "small spaces", "measuring"]
 publishDate: 2026-11-26
 updatedDate: 2026-11-26

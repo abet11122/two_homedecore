@@ -2,6 +2,7 @@
 title: "Christmas Kitchen Decor Ideas That Keep the Counter Clear"
 description: "Christmas kitchen decor that leaves room to cook: windows, cabinet doors, open shelves, a small tree, safe lighting and edible decor — with heat-safety tips."
 category: seasonal
+hideFromSearch: true
 tags: ["christmas decor", "kitchen decor", "seasonal decorating", "holiday decor", "kitchen styling"]
 publishDate: 2026-10-25
 updatedDate: 2026-10-25

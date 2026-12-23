@@ -2,6 +2,7 @@
 title: "Small Apartment Living Room Ideas: Layouts That Fit"
 description: "Small apartment living room ideas with furniture sizes, four tested layouts, rug and TV sizing, walkway clearances, storage and lighting for rooms under 15 m²."
 category: small-spaces
+hideFromSearch: true
 tags: ["small apartment", "living room", "small spaces", "apartment living", "living room decor"]
 publishDate: 2026-11-19
 updatedDate: 2026-11-19

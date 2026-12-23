@@ -2,6 +2,7 @@
 title: "Sofa Size for a Small Living Room: The Measurements That Matter"
 description: "Choose a sofa size for a small living room: width, depth, arm width and seat height, walkway and coffee table clearances, and how to check it gets through the door."
 category: living-room
+paused: true
 tags: ["living room ideas", "measurements", "small apartments", "furniture layout"]
 publishDate: 2027-02-17
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

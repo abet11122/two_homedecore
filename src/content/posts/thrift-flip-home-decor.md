@@ -2,6 +2,7 @@
 title: "Thrift Flip Home Decor: What to Buy and What to Walk Away From"
 description: "Which second-hand pieces are worth the effort, the five checks to do before paying, and the safety notes nobody mentions about old paint."
 category: renter
+hideFromSearch: true
 tags: ["thrift flip", "budget decor", "diy", "renter-friendly", "styling"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05

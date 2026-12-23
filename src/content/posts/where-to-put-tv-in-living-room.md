@@ -2,6 +2,7 @@
 title: "Where to Put the TV in a Living Room (Without Ruining It)"
 description: "Viewing distance, mounting height, the problem with putting a TV over the fireplace, and how to place one in a room with a window on every wall."
 category: living-room
+hideFromSearch: true
 tags: ["furniture layout", "living room", "styling", "small spaces", "measuring"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

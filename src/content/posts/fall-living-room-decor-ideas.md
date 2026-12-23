@@ -2,6 +2,7 @@
 title: "21 Cozy Fall Living Room Decor Ideas for a Warm Home"
 description: "Create a warm and inviting home with 21 cozy fall living room decor ideas using layered textiles, natural materials, warm lighting, and seasonal accents."
 category: seasonal
+hideFromSearch: true
 tags: ["fall decor","living rooms","cozy home","seasonal decorating","natural materials"]
 publishDate: 2026-09-06
 updatedDate: 2026-11-13

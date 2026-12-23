@@ -2,6 +2,7 @@
 title: "Kitchen Countertop Decor: Style the Edges, Keep 90 cm Clear"
 description: "Kitchen countertop decor by zone: the 60–90 cm prep stretch that stays clear, the back strip and corners that take decor, and what survives hob and sink."
 category: kitchen
+hideFromSearch: true
 tags: ["kitchen decor", "kitchen styling", "countertop decor", "kitchen organization", "home styling"]
 publishDate: 2026-11-08
 updatedDate: 2026-11-13

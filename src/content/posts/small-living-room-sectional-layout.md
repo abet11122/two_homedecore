@@ -2,6 +2,7 @@
 title: "Small Living Room Layout Ideas With a Sectional Sofa"
 description: "Small living room layouts with a sectional: corner, floating and facing-the-TV arrangements, which side the chaise goes, and the clearances that keep it usable."
 category: living-room
+paused: true
 tags: ["living room ideas", "furniture layout", "small apartments"]
 publishDate: 2027-03-08
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -2,6 +2,7 @@
 title: "First Apartment Checklist: What to Buy, and in What Order"
 description: "The things you need in the first week, the ones that can wait a month, and the four purchases worth measuring before you spend anything."
 category: renter
+hideFromSearch: true
 tags: ["first apartment", "renter-friendly", "budget decor", "small apartments", "organization"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05

@@ -2,6 +2,7 @@
 title: "Bathroom Cabinet Organization: The Mirror Cabinet and Vanity Drawers"
 description: "Organize a mirror cabinet and vanity drawers in a small bathroom: what belongs at eye level, what moves out, and how to sort medicines safely."
 category: bathroom
+paused: true
 tags: ["bathroom organization", "small bathrooms", "january", "decluttering"]
 publishDate: 2027-01-06
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

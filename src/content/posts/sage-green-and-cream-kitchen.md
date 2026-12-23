@@ -2,6 +2,7 @@
 title: "Sage Green and Cream Kitchen, Without Painting the Cabinets"
 description: "Get the sage green and cream kitchen look in a rental or on a budget: choosing the right sage, working with the cabinets you have, and what to change first."
 category: kitchen
+paused: true
 tags: ["kitchen", "color", "renter-friendly", "small kitchen", "budget decor"]
 publishDate: 2026-12-31
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

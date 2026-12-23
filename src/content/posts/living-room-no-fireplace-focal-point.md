@@ -2,6 +2,7 @@
 title: "A Living Room With No Fireplace: Building a Focal Point"
 description: "Six things that can anchor a living room when there is no fireplace, how to pick one, and why trying to serve two at once leaves the room unsettled."
 category: living-room
+hideFromSearch: true
 tags: ["living room", "furniture layout", "styling", "focal point", "small spaces"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12

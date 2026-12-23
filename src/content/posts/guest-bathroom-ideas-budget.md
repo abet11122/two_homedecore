@@ -2,6 +2,7 @@
 title: "Guest Bathroom Ideas on a Budget: What Guests Notice"
 description: "Guest bathroom ideas on a budget: fresh towels, a hook, a clear shelf, good light, a plant and a basket of spares, with what to fix first and what to skip."
 category: bathroom
+paused: true
 tags: ["small bathrooms", "bathroom ideas", "budget decor"]
 publishDate: 2027-04-02
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

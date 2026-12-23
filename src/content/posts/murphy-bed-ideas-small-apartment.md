@@ -2,6 +2,7 @@
 title: "Murphy Bed Ideas for Small Apartments: Space, Fixing and Daily Use"
 description: "Murphy bed ideas for small apartments: how much floor and ceiling height a wall bed needs, wall fixing, desk and sofa combinations, and alternatives for renters."
 category: small-spaces
+paused: true
 tags: ["small apartments", "studio apartment", "furniture layout", "bedroom ideas"]
 publishDate: 2027-03-31
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

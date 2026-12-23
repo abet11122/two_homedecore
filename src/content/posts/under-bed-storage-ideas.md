@@ -2,6 +2,7 @@
 title: "Under-Bed Storage Ideas for Small Bedrooms: Measure the Gap First"
 description: "Under-bed storage ideas for small bedrooms by clearance: what fits a 15 cm gap, a 30 cm gap and a storage bed, and how to keep it dust-free and easy to reach."
 category: bedroom
+paused: true
 tags: ["bedroom organization", "small bedrooms", "storage"]
 publishDate: 2027-01-13
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

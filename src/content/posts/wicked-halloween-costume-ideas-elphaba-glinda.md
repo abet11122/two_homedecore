@@ -2,6 +2,7 @@
 title: "Wicked Movie Halloween Costumes — Elphaba & Glinda Duo Ideas"
 description: "Build the perfect Wicked Halloween costume for Elphaba or Glinda with this duo guide covering outfits, makeup, wigs, and budget options for 2026."
 category: seasonal
+hideFromSearch: true
 tags: ["halloween costume", "wicked", "duo costume", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-04
 heroImage: "pexels-5422777"

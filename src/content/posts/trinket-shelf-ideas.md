@@ -2,6 +2,7 @@
 title: "Trinket Shelf Ideas for Tiny Shelves"
 description: "Style a tiny shelf with keepsakes, small ceramics and framed postcards. Use shelf depth, spacing and sightlines to keep each piece visible."
 category: diy-decor
+hideFromSearch: true
 tags: ["shelf styling", "small spaces", "home decor"]
 publishDate: 2026-11-29
 heroImage: "photo-1771002469961-5447007e2896"

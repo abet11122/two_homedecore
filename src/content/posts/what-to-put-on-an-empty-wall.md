@@ -2,6 +2,7 @@
 title: "What to Put on an Empty Wall (Including Above the Bed)"
 description: "Twelve things that work on a blank wall, how to size them to the furniture, and the easy DIY options when framed art costs more than the sofa."
 category: diy-decor
+hideFromSearch: true
 tags: ["wall decor", "diy", "styling", "bedroom decor", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

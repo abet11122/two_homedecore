@@ -2,6 +2,7 @@
 title: "Dorm Room Storage Ideas: Fit It All Without Breaking the Rules"
 description: "Dorm room storage ideas that respect housing rules: bed risers, under-bed boxes, over-door hooks, rolling carts, desk shelves and what to leave at home."
 category: small-spaces
+paused: true
 tags: ["storage", "small spaces", "renter friendly", "bedroom organization"]
 publishDate: 2027-04-14
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -2,6 +2,7 @@
 title: "Under-Sink Bathroom Organization Around Pipes and Access"
 description: "Measure the cabinet around plumbing, compare bins with pull-out drawers, and build an under-sink layout that keeps valves and products accessible."
 category: bathroom
+hideFromSearch: true
 tags: ["bathroom organization", "under sink storage", "bathroom storage", "small bathroom", "organization"]
 publishDate: 2026-10-25
 updatedDate: 2026-10-25

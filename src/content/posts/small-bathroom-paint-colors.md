@@ -2,6 +2,7 @@
 title: "Small Bathroom Paint Colors: Finish Matters More Than Shade"
 description: "Which paint survives steam, why light reflectance beats colour choice, and when a small bathroom is better off dark than pale."
 category: bathroom
+hideFromSearch: true
 tags: ["bathroom", "paint colors", "small spaces", "styling", "renter-friendly"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12

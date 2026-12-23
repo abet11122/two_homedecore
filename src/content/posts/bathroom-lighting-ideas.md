@@ -2,6 +2,7 @@
 title: "Bathroom Lighting Ideas: Light the Face, Not the Ceiling"
 description: "Why one overhead fitting makes a bathroom unusable for anything that needs a mirror, and where the light should go instead."
 category: bathroom
+hideFromSearch: true
 tags: ["bathroom", "lighting", "small spaces", "renter-friendly", "styling"]
 publishDate: 2026-11-12
 updatedDate: 2026-11-12

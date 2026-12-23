@@ -2,6 +2,7 @@
 title: "Storage Headboard Ideas for Small Bedrooms (and the Space They Cost)"
 description: "Storage headboard ideas for small bedrooms: bookcase headboards, shelves above the bed, built-in cubbies and niches, with the depth each one adds to the room."
 category: bedroom
+paused: true
 tags: ["small bedrooms", "storage", "bedroom ideas"]
 publishDate: 2027-02-01
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

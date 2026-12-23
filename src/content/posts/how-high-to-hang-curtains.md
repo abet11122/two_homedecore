@@ -2,6 +2,7 @@
 title: "How High to Hang Curtains (and How Far Past the Frame)"
 description: "Curtain height, rod width and drop length explained with the measurements that make a window look taller and a room look finished."
 category: diy-decor
+hideFromSearch: true
 tags: ["curtains", "measuring", "styling", "living room", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

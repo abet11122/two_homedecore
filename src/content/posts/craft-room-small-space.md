@@ -2,6 +2,7 @@
 title: "Craft Room Ideas for Small Spaces: A Hobby Corner That Packs Away"
 description: "Craft room ideas for small spaces: a fold-down table or cart, pegboard and clear boxes, task lighting that shows true colour, and a five-minute pack-away."
 category: home-office
+paused: true
 tags: ["home office", "storage", "small spaces", "diy"]
 publishDate: 2027-04-09
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

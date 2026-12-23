@@ -2,6 +2,7 @@
 title: "Spice Storage Ideas for Small Kitchens: Drawer, Door or Wall?"
 description: "Spice storage ideas for small kitchens: compare a drawer insert, door rack, wall rail and tiered shelf, and keep spices away from heat and steam."
 category: kitchen
+paused: true
 tags: ["kitchen organization", "small kitchens", "storage"]
 publishDate: 2027-01-22
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -2,6 +2,7 @@
 title: "What Size Rug Do I Need? Measurements for Every Room"
 description: "Rug sizes for living rooms, bedrooms and dining tables, with the leg rules, the floor margins and the common sizes that actually fit."
 category: living-room
+hideFromSearch: true
 tags: ["rugs", "measuring", "living room", "styling", "small spaces"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

@@ -2,6 +2,7 @@
 title: "Small Kitchen Island Ideas (Even Tiny Ones): Size It by the Aisle"
 description: "Small kitchen island ideas sized by the aisle around them: rolling carts, narrow islands, peninsulas and drop-leaf tables, with clearances and stool spacing."
 category: kitchen
+paused: true
 tags: ["small kitchens", "kitchen ideas", "measurements"]
 publishDate: 2027-02-19
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

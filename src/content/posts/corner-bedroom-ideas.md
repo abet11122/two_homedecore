@@ -2,6 +2,7 @@
 title: "Corner Bedroom Ideas: What to Do With the Dead Corner"
 description: "Corner bedroom ideas for the awkward empty corner: a reading chair, corner desk, tall plant, corner shelves, a dressing area or a bed placed diagonally."
 category: bedroom
+paused: true
 tags: ["small bedrooms", "bedroom ideas", "furniture layout"]
 publishDate: 2027-02-08
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

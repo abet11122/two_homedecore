@@ -2,6 +2,7 @@
 title: "Christmas Entryway Ideas for Small Halls and Front Doors"
 description: "Christmas entryway ideas for small halls and front doors: wreath sizes, garland on a console or stairs, lights, a coat and boot plan for guests, and safety."
 category: seasonal
+hideFromSearch: true
 tags: ["christmas decor", "entryway decor", "seasonal decorating", "holiday decor", "home styling"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01

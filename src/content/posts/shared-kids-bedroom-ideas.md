@@ -2,6 +2,7 @@
 title: "Shared Kids Bedroom Ideas: Two Children, One Room"
 description: "Bed arrangements compared, how to give each child territory that is genuinely theirs, and storage that survives two people at different ages."
 category: bedroom
+hideFromSearch: true
 tags: ["kids bedroom", "shared bedroom", "small bedrooms", "bedroom storage", "storage"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

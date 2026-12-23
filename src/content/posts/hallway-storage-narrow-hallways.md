@@ -2,6 +2,7 @@
 title: "Hallway Storage Ideas for Narrow Hallways: Shallow, Up and Behind"
 description: "Storage for narrow hallways by depth: hooks, shallow shoe cabinets, wall shelves, over-door racks and slim consoles, keeping the walkway clear."
 category: entryway
+paused: true
 tags: ["entryway ideas", "storage", "small apartments"]
 publishDate: 2027-02-22
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

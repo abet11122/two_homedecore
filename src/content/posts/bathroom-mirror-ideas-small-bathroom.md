@@ -2,6 +2,7 @@
 title: "Bathroom Mirror Ideas for Small Bathrooms: Size, Shape and Height"
 description: "Bathroom mirror ideas for small bathrooms: how wide and how high to hang a mirror, round vs rectangular, mirror cabinets, lit mirrors and full-wall mirrors."
 category: bathroom
+paused: true
 tags: ["small bathrooms", "bathroom ideas", "measurements"]
 publishDate: 2027-02-24
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

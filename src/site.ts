@@ -29,7 +29,7 @@ export const SITE = {
     role: 'Founder & editor',
     /** Path to your own headshot, e.g. '/images/about/me.webp'. Leave '' to hide. */
     photo: '/images/about/mubashar.webp',
-    bio: "I write and publish every guide on this site myself. They are general references for people decorating their own homes rather than the record of a professional practice, and no design training or trade qualification is claimed.",
+    bio: "I publish the guides on this site, and they are written with the help of AI tools. They are general references for people decorating their own homes rather than the record of a professional practice, and no design training or trade qualification is claimed.",
     /**
      * Paragraphs for "Who runs this site" on the About page. Any entry still
      * starting with "[" is treated as unfilled and is not rendered.
@@ -252,12 +252,12 @@ export function formatDate(date: Date): string {
 const BUILT_AT = Number(import.meta.env.BUILD_TIME) || Date.now();
 
 /** Keep scheduled articles out of every public archive until a build on or after their date. */
-export function isPublishedPost(post: { data: { publishDate: Date } }): boolean {
-  return post.data.publishDate.getTime() <= BUILT_AT;
+export function isPublishedPost(post: { data: { publishDate: Date; paused?: boolean } }): boolean {
+  return !post.data.paused && post.data.publishDate.getTime() <= BUILT_AT;
 }
 
 /** Posts that belong in site-wide discovery surfaces such as archives and search. */
-export function isVisiblePost(post: { data: { publishDate: Date; excludeFromListings?: boolean; noindex?: boolean } }): boolean {
+export function isVisiblePost(post: { data: { publishDate: Date; paused?: boolean; excludeFromListings?: boolean; noindex?: boolean } }): boolean {
   return isPublishedPost(post) && !post.data.excludeFromListings && !post.data.noindex;
 }
 

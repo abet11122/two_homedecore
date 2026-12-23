@@ -2,6 +2,7 @@
 title: "How to Mix Wood Tones Without the Room Looking Mismatched"
 description: "Matching undertones, choosing a dominant wood, and the repetition trick that makes three different timbers look like one deliberate scheme."
 category: living-room
+hideFromSearch: true
 tags: ["wood tones", "styling", "living room", "color palette", "bedroom decor"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

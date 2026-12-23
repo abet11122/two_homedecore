@@ -2,6 +2,7 @@
 title: "Pot and Pan Storage Ideas for Small Kitchens (and the Lids)"
 description: "Pot and pan storage for small kitchens: deep drawers, vertical racks, pull-out shelves, wall rails and lid organizers, chosen by what your cupboards allow."
 category: kitchen
+paused: true
 tags: ["kitchen organization", "small kitchens", "storage"]
 publishDate: 2027-01-29
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

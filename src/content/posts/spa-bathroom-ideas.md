@@ -2,6 +2,7 @@
 title: "Spa Bathroom Ideas for a Room That Is Not a Spa"
 description: "What actually produces the feeling — warmth, texture, low light and empty counter — and which of it works in an ordinary small bathroom."
 category: bathroom
+hideFromSearch: true
 tags: ["bathroom", "spa bathroom", "styling", "small spaces", "renter-friendly"]
 publishDate: 2026-11-17
 updatedDate: 2026-11-17

@@ -16,6 +16,11 @@ const tagsStr = (d.tags ?? []).join(', ');
 const takeawaysStr = (d.keyTakeaways ?? []).join('\n');
 const faqsStr = (d.faqs ?? []).map((f) => `q: ${f.q}\na: ${f.a}`).join('\n\n');
 const heroImageAlt = (d as any).heroImageAlt ?? '';
+// Flags this form has no field for. Saving rebuilds the frontmatter from the
+// form, so without this an edit to a paused or hidden post would publish it.
+const keptFlags = (['noindex', 'excludeFromListings', 'hideFromSearch', 'paused'] as const)
+  .filter((flag) => d[flag])
+  .join(' ');
 ---
 <!doctype html>
 <html lang="en">
@@ -186,6 +191,7 @@ textarea{resize:vertical;line-height:1.6;font-family:'Courier New',monospace;fon
             <div>
               <label for="f-date">Publish Date</label>
               <input id="f-date" type="date" value={publishDate} />
+              <input id="f-flags" type="hidden" value={keptFlags} />
             </div>
           </div>
           <div class="field-row">
@@ -438,7 +444,8 @@ textarea{resize:vertical;line-height:1.6;font-family:'Courier New',monospace;fon
       }).filter(Boolean);
       if (parsed.length) faqsYaml = '\nfaqs:\n' + parsed.join('\n');
     }
-    return `---\ntitle: "${yamlValue(title)}"\ndescription: "${yamlValue(desc)}"\ncategory: "${cat}"${tagsYaml}\npublishDate: ${date}${updatedLine}\nheroImage: "${yamlValue(hero)}"${heroAltLine}\npinImage: "${yamlValue(pin)}"\nfeatured: ${chk('f-featured')}\naffiliateDisclosure: ${chk('f-affiliate')}${takeaways}${faqsYaml}\n---\n\n${body}`;
+    const flagLines = val('f-flags').split(' ').filter(Boolean).map((flag) => `\n${flag}: true`).join('');
+    return `---\ntitle: "${yamlValue(title)}"\ndescription: "${yamlValue(desc)}"\ncategory: "${cat}"${tagsYaml}\npublishDate: ${date}${updatedLine}\nheroImage: "${yamlValue(hero)}"${heroAltLine}\npinImage: "${yamlValue(pin)}"${flagLines}\nfeatured: ${chk('f-featured')}\naffiliateDisclosure: ${chk('f-affiliate')}${takeaways}${faqsYaml}\n---\n\n${body}`;
   }
 
   document.getElementById('btn-generate')!.addEventListener('click', () => {

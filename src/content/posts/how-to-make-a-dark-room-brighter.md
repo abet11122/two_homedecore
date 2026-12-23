@@ -2,6 +2,7 @@
 title: "How to Make a Dark Room Brighter Without Building Work"
 description: "A north-facing or windowless room gets brighter through reflectance, window width and layered lamps — here is the order that actually works."
 category: living-room
+hideFromSearch: true
 tags: ["lighting", "paint colors", "living room", "small spaces", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27

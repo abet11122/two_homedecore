@@ -2,6 +2,7 @@
 title: "Christmas Bedroom Ideas: A Festive Room You Can Still Sleep In"
 description: "Christmas bedroom ideas for small rooms: safe string lights, a bedside tree, holiday bedding, greenery and a 3-color palette — with sizes and costs."
 category: seasonal
+hideFromSearch: true
 tags: ["christmas decor", "bedroom decor", "seasonal decorating", "holiday decor", "cozy bedroom"]
 publishDate: 2026-10-18
 updatedDate: 2026-10-24

@@ -2,6 +2,7 @@
 title: "Guest Bedroom and Office Combo: Making One Room Do Both"
 description: "Decide which job the room does 350 days a year, pick a bed that suits that answer, and keep the desk looking like furniture rather than an office."
 category: home-office
+hideFromSearch: true
 tags: ["home office", "guest room", "small spaces", "furniture layout", "storage"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

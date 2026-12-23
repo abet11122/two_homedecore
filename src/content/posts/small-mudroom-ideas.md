@@ -2,6 +2,7 @@
 title: "Small Mudroom Ideas That Actually Fit: Hooks, Bench, Boots"
 description: "Small mudroom ideas for a back door, side entry or corner: bench and hook sizes, boot trays, wet-gear drying, cubbies per person and floors that cope with mud."
 category: entryway
+paused: true
 tags: ["entryway ideas", "storage", "spring", "small spaces"]
 publishDate: 2027-03-19
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

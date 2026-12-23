@@ -2,6 +2,7 @@
 title: "Rental Kitchen Makeover: Reversible Changes That Hold Up"
 description: "What you can change in a rented kitchen without losing the deposit, from bulbs and handles to backsplash options, ranked by how much each alters the room."
 category: kitchen
+hideFromSearch: true
 tags: ["rental kitchen", "renter-friendly", "small kitchen", "budget decor", "kitchen organization"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-22

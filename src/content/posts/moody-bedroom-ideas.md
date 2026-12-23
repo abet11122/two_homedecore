@@ -2,6 +2,7 @@
 title: "Moody Bedroom Ideas: Going Dark Without Going Cave"
 description: "Which bedrooms suit a dark scheme, how to light one so it reads as intimate rather than gloomy, and the finishes that decide it."
 category: bedroom
+hideFromSearch: true
 tags: ["moody decor", "bedroom decor", "paint colors", "lighting", "small bedrooms"]
 publishDate: 2026-11-24
 updatedDate: 2026-11-24

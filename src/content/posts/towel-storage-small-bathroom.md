@@ -2,6 +2,7 @@
 title: "Towel Storage Ideas for Small Bathrooms: Drying Towels and Spares"
 description: "Towel storage for small bathrooms: hooks, bars and rails for towels in use, plus where spares go, with mounting heights and how many towels to keep."
 category: bathroom
+paused: true
 tags: ["bathroom organization", "small bathrooms", "storage"]
 publishDate: 2027-02-05
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -2,6 +2,7 @@
 title: "Cozy Winter Home Decor Ideas for a Warm January Home"
 description: "Cozy winter decor for after the holidays: what to keep from Christmas, textiles, warm lighting, drafts, winter greenery and a calm palette — room by room."
 category: "seasonal"
+hideFromSearch: true
 tags: ["winter decor", "cozy home", "seasonal decorating", "home styling", "hygge"]
 publishDate: 2026-11-21
 updatedDate: 2026-11-21

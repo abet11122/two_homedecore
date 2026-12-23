@@ -2,6 +2,7 @@
 title: "Small Patio Ideas: Making a Courtyard Feel Like a Room"
 description: "Zoning a few square metres, covering tired concrete, building privacy at ground level and lighting it so it gets used after dark."
 category: outdoor
+hideFromSearch: true
 tags: ["patio", "courtyard", "small spaces", "outdoor decor", "renter-friendly"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05

@@ -2,6 +2,7 @@
 title: "How to Make a Bedroom Look Bigger (and What Doesn't Work)"
 description: "The changes that genuinely make a small bedroom read as larger, separated from the advice that gets repeated everywhere and does nothing."
 category: bedroom
+hideFromSearch: true
 tags: ["small bedrooms", "bedroom decor", "styling", "small spaces", "lighting"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

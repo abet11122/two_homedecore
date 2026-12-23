@@ -2,6 +2,7 @@
 title: "Small Apartment Sofa Ideas: Which Type Suits Your Space"
 description: "Small apartment sofa ideas by type: loveseat, apartment-size sofa, armless sofa, small sectional, sleeper sofa and modular sofa, with what each suits."
 category: living-room
+paused: true
 tags: ["living room ideas", "small apartments", "studio apartment"]
 publishDate: 2027-04-07
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

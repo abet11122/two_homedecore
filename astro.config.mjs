@@ -41,14 +41,14 @@ const posts = listMarkdownFiles(postsDirectory).map((path) => {
 });
 
 const publishedPosts = posts.filter(
-  (post) => new Date(post.data.publishDate).getTime() <= Date.now()
+  (post) => !post.data.paused && new Date(post.data.publishDate).getTime() <= Date.now()
 );
 const discoverablePosts = publishedPosts.filter(
   (post) => !post.data.excludeFromListings && !post.data.noindex
 );
 const excludedPostPaths = new Set(
   publishedPosts
-    .filter((post) => post.data.noindex || post.data.excludeFromListings)
+    .filter((post) => post.data.noindex || post.data.excludeFromListings || post.data.hideFromSearch)
     .map((post) => `/post/${post.id}/`)
 );
 /*

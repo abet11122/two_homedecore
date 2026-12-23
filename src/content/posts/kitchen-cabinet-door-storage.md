@@ -2,6 +2,7 @@
 title: "Inside Kitchen Cabinet Doors: 12 Renter-Friendly Storage Ideas"
 description: "Twelve ways to use the inside of kitchen cabinet doors without drilling, with the clearance to measure first so the door still closes and the hinges cope."
 category: kitchen
+paused: true
 tags: ["kitchen storage", "kitchen organization", "small kitchen", "renter-friendly", "organization"]
 publishDate: 2026-12-15
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

@@ -2,6 +2,7 @@
 title: "Blackout vs Room-Darkening Curtains: Which Do You Need?"
 description: "Blackout vs room-darkening curtains: what each blocks, who needs which, and why the way they hang matters more than the label for a properly dark room."
 category: bedroom
+paused: true
 tags: ["window treatments", "curtains", "sleep", "bedroom ideas"]
 publishDate: 2027-01-20
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

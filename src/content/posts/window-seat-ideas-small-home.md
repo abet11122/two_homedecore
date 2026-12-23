@@ -2,6 +2,7 @@
 title: "Window Seat Ideas for Small Homes: Heights, Depths and Storage"
 description: "Window seat ideas for small homes: seat height and depth, cushions, built-in storage, freestanding benches for renters, and working around radiators."
 category: small-spaces
+paused: true
 tags: ["small spaces", "storage", "reading nook", "living room ideas"]
 publishDate: 2027-04-05
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

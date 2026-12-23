@@ -2,6 +2,7 @@
 title: "Earthy Bedroom Ideas: Clay, Olive and Natural Materials"
 description: "Earthy bedroom ideas with real paint palettes, linen and wool bedding, wood and rattan furniture, plants and handmade pieces — for small rooms and rentals."
 category: bedroom
+hideFromSearch: true
 tags: ["earthy bedroom", "bedroom decor", "natural bedroom", "bedroom styling", "neutral bedroom"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01

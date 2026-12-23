@@ -2,6 +2,7 @@
 title: "Fridge Size for a Small Kitchen: What Actually Fits"
 description: "Choose a fridge for a small kitchen: measure the space, door swing and route in, compare apartment, counter-depth and under-counter sizes, and leave room to vent."
 category: kitchen
+paused: true
 tags: ["small kitchens", "measurements", "appliances"]
 publishDate: 2027-02-10
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

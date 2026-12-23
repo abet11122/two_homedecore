@@ -2,6 +2,7 @@
 title: "Bedroom With No Closet: Where the Clothes Actually Go"
 description: "Work out how much hanging and folded space you need, then pick between a wardrobe, an open rail, an alcove build or under-bed storage."
 category: bedroom
+hideFromSearch: true
 tags: ["bedroom storage", "storage", "small bedrooms", "renter-friendly", "organization"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29

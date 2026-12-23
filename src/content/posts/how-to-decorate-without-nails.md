@@ -2,6 +2,7 @@
 title: "How to Decorate Without Nails (and What Still Comes Off Clean)"
 description: "Adhesive strips, tension rods, leaning and freestanding storage — what each one holds, which walls they ruin, and how to take them down."
 category: renter
+hideFromSearch: true
 tags: ["renter-friendly", "wall decor", "peel-and-stick", "budget decor", "small apartments"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05

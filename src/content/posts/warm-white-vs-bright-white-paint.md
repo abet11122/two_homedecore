@@ -2,6 +2,7 @@
 title: "Warm White vs Bright White Paint: Which Room Needs Which?"
 description: "Warm white vs bright white paint by room and light direction: what undertones do, how bulbs change whites, and how to test samples before you commit."
 category: diy-decor
+paused: true
 tags: ["paint colors", "color", "small spaces"]
 publishDate: 2027-03-03
 noindex: true # index-freeze-2026-12 (queued): live for Pinterest, hidden from Google until search recovers

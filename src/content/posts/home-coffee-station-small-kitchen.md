@@ -2,6 +2,7 @@
 title: "Home Coffee Station Ideas for Small Kitchens"
 description: "Set up a small kitchen coffee station with room to brew, refill and clean up. Compare a counter corner, a shelf for supplies and a rolling cart."
 category: kitchen
+hideFromSearch: true
 tags: ["small kitchen", "kitchen organization", "coffee station"]
 publishDate: 2026-11-29
 heroImage: "photo-1772442363790-8daec20b5df0"

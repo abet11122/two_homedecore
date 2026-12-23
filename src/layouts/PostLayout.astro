@@ -27,7 +27,7 @@ interface Props {
 
 const { post, headings, minutes } = Astro.props;
 const d = post.data;
-const isNoindex = Boolean(d.noindex || d.excludeFromListings);
+const isNoindex = Boolean(d.noindex || d.excludeFromListings || d.hideFromSearch);
 const heroCredit = photoCredit(d.heroImage);
 
 const all = (await getCollection('posts')).filter(isVisiblePost).sort(

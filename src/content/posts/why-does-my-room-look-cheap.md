@@ -2,6 +2,7 @@
 title: "Why Your Room Looks Cheap (and the Order to Fix It)"
 description: "Eight things that make a room read as cheap regardless of what you spent, ranked by how much changing each one actually does."
 category: living-room
+hideFromSearch: true
 tags: ["styling", "living room", "budget decor", "lighting", "small spaces"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
