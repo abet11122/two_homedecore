@@ -1,5 +1,5 @@
 import { getCollection } from 'astro:content';
-import { isVisiblePost } from '../site';
+import { byListingOrder, isVisiblePost } from '../site';
 
 /**
  * How many idea cards the homepage ships in its own HTML.
@@ -23,7 +23,7 @@ export const IDEAS_INITIAL = 18;
 export async function homeIdeas() {
   const posts = (await getCollection('posts'))
     .filter(isVisiblePost)
-    .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
+    .sort(byListingOrder);
 
   const featured =
     posts.find((p) => p.id === 'small-apartment-organization-ideas') ??

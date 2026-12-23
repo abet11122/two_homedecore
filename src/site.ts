@@ -261,6 +261,21 @@ export function isVisiblePost(post: { data: { publishDate: Date; paused?: boolea
   return isPublishedPost(post) && !post.data.excludeFromListings && !post.data.noindex;
 }
 
+/**
+ * Order for the homepage and room pages: guides search engines may show come
+ * first, newest first within each half. By date alone those pages led with
+ * `hideFromSearch` posts, and the guides we want found were barely linked.
+ */
+export function byListingOrder(
+  a: { data: { publishDate: Date; hideFromSearch?: boolean } },
+  b: { data: { publishDate: Date; hideFromSearch?: boolean } }
+): number {
+  return (
+    Number(a.data.hideFromSearch ?? false) - Number(b.data.hideFromSearch ?? false) ||
+    b.data.publishDate.getTime() - a.data.publishDate.getTime()
+  );
+}
+
 export function formatDateShort(date: Date): string {
   return date.toLocaleDateString('en-US', {
     month: 'short',

@@ -1,102 +1,131 @@
 ---
-title: "K-Pop Demon Hunters Rumi Halloween Costume Ideas"
-description: "Recreate Rumi's iconic look from K-Pop Demon Hunters with dragon braids, pink argyle, and bold accessories in this 2026 breakout Halloween costume guide."
+title: "KPop Demon Hunters Rumi Halloween Costume Ideas"
+description: "Build Rumi's costume from KPop Demon Hunters: the long purple braid, her yellow jacket, the black and gold Golden outfit, and an easy pyjama version."
 category: seasonal
 hideFromSearch: true
 tags: ["halloween costume", "kpop", "costume ideas", "seasonal", "halloween 2026"]
 publishDate: 2026-09-01
+updatedDate: 2026-12-23
 heroImage: "pexels-18472967"
 heroImageAlt: "A woman in a bright outfit singing into a microphone on stage"
 pinImage: "pexels-18472967"
 featured: true
 keyTakeaways:
-  - "Rumi's signature look is built on three pieces: dragon braids, a pink argyle sweater, and dark combat boots."
-  - "The braids are the hardest part — book a stylist two weeks ahead or use a braid extension kit."
-  - "Pink argyle sweaters are widely available at thrift stores right now; check the men's section for oversized fit."
-  - "Add a prop weapon or glowing accessory to signal the Demon Hunters angle without a full cosplay build."
+  - "Rumi's long purple braid is what people recognise first, so sort out the wig or braid before the clothes."
+  - "Her yellow jacket outfit is the one sold as the official costume: cropped yellow jacket, white top, dark denim shorts, pink belt and black platform boots."
+  - "The pyjama version is the easiest: a grey sweatshirt, baggy blue printed trousers, pink slippers and the braid."
+  - "HUNTR/X has three members, so Rumi, Mira and Zoey make a ready-made group of three."
 faqs:
-  - q: "What is the Rumi costume from K-Pop Demon Hunters?"
-    a: "Rumi is the lead character in K-Pop Demon Hunters, known for her dragon braid hairstyle, oversized pink argyle sweater, dark jeans, and combat boots. The look blends K-pop idol styling with dark fantasy details, making it one of the most searched Halloween costumes of 2026."
-  - q: "How do I do dragon braids for a Rumi costume?"
-    a: "Dragon braids are a chunky, sculptural braid style that sits close to the scalp in a curved pattern. Use a braid extension kit for volume, or book a braiding stylist two weeks before Halloween. Tutorial videos under 'dragon braid tutorial' on YouTube show the technique step by step."
-  - q: "Where can I find a pink argyle sweater for the Rumi costume?"
-    a: "Check thrift stores first — argyle sweaters are common in the men's knitwear section and cost under ten dollars. H&M, ASOS, and Shein all carry pink argyle styles in season. Size up one or two sizes for the oversized silhouette Rumi wears."
+  - q: "What does Rumi wear in KPop Demon Hunters?"
+    a: "Her yellow jacket outfit is a cropped yellow bomber over a white high-neck crop top, with dark denim shorts, a hot pink belt and black platform boots. For 'Golden' she wears a black jacket with gold trim, a white top and shorts, a wide gold belt and white knee-high boots. Her purple hair is in one long braid either way."
+  - q: "How do I do Rumi's braid?"
+    a: "It is one thick purple braid that reaches her calves, tied with a gold ribbon. A long purple wig is the quickest way: brush it back, plait it tightly and tie the end. To use your own hair, add wash-out purple colour and plait in purple braiding hair for the length."
+  - q: "What is the easiest Rumi costume?"
+    a: "The pyjama version: a grey sweatshirt, baggy blue trousers with a childlike print, pink slippers and the purple braid. It is warm, comfortable and mostly made of things you can wear again."
+  - q: "Is there an official Rumi costume?"
+    a: "Yes. Netflix announced one with Spirit Halloween: a yellow jacket, shorts, a tank top and covers that go over your own shoes, in children's and adult sizes. The purple wig is sold separately."
 ---
 
-Rumi from K-Pop Demon Hunters is the breakout Halloween costume of 2026. The look is specific enough to be recognisable and practical enough to build from pieces you can actually find — a pink argyle sweater, dragon braids, dark jeans, and combat boots. This guide breaks it down piece by piece so you can put it together without a full cosplay budget.
+Rumi is the lead singer of HUNTR/X, the pop trio who secretly fight demons in Netflix's *KPop Demon Hunters*. Three things make her easy to recognise: a very long purple braid, a cropped jacket, and tall platform boots. Get the braid right and even her pyjamas work as a costume.
 
-## 1. Start With the Dragon Braids
+This guide covers two of her stage outfits, the easy pyjama version, and how to dress as the whole trio.
 
-The braids are the most recognisable part of the costume and the one that takes the most planning. Dragon braids are a chunky, sculptural style that sits close to the scalp in a curved or zigzag pattern, with volume built up through extensions.
+## 1. Choose Which Rumi to Be
 
-Book a braiding stylist at least two weeks before Halloween — appointments fill fast in October. If you are doing them yourself, a braid extension kit gives you the volume you need. Search "dragon braid tutorial" on YouTube for step-by-step technique.
+| Look | Main pieces | Effort |
+|---|---|---|
+| "How It's Done" stage outfit | Yellow cropped jacket, white top, dark denim shorts, pink belt, black platform boots | Medium |
+| "Golden" stage outfit | Black cropped jacket with gold trim, white top and shorts, wide gold belt, white knee-high boots | Most work |
+| Pyjamas | Grey sweatshirt, baggy blue printed trousers, pink slippers | Easiest |
 
-## 2. Find an Oversized Pink Argyle Sweater
+All three need the purple braid.
 
-Rumi's sweater is oversized, pink-toned, and argyle-patterned. Thrift stores are the best source right now — argyle knitwear is common in the men's section and costs almost nothing. Size up two sizes for the right silhouette.
+## 2. Start With the Purple Braid
 
-H&M, ASOS, and Shein all carry pink argyle styles in season. Look for dusty rose or bubblegum pink rather than hot pink — the character's palette is soft, not neon.
+Rumi's hair is bright purple, worn in one thick braid that hangs down her back to about her calves and is tied with a gold ribbon. It is a single braid, not two plaits and not cornrows.
 
-## 3. Wear Dark Skinny or Straight Jeans
+A long purple wig is the quickest route. [Spirit Halloween sells an official one](https://www.netflix.com/tudum/articles/kpop-demon-hunters-spirit-halloween-costumes) separately from the costume. With a plain purple wig, brush it back, plait it tightly and tie the end with gold ribbon. To use your own hair, colour it with wash-out purple spray and plait in purple braiding hair for the length.
 
-Rumi pairs the oversized sweater with dark jeans — either skinny or straight cut. Black or dark indigo both work. The contrast between the soft pink top and the dark bottom half is part of what makes the silhouette read correctly.
+A braid that long is easy to sit on, step on or shut in a door. For a child, or a crowded party, stop it at the waist. It still looks like Rumi.
 
-Avoid distressed or light-wash denim. The look is idol-polished, not casual.
+## 3. The Yellow Jacket Outfit
 
-## 4. Add Combat Boots
+This is what Rumi wears to perform "How It's Done", and it is the look the official costume copies:
 
-Black combat boots complete the lower half. Chunky-soled lace-up boots are the closest match. Platform versions add height and lean into the K-pop styling.
+- Cropped bright yellow bomber jacket with black collar, black cuffs and patches
+- White high-neck crop top
+- Dark denim shorts
+- Hot pink belt with a small lilac tassel charm
+- Black platform boots that reach the calf
 
-If you already own black ankle boots, those work too. The boots are a supporting detail — the braids and sweater do the heavy lifting.
+If you can't find a yellow bomber, start with any plain yellow zip-up jacket. Fold the hem up inside to crop it, then add black ribbon or tape at the collar and cuffs.
 
-## 5. Layer a Dark Choker or Collar Necklace
+The jacket also has a black spiked pad on the left shoulder. Cut the pad from black craft foam and roll small foam cones for the spikes, so nothing on it is sharp.
 
-Rumi wears a dark choker or structured collar necklace as her demon-hunter accessory. A black velvet choker costs almost nothing and is available at any accessories shop. A chain collar or spiked choker also works.
+## 4. The "Golden" Outfit
 
-This is the detail that shifts the look from K-pop idol to K-pop demon hunter.
+For "Golden", Rumi switches to black, white and gold:
 
-## 6. Add a Glowing or Prop Weapon
+- Cropped black jacket with gold trim
+- White zip-front crop top
+- White shorts
+- Wide gold belt
+- White knee-high lace-up boots
 
-A glowing prop sword, staff, or orb signals the Demon Hunters angle without a full cosplay build. Toy stores and Halloween shops carry LED prop weapons. A simple glowing orb held in one hand photographs well and is easy to carry all night.
+A large gold-trimmed piece with a hanging tassel sits on her right shoulder, and chains drape across the left. A curtain tassel and a length of costume chain pinned to a plain black jacket get close without much sewing.
 
-If you want to keep it minimal, a dark wrist cuff or arm wrap also reads as demon-hunter gear.
+## 5. The Easy Pyjama Version
 
-## 7. Use Bold Eye Makeup
+At home, Rumi wears a grey sweatshirt, baggy blue trousers printed with teddy bears and trains, and pink slippers. Later she swaps them for orange trousers with stars and blue cats.
 
-Rumi's makeup is idol-level: sharp eyeliner, a strong lower lash line, and a neutral or berry lip. The eye makeup is the most important part — it reads in photos and from a distance.
+This is the warmest and most comfortable version, and a good one for children. [Netflix lists pyjama trousers based on both prints](https://www.netflix.com/tudum/articles/kpop-demon-hunters-costumes), but any blue pair with a childlike print will do. The braid matters even more here, because without it this is only a pair of pyjamas.
 
-A graphic liner look with a small detail under the eye (a star, a teardrop, or a small symbol) adds the fantasy element without full face paint.
+If you are walking outside, wear trainers and leave the slippers at home.
 
-## 8. Choose the Right Bag or No Bag
+## 6. Sort Out the Boots
 
-If you need to carry things, a small black crossbody or a dark structured bag fits the aesthetic. Avoid anything casual or brightly coloured — it breaks the silhouette.
+Rumi's stage boots are tall and chunky: black with the yellow jacket, white for "Golden". If you don't own a pair, boot covers pull over shoes you already have. The official costume does the same.
 
-Alternatively, use a small dark backpack worn high on the back, which is consistent with the character's school-meets-demon-hunter styling.
+If you buy platforms, wear them around the house first. They are harder to walk in than flat boots, especially on stairs.
 
-## 9. Do a Group Version With the Full Demon Hunters Team
+## 7. Add the Demon Patterns
 
-K-Pop Demon Hunters has a full ensemble cast, each with a distinct colour and braid style. If you are going as a group, assign each person a character colour — pink for Rumi, blue, green, and black for the other members — and match the argyle sweater colour accordingly.
+Rumi spends most of the film hiding purple markings on her arms and neck. Draw them as sharp, curling lines with purple face paint, or with a purple eyeliner pencil.
 
-The braids and combat boots stay consistent across all characters. Only the sweater colour and accessory colour change.
+The [FDA suggests testing costume makeup](https://www.fda.gov/consumers/consumer-updates/halloween-safety-tips-costumes-candy-and-colored-contact-lenses) on a small patch of your arm 24 to 48 hours before you wear it. Check that any colour you put near your eyes is approved for use there.
 
-## 10. Keep the Costume Wearable All Night
+## 8. Carry a Sword or a Microphone
 
-The Rumi costume is practical by design. The sweater is warm, the jeans are comfortable, and the boots are walkable. The only thing to plan for is the braids — make sure they are secure before you leave the house.
+Rumi fights with a sword. Choose a soft foam one for a crowded room, and check first that the school or venue allows toy weapons.
 
-Carry a few extra hair pins and a small mirror. Dragon braids can loosen over a long night.
+A toy microphone is simpler, and just as true to the character. She is a singer, after all.
 
-## 11. Budget Version Under $30
+## 9. Keep the Makeup Simple
 
-Thrift store argyle sweater: under $10. Black jeans you already own: $0. Black boots you already own: $0. Braid extension kit: $8–$15. Black choker: $3–$5. Total: under $30 for a costume that is the most searched look of the season.
+On the film's poster, Rumi wears winged eyeliner, a pink lip and silver earrings. That is enough. The hair does most of the work.
 
-The only cost that varies is the braids — a stylist appointment runs $40–$80, but the extension kit route keeps the whole costume under budget.
+## 10. Dress as the Full Trio
 
-## 12. Where to Find Everything Last Minute
+HUNTR/X has three members, so this works well for three friends:
 
-If Halloween is a week away: ASOS and Shein both ship fast. Thrift stores restock knitwear weekly in October. Amazon carries braid extension kits with two-day delivery. Spirit Halloween and Party City carry prop weapons and chokers in store.
+- **Rumi:** one long purple braid and the yellow jacket.
+- **Mira:** very long hot pink hair in pigtails, a black crop top with "WON'T MISS" across it, a yellow mini skirt and thigh-high black boots.
+- **Zoey:** black hair in two buns with a short fringe, a strappy blue top and loose patterned trousers.
 
-The sweater and the choker are the two pieces most likely to sell out — order those first.
+With more people, add the Saja Boys, the rival boy band.
+
+## 11. Stay Warm Outside
+
+Both stage outfits are shorts and a crop top, which is cold at the end of October. Wear thick tights under the shorts, and swap the crop top for a fitted white long-sleeved one. The colours and the shape still look right.
+
+## 12. What to Buy and What to Borrow
+
+Buy the wig first, because the costume doesn't work without it. Look for the jacket next. White tops, denim shorts, belts and black boots are easier to borrow, or may already be in your wardrobe.
+
+When Netflix announced the official costume, it cost $59.99 in children's sizes and $69.99 in adult sizes, with the wig another $26.99. Adult sizes were sold online only. Check the current price, and order early.
 
 ## Final Thoughts
 
-The Rumi costume works because it is built on real clothes rather than a full cosplay kit. The dragon braids are the commitment — everything else is findable in a weekend. Start with the braids, find the sweater, and the rest falls into place.
+Spend your time on the braid. A good purple braid with a plain yellow jacket looks more like Rumi than a full outfit with the wrong hair. Choose the pyjamas if you want to be warm, and the yellow jacket if you want to be recognised straight away.
+
+*Correction, 23 December 2026: an earlier version of this guide dressed Rumi in a pink argyle sweater and dark jeans. That was wrong, and the guide has been rewritten. The argyle sweatshirt belongs to Baby Saja, one of the Saja Boys.*

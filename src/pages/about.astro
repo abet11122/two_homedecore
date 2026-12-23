@@ -13,7 +13,6 @@ const CATEGORIES = await navCategories();
 // Personal copy renders only once src/site.ts → person is filled in, so no
 // "[PLACEHOLDER]" text can reach the live page.
 const hasPerson = !SITE.person.name.startsWith('[');
-const story = SITE.person.story.filter((para) => !para.startsWith('['));
 
 const values = [
   {
@@ -78,12 +77,6 @@ const values = [
         <div class="article no-dropcap">
           <h2>Who runs {SITE.name}</h2>
           {hasPerson && <p>Hi, I'm <a href={`/author/${SITE.authorSlug}/`}>{SITE.person.name}</a>, and I run {SITE.name}. {SITE.person.bio}</p>}
-          {hasPerson && story.length > 0 && (
-            <p>
-              How each guide is researched, measured and corrected is set out on
-              <a href={`/author/${SITE.authorSlug}/`}>my author page</a>, alongside every guide I have published here.
-            </p>
-          )}
           <p>
             {SITE.name} is a small independent site about decorating and organizing compact homes.
             The guides are written for people living in apartments, rentals and small houses, where

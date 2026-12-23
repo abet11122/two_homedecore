@@ -1,102 +1,108 @@
 ---
 title: "Wicked Movie Halloween Costumes — Elphaba & Glinda Duo Ideas"
-description: "Build the perfect Wicked Halloween costume for Elphaba or Glinda with this duo guide covering outfits, makeup, wigs, and budget options for 2026."
+description: "Build an Elphaba or Glinda costume from the Wicked films: the black dress and pointed hat, the pink gown and tall crown, plus hair, makeup and budget tips."
 category: seasonal
 hideFromSearch: true
 tags: ["halloween costume", "wicked", "duo costume", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-04
+updatedDate: 2026-12-23
 heroImage: "pexels-5422777"
 heroImageAlt: "A woman in a green witch hat posing against a brick wall"
 pinImage: "pexels-5422777"
 featured: false
 keyTakeaways:
-  - "Elphaba needs three things: green face paint, a black dress, and a wide-brim black hat."
-  - "Glinda needs a pink ballgown or pink dress, a small crown, and a wand — the fuller the skirt, the better."
-  - "The duo works because the contrast is immediate — one all-black, one all-pink."
-  - "Budget versions of both costumes are buildable under $40 using thrift store finds and drugstore makeup."
+  - "Elphaba needs green skin, a black dress and a tall pointed hat with a wide brim. Long dark braids and a broom finish it."
+  - "Glinda needs a full pink gown, a tall sparkling crown, a wand and long blonde hair worn down."
+  - "The two outfits are opposites, so the pair is easy to recognise even with simple versions of each."
+  - "Test green face paint on your arm a day or two before, and use cosmetic glitter rather than craft glitter."
 faqs:
   - q: "What do I need for an Elphaba Halloween costume?"
-    a: "The core pieces are a black dress or black outfit, a wide-brim black hat, and green face paint. Add a black cape for drama. The green makeup is the most important element — without it, the costume reads as a generic witch. Use theatrical green face paint rather than body paint for better coverage and staying power."
+    a: "Green face paint, a long black dress and a tall pointed black hat with a wide brim. Paint your neck, ears and hands as well as your face. Long dark braids, a black cloak and a broom take it closer to the film. Without the green, it looks like any other witch."
   - q: "What do I need for a Glinda Halloween costume?"
-    a: "Glinda's look is built on a pink ballgown or full-skirted pink dress, a small tiara or crown, and a wand. The fuller the skirt, the more recognisable the costume. Add a blonde updo wig if your hair is not naturally blonde. Pink glitter on the cheekbones completes the look."
-  - q: "Can I do a Wicked costume on a budget?"
-    a: "Yes. Elphaba: black dress from a thrift store ($5–$10), wide-brim hat from a dollar store or craft store ($3–$8), green face paint ($5–$10). Total under $30. Glinda: pink dress from a thrift store ($5–$15), small crown from a dollar store ($2–$3), wand from a craft store ($3–$5). Total under $25."
+    a: "A pink dress with a full skirt, a tall sparkling crown, a wand and long blonde hair worn down in loose waves. In the first film her arrival gown is petal pink. In the stage musical it is pale blue, so choose pink if you are copying that film."
+  - q: "What is the easiest Wicked costume?"
+    a: "Elphaba before she becomes the Wicked Witch. Green face paint, big glasses, a black dress and chunky black boots are enough, and you don't need the hat, the cloak or the broom."
 ---
 
-The Wicked movie costumes are the second most searched Halloween look of 2026, and the duo format is what makes them so popular — Elphaba and Glinda are visually opposite in every way, which means the pair reads instantly from across a room. This guide covers both costumes separately and together, with budget options for each.
+Elphaba and Glinda are opposites: one in black with green skin, one in pink with a crown. That is why they work so well as a pair, even when both costumes are simple. This guide follows the two *Wicked* films, taking each character on her own first and then the duo together.
 
-## Elphaba: The Core Three Pieces
+## Elphaba: The Three Things You Need
 
-Elphaba's costume is built on three things: green face paint, a black dress, and a wide-brim black hat. Everything else is optional. Without the green makeup, the costume reads as a generic witch. The green is the signal.
+Green skin, a black dress, and a tall pointed black hat with a wide brim. Everything else is extra. Without the green she looks like any other witch, so plan the makeup first.
 
-Use theatrical green face paint rather than body paint — it has better coverage, stays on longer, and is easier to blend. Apply it with a damp sponge and set it with translucent powder.
+## Elphaba: The Green Makeup
+
+Use face paint that is made for skin. Put it on in thin layers with a damp sponge, set it with translucent powder, and remember your neck, ears and hands. Black gloves are a good shortcut for the hands.
+
+Test it first. The [FDA suggests putting a little on your arm](https://www.fda.gov/consumers/consumer-updates/halloween-safety-tips-costumes-candy-and-colored-contact-lenses) 24 to 48 hours before, and checking for a rash or swelling.
+
+The film's makeup team [shaded the green with purple](https://www.nbc.com/nbc-insider/wicked-ariana-grande-cynthia-erivo-costumes-and-make-up-secrets), which is easy to copy. A little purple eyeshadow under the cheekbones stops the face looking flat.
 
 ## Elphaba: The Dress
 
-A long black dress or black skirt-and-top combination works. The silhouette should be fitted or structured rather than flowing — Elphaba's look is sharp, not soft. A black Victorian-style dress is the closest match, but any black dress with some structure works.
+At the end of the first film, Elphaba wears a long black dress covered in [tiny, waving pleats](https://www.refinery29.com/en-gb/wicked-movie-fashion-costumes), so the fabric moves when she does. A long black dress with pleats, layers or a textured skirt is closer than a smooth, fitted one.
 
-Thrift stores are the best source. Black dresses are the most common item in any thrift store's formal section and cost almost nothing.
+If you only have a plain black dress, put a pleated black skirt over it and add a high-necked black top for the sleeves. If you would rather not wear a dress, the second film gives you a warmer choice: [a worn trench coat and trousers](https://www.npr.org/2025/12/01/nx-s1-5621908/wicked-costume-design-paul-tazewell).
 
-## Elphaba: The Hat
+## Elphaba: The Hat, Cloak and Broom
 
-A wide-brim black hat is the most recognisable element after the green makeup. Craft stores, dollar stores, and Halloween shops all carry them. Choose the widest brim you can find — a narrow brim reads as a fedora, not a witch hat.
+On the film's poster the hat is tall, bends at the tip and has a very wide brim. A plain felt witch hat works if the brim is wide enough. Stuff the point with tissue paper so that it stands up, then bend the end over.
 
-If the hat is too tall and floppy, stuff the crown with tissue paper to hold its shape.
+For the cloak, pin a large piece of black velvet or a black blanket scarf at the shoulders. Keep it off the floor so nobody steps on it, and keep it away from candles.
 
-## Elphaba: The Cape
+Her broom is rough, dark wood. Tie a bundle of thin twigs to the end of a crooked stick with string.
 
-A black cape adds drama and photographs well. It is optional but worth adding if you can find one cheaply. A large black scarf or piece of black fabric draped over the shoulders works as a substitute.
+## Elphaba: The Hair
 
-Capes are widely available at Halloween shops and on Amazon in October.
+In the films, Elphaba's hair is long, dark and worn in [very fine braids](https://www.capitalfm.com/news/tv-film/wicked-elphaba-braids-hair-cynthia-erivo). A long dark braided wig is the closest match. If you are using your own hair, wear it down and long under the hat.
 
-## Elphaba: Makeup Beyond the Green
+## Elphaba: The Easy Version
 
-Sharp black eyeliner, a strong brow, and a dark lip complete the look. The makeup should be dramatic — Elphaba is not a soft character. A dark plum or black lip is more accurate than a neutral one.
+Earlier in the story she wears big glasses, chunky boots and a black dress with puffed sleeves. With green skin that is enough to be recognised, and you can skip the hat, cloak and broom.
 
-Set everything with setting spray so the green does not transfer onto the black dress.
+## Glinda: The Gown
 
-## Glinda: The Dress
+At the start of the first film, Glinda arrives in a bubble wearing a [petal pink gown](https://playbill.com/article/how-paul-tazewell-created-the-costumes-for-the-wicked-movies-and-what-happened-to-glindas-blue-dress) covered in sequins, beads and embroidery. That is the dress most people picture. In the stage musical it is blue, and in the second film, *Wicked: For Good*, it is blue and lavender.
 
-Glinda's costume is built on a pink ballgown or full-skirted pink dress. The fuller the skirt, the more recognisable the costume. A tulle skirt over a pink dress adds volume without requiring a full ballgown.
-
-Thrift stores often have formal dresses in pink. Prom dress sections are the best place to look. Online, ASOS and Amazon both carry pink tulle dresses at low prices in October.
+A second-hand prom or bridesmaid dress is a good start. Wear a net petticoat underneath to make the skirt fuller, then add sequin trim to the bodice.
 
 ## Glinda: The Crown and Wand
 
-A small tiara or crown and a wand are the two accessories that complete the Glinda look. Dollar stores carry both. The wand can be a simple star-tipped stick — craft stores sell plain wooden wands that you can paint pink and add a star to.
+On the poster, Glinda's crown is tall, silver and covered in sparkle, and it stands well above her head. A small tiara makes her look like a general princess, so choose the tallest costume crown you can find. You can also cut one from silver card and add stick-on gems.
 
-The crown should be small and delicate rather than large and dramatic. Glinda's aesthetic is refined, not garish.
+Her wand is long and silver with a starburst at the top. Paint a wooden dowel silver and fix a glittery snowflake decoration to the end.
 
 ## Glinda: Hair and Makeup
 
-A blonde updo is the most accurate hairstyle. If your hair is not naturally blonde, a blonde updo wig is widely available and inexpensive. Style it high on the head with curls or waves.
+Her hair is long and blonde, worn down in loose waves and pulled back from her face. A long blonde wig works, or curl your own hair and pin the front back under the crown.
 
-Makeup should be soft and glittery: pink eyeshadow, pink blush, a pink or nude lip, and pink or silver glitter on the cheekbones. The look is pretty and polished, not dramatic.
+Keep the makeup light: soft pink on the cheeks and lips, with a little shimmer. Use cosmetic glitter, never craft glitter, and keep it away from your eyes.
 
-## The Duo: Why It Works
+## Doing the Duo
 
-The Elphaba and Glinda duo works because the contrast is immediate and total. One costume is all black with green skin. The other is all pink with a crown. There is no ambiguity about who is who, and the pair photographs well from any angle.
+The two costumes don't have to match in quality, because the contrast does the work. Agree on one thing in advance: whether you are both copying the first film, the second film or the stage show. That decides the colour of Glinda's dress.
 
-The contrast also means the two costumes do not need to match in quality or budget — a simple Elphaba and a simple Glinda still read as a pair.
+For photos, copy the film's poster. Elphaba leans down from a step with one arm out, and Glinda reaches up towards her hand.
 
-## Group Version: The Full Wicked Cast
+## Adding More of the Cast
 
-For a larger group, add Fiyero (a prince costume in blue and gold), the Wizard (a top hat and waistcoat), and Nessa (a black dress with a wheelchair prop or dark accessories). Each character has a distinct colour and silhouette, so the group reads clearly even in a crowded room.
+- **Fiyero:** a smart jacket, light trousers and boots. The film's costume designer made the boots the focus.
+- **The Wizard:** a waistcoat and jacket with a cravat at the neck.
+- **Nessarose:** a neat, old-fashioned dress with red and white embroidered flowers. She uses a wheelchair, as does Marissa Bode, who plays her. A wheelchair isn't a prop, so leave it out unless it is your own.
+- **Shiz students:** anything teal. In the film no two uniforms are exactly the same, which makes this an easy choice for a big group.
 
-## Budget Breakdown
+## Keeping the Cost Down
 
-Elphaba under $30: thrift store black dress ($5–$10), wide-brim hat ($3–$8), green face paint ($5–$10), black cape optional ($5–$10).
+- **Worth buying:** good green face paint for Elphaba, and a wig or crown for Glinda.
+- **Worth borrowing or buying second-hand:** the black dress, the pink dress and the boots.
+- **Easy to make:** the wand, the broom and the cloak.
 
-Glinda under $25: thrift store pink dress ($5–$15), dollar store crown ($2–$3), craft store wand ($3–$5).
+## The Last-Minute Version
 
-Both costumes together under $55 — less if you already own a black dress or pink dress.
-
-## Last-Minute Version
-
-If Halloween is tomorrow: green face paint and a black dress is enough for Elphaba. A pink dress and a tiara is enough for Glinda. The makeup and the colour are the costume — the accessories are supporting details.
-
-Both items are available at drugstores, dollar stores, and Halloween shops with same-day availability.
+For Elphaba, green face paint, any black dress and a witch hat. For Glinda, any pink dress and a crown made from silver card. The colours tell people who you are.
 
 ## Final Thoughts
 
-The Wicked duo costume works because it is built on contrast. Elphaba is all black and green. Glinda is all pink and gold. The pair reads instantly, photographs well, and is buildable on almost any budget. Start with the green face paint for Elphaba and the pink dress for Glinda — everything else is optional.
+Start with the green makeup for Elphaba and the crown for Glinda. Those two things do most of the work, and the dresses only need to be the right colour.
+
+*Correction, 23 December 2026: an earlier version of this guide described a fitted dress for Elphaba, and a small crown and an updo for Glinda. The film costumes are different, and the guide now matches them.*

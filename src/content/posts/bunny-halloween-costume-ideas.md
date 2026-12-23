@@ -1,10 +1,11 @@
 ---
-title: "15 Bunny Halloween Costume Ideas — Cute & Trendy for 2026"
-description: "Put together the perfect bunny Halloween costume with 15 cute and trendy ideas covering ears, outfits, makeup, colour variations, and styling tips for 2026."
+title: "15 Bunny Halloween Costume Ideas — Cute, Dark & Easy"
+description: "15 bunny Halloween costume ideas, from classic white to dark and spooky, covering ears, tails, outfits, makeup and versions for couples and the office."
 category: seasonal
 hideFromSearch: true
 tags: ["halloween costume", "bunny costume", "cute halloween", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-18
+updatedDate: 2026-12-23
 heroImage: "pexels-7281874"
 heroImageAlt: "Two girls wearing bunny ears against a blue background"
 pinImage: "pexels-7281874"
@@ -37,7 +38,7 @@ Black clothing is the most common item in any wardrobe. The black ears are the o
 
 ## 3. The Pink Coquette Bunny
 
-Pink bunny ears, a pink or pastel outfit, a pink fluffy tail, and soft pink makeup — pink eyeshadow, pink blush, and a pink lip. This version leans into the coquette aesthetic that is trending in 2026.
+Pink bunny ears, a pink or pastel outfit, a pink fluffy tail, and soft pink makeup — pink eyeshadow, pink blush, and a pink lip. This version borrows from the coquette style: bows, lace and soft pink.
 
 Add a pink bow to the ears and a bow detail on the outfit for the full coquette effect.
 
@@ -67,9 +68,9 @@ This is the minimum makeup for a bunny costume. Without the nose and whiskers, b
 
 ## 8. The Playboy Bunny (Classic)
 
-A black strapless bodysuit, black bunny ears, a white fluffy tail, a white collar and cuffs, and black tights. This is the most iconic bunny costume silhouette and one of the most recognisable Halloween looks.
+A black strapless bodysuit, black bunny ears, a white fluffy tail, a white collar with a black bow tie, white cuffs, and black tights. This is the most iconic bunny costume silhouette and one of the most recognisable Halloween looks.
 
-The white collar and cuffs are the specific detail that identifies the Playboy Bunny. Without them, a black bodysuit with ears reads as a generic black bunny.
+The collar, bow tie and cuffs are the specific details that identify the Playboy Bunny. Without them, a black bodysuit with ears reads as a generic black bunny.
 
 ## 9. The Velvet Bunny
 
@@ -79,9 +80,9 @@ Velvet bunny ears are available on Etsy and at some Halloween shops. They are le
 
 ## 10. The Glow-in-the-Dark Bunny
 
-White bunny ears and a white outfit treated with glow-in-the-dark spray paint or UV-reactive paint. Under normal light, the costume reads as a classic white bunny. Under UV or black light, it glows.
+White bunny ears and a white outfit with details added in glowing fabric paint. In normal light, the costume reads as a classic white bunny.
 
-UV-reactive paint is available at craft stores and online. Apply it to the ears, the tail, and any white elements of the outfit.
+There are two kinds of paint, and they work differently. Glow-in-the-dark paint charges up in the light and then glows by itself in a dark room, so it suits trick-or-treating. UV-reactive paint glows only while a black light is shining on it, so it suits a party. Use fabric paint on the ears, tail and clothes, and keep it off your skin unless the label says it is made for skin.
 
 ## 11. The Zombie Bunny
 

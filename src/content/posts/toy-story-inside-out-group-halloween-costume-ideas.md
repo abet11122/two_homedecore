@@ -1,120 +1,142 @@
 ---
 title: "17 Toy Story 5 & Inside Out 2 Group Halloween Costume Ideas"
-description: "Plan the perfect group Halloween costume with 17 Toy Story 5 and Inside Out 2 ideas for families and friend groups, including budget tips and character assignments."
+description: "17 group Halloween costumes from Toy Story 5 and Inside Out 2: what each character really wears, easy swaps, and who to pick for two, four or nine people."
 category: seasonal
 hideFromSearch: true
 tags: ["halloween costume", "group costume", "toy story", "inside out", "family halloween", "halloween 2026"]
 publishDate: 2026-09-08
+updatedDate: 2026-12-23
 heroImage: "pexels-18725268"
 heroImageAlt: "A group of friends in funny Halloween costumes"
 pinImage: "pexels-18725268"
 featured: false
 keyTakeaways:
-  - "Inside Out 2 costumes are colour-coded by emotion — assign each person a colour and the group reads instantly."
-  - "Toy Story 5 costumes work best when the group includes both toys and humans — Woody, Buzz, Jessie, and a child in an Andy costume."
-  - "Both franchises have characters for every age and body type, making them ideal for mixed-age family groups."
-  - "The colour-coding of Inside Out means the costumes are buildable from solid-colour clothing you may already own."
+  - "Inside Out 2 has nine emotions, each with its own main colour, so it suits groups of up to nine."
+  - "Check the hair and clothes as well as the colour. Joy is yellow, but her hair is blue."
+  - "In Toy Story 5 the toys belong to Bonnie, not Andy, and Jessie wears the sheriff's star."
+  - "In a small group, start with the easiest to recognise: Joy, Sadness and Anger, or Woody, Jessie and Buzz."
 faqs:
-  - q: "What are the Inside Out 2 character colours for Halloween costumes?"
-    a: "Joy is yellow, Sadness is blue, Anger is red, Fear is purple, Disgust is green, Anxiety is orange, Envy is teal, Ennui is dark blue, and Embarrassment is pink. Each character wears a solid colour from head to toe with a simple hairstyle. The colour is the costume — everything else is a supporting detail."
-  - q: "What is the easiest Toy Story group costume for a family?"
-    a: "Woody (plaid shirt, jeans, cowboy hat, sheriff badge), Buzz Lightyear (white and green outfit or a Buzz costume), and Jessie (red hair, cowgirl hat, red and white outfit) are the three most recognisable characters. Add a child in a plain white t-shirt with 'Andy' written on the sole of their shoe for the most memorable group detail."
+  - q: "What are the Inside Out 2 character colours?"
+    a: "Joy is yellow with blue hair, Sadness is blue, Anger is red, Fear is purple, Disgust is green, Anxiety is orange, Envy is teal, Ennui is indigo and Embarrassment is pink. Most of the colour comes from the skin and hair, so a wig or face paint matters more than wearing one colour from head to toe."
+  - q: "Which emotions are new in Inside Out 2?"
+    a: "Four of them: Anxiety, Envy, Ennui and Embarrassment. Joy, Sadness, Anger, Fear and Disgust were in the first film."
+  - q: "What is the easiest Toy Story 5 costume for a family?"
+    a: "Woody, Jessie and Buzz are the easiest to recognise. A child can go as Bonnie, who owns the toys now, or as Lilypad, the frog-shaped tablet, which needs only green clothes and a painted cardboard screen."
 ---
 
-Group Halloween costumes from animated franchises work because the characters are colour-coded, immediately recognisable, and available in every age and size. Toy Story 5 and Inside Out 2 are the two leading group costume themes for families and friend groups in 2026. This guide covers both franchises with character assignments, outfit guides, and budget options.
+Pixar characters make good group costumes because each one has a clear colour or shape. *Inside Out 2* gives you nine emotions. *Toy Story 5*, released in June 2026, brings back the toys and adds a new one. Here are 17 characters, with what each one really wears and a simple way to copy it.
 
-## Inside Out 2: The Colour-Coded Group
+## Inside Out 2: The Nine Emotions
 
-Inside Out 2 is the easiest group costume framework available because each emotion is a single solid colour. Assign each person a colour and the group reads instantly from across a room.
+Skin and hair carry most of the colour here, so plan the wig and face paint before the clothes.
 
-## 1. Joy — Yellow
+## 1. Joy
 
-Joy wears yellow from head to toe with a short, spiky blonde hairstyle. A yellow dress or yellow top and skirt, yellow tights, and a blonde wig or yellow hair spray. Add a star-shaped accessory or a small glowing prop.
+Joy has bright yellow skin, short blue hair and a sleeveless yellow-green dress with pale blue starbursts on it. The blue hair is the part people forget.
 
-Yellow is one of the easiest colours to find in thrift stores and fast fashion retailers.
+Use a short blue wig, or wash-out blue spray on short hair. Draw a few blue starbursts on a plain yellow dress with a fabric pen.
 
-## 2. Sadness — Blue
+## 2. Sadness
 
-Sadness wears blue with a turtleneck, round glasses, and a blue bob hairstyle. A blue turtleneck, blue trousers or skirt, and a blue bob wig. Add round glasses from a dollar store.
+A dark blue bob, big round glasses, a chunky pale blue-grey roll-neck jumper, navy trousers and slippers. Many people already own something close, so the wig and glasses may be all you need to buy.
 
-Blue is the most common colour in any wardrobe — most people already own the base pieces.
+## 3. Anger
 
-## 3. Anger — Red
+Anger is red, but his clothes aren't. He wears a white shirt with the sleeves rolled up, a red and grey zigzag tie, dark trousers and a brown belt, and he has no hair.
 
-Anger wears red with a brick-red skin tone (achievable with red face paint) and a short, square hairstyle. A red shirt and red trousers, with red face paint for the full effect. A flame prop on the head (a headband with orange and red fabric flames) completes the look.
+Red face paint does most of the work. When he loses his temper, flames shoot out of his head, so cut some from orange and yellow felt and fix them to a headband.
 
-## 4. Fear — Purple
+## 4. Fear
 
-Fear wears purple with a bow tie and a nervous expression. A purple shirt, purple trousers, and a purple bow tie. Add a purple wig or purple hair spray for the full effect.
+Light purple skin, a pale blue pinstripe shirt, a checked knitted vest, a magenta bow tie and dark purple trousers. He has one curl of hair on top of his head. A purple pipe cleaner on a headband works well.
 
-## 5. Disgust — Green
+## 5. Disgust
 
-Disgust wears green with a sash and a stylish updo. A green dress or green top and skirt, with a small sash or scarf. Add a green wig or green hair spray.
+Green skin, shoulder-length green hair that flips out at the ends, long lashes, a patterned green dress and green leggings. Tie a pink-purple scarf at the neck. It is the detail that stops the outfit looking like plain green clothes.
 
-## 6. Anxiety — Orange
+## 6. Anxiety
 
-Anxiety is the new character in Inside Out 2, wearing orange with a frantic energy. An orange outfit with wild, curly orange hair (a wig or hair spray). Add an anxious expression and nervous hand gestures for the full effect.
+The first of the four new emotions. Anxiety has orange skin, wild orange hair that stands straight up, an orange and off-white striped top, wide reddish-brown trousers and brown boots.
 
-## 7. Envy — Teal
+For the hair, comb an orange wig upwards and pin it, or bunch orange wool on a headband.
 
-Envy wears teal with a competitive expression. A teal outfit with teal hair. Teal is less common than the other colours, so a teal wig is the most practical option.
+## 7. Envy
 
-## 8. Ennui — Dark Blue
+Envy is the smallest emotion, so she suits the youngest child in the group. She has teal hair held by two dark pink clips, a lilac spotted dress with a magenta collar, purple leggings and teal boots.
 
-Ennui wears dark blue with a bored, deadpan expression. A dark blue outfit with dark blue hair. The expression is as important as the costume — Ennui's defining characteristic is complete disinterest.
+## 8. Ennui
 
-## Toy Story 5: The Classic Group
+Very long, straight indigo hair with a heavy fringe, an indigo sweatshirt, matching joggers and grey socks. This is the most comfortable costume on the list. Ennui is nearly always on her phone and nearly always bored, so you can be too.
 
-Toy Story 5 costumes work best when the group includes both toys and humans. The three core characters are Woody, Buzz, and Jessie — add Andy for the most memorable group detail.
+## 9. Embarrassment
 
-## 9. Woody
+He is the biggest emotion, so give him to the tallest person. He wears a pink hoodie, purple jeans and red trainers. Pull the hood tight around your face, and add pink face paint to your nose and cheeks.
 
-Woody wears a plaid shirt (yellow and red check), jeans, a cowboy hat, and a sheriff badge. The badge is the most important detail — print one on card stock or buy a plastic sheriff badge from a dollar store.
+## Toy Story 5: The Toys, Bonnie and Lilypad
 
-Add a pull-string on the back of the shirt (a piece of string with a ring attached) for the most recognisable Woody detail.
+The new film centres on Jessie, so she makes a better leader for the group than Woody this time.
 
-## 10. Buzz Lightyear
+## 10. Woody
 
-Buzz wears a white and green space ranger outfit. A full Buzz costume is available at Halloween shops and on Amazon. For a budget version, wear white and green clothing and add a Buzz Lightyear chest piece (available as a costume accessory) over the top.
+A yellow shirt with a red check, a black and white cow-print waistcoat, a red bandana, jeans, a brown cowboy hat and brown boots.
 
-Add the Buzz catchphrase — "To infinity and beyond!" — for the full effect.
+By *Toy Story 5* Woody no longer has the gold sheriff's star, because Jessie wears it. If someone in your group is Jessie, give the star to her. On his own, most people will expect Woody to have it. For a joke, add a bald patch under the hat: the paint has worn off the top of his head in the new film.
 
 ## 11. Jessie
 
-Jessie wears a red and white cowgirl outfit with a red hat and red hair in two braids. A red shirt with white fringe, jeans, a red cowgirl hat, and red hair (a wig or hair spray). The fringe detail is the most recognisable element.
+A red cowgirl hat with white stitching, red hair in **one** long plait with a yellow ribbon, a white shirt with a yellow front and yellow cuffs, jeans, and white cow-print chaps with fringe down the sides.
 
-## 12. Rex
+Cut the chaps from white felt and draw the black patches on with a marker. Finish with the gold star.
 
-Rex wears green from head to toe with a dinosaur tail and small arms. A green outfit with a dinosaur tail attached to the back and small foam arms held close to the chest. Add a dinosaur headband for the full effect.
+## 12. Buzz Lightyear
 
-Rex is the easiest Toy Story costume for a child — a green outfit and a tail is all that is needed.
+A white space suit with a green chest, a purple hood and wings. To make one, wear a white tracksuit with a green vest over it and a purple swimming cap or hood. Add a cardboard control panel with one blue, one green and one red button.
 
-## 13. Hamm
+## 13. Rex
 
-Hamm is a pink piggy bank. A pink outfit with a coin slot detail on the back (a piece of black tape or fabric). Add a pink snout (a small pink circle on the nose) and pink ears.
+A green plastic dinosaur who worries about everything. Start with a green hoodie, add felt spikes down the back and a stuffed tail, and keep your elbows tucked in to make the arms look small.
 
-## 14. Slinky Dog
+## 14. Hamm
 
-Slinky Dog wears brown and tan with a spring midsection. Two people can wear matching brown outfits connected by a large spring or coiled fabric between them. This is the most creative and photogenic Toy Story group costume.
+A pink piggy bank. Wear a pink sweatshirt with pink ears on a headband and a paper snout. Add a strip of black felt across the upper back for the coin slot, and a brown felt circle on the tummy for his cork.
 
-## 15. Andy
+## 15. Slinky Dog
 
-A child in a plain white t-shirt with "Andy" written on the sole of their shoe (in permanent marker, as in the films) is the most memorable detail in a Toy Story group costume. The shoe detail is the reference that every Toy Story fan will recognise immediately.
+An orange-brown toy dachshund with a metal coil for a middle, so this one suits two people. The person in front wears long brown ears, and the person behind wears the tail. Join them with a length of silver foil ducting. Keep it short, and make it easy to unclip, so nobody trips.
 
-## 16. Mixing Both Franchises
+## 16. Bonnie
 
-For a very large group, mix Inside Out and Toy Story characters. The two franchises are both Pixar, both immediately recognisable, and both colour-coded — the group will read as a cohesive Pixar theme even with characters from different films.
+Bonnie is the child who owns the toys now. In *Toy Story 3* she wears a pink tutu, a striped top, yellow wellies and a chunky bead necklace, which a small child can often put together from the dressing-up box. She is older in *Toy Story 5*, with a green striped top, rainbow socks and purple clogs.
 
-Assign the most visually distinct characters first: Joy (yellow), Anger (red), Woody (plaid), and Buzz (white and green) are the four that read most clearly from a distance.
+Let her carry a cowboy or space ranger toy with a name on its foot. In the films, the child's name is written on the sole of the **toy's** boot, not on the child's own shoe.
 
-## 17. Budget Tips for Group Costumes
+## 17. Lilypad
 
-The most expensive part of any group costume is coordination. Assign characters early, share a shopping list, and buy from the same sources so the quality and finish are consistent.
+Lilypad is new in *Toy Story 5*: a tablet in a green frog-shaped case. Paint a large piece of cardboard green, add two big, half-closed eyes along the top, and paint a blue screen in the middle. On the film's poster the screen says "Hi! Let's play!" Hang it from straps over green clothes.
 
-For Inside Out: solid-colour clothing from thrift stores or fast fashion retailers, plus a wig in the character colour. Total per person: $10–$25.
+This is the best last-minute choice, because it needs nothing from a costume shop.
 
-For Toy Story: thrift store clothing in the right colours, plus one or two character-specific accessories (badge, hat, tail). Total per person: $10–$30.
+## Who to Pick for Your Group Size
+
+| People | A good set |
+|---|---|
+| 2 | Joy and Sadness, or Woody and Jessie |
+| 3 | Woody, Jessie and Buzz |
+| 4 | Joy, Sadness, Anger and Anxiety |
+| 5 | The five original emotions, or Woody, Jessie, Buzz, Bonnie and Lilypad |
+| 9 | All nine emotions |
+
+You can also mix the two films in a big group. Choose the clearest characters from each, and stand each film together for photos.
+
+## Keeping It Cheap and Comfortable
+
+- Buy the wigs and face paint, and borrow the clothes.
+- Test face paint on a small patch of arm [24 to 48 hours before](https://www.fda.gov/consumers/consumer-updates/halloween-safety-tips-costumes-candy-and-colored-contact-lenses), as the FDA suggests.
+- For small children, skip the full face paint. A coloured hood or hat gives the same idea and is easier to wear.
+- Decide who is who early, and share one shopping list so two people don't buy the same wig.
 
 ## Final Thoughts
 
-Group costumes from animated franchises work because the visual language is already established. The colour-coding of Inside Out and the iconic silhouettes of Toy Story mean the group reads instantly without any explanation. Assign characters early, keep the palette consistent, and the group will be one of the most recognisable at any Halloween event.
+Get the hair right and the rest is easy. A blue wig makes Joy, one red plait makes Jessie, and most of the clothes can come from a wardrobe or a second-hand shop.
+
+*Correction, 23 December 2026: an earlier version of this guide gave Joy blonde hair and Jessie two braids, left out Embarrassment, and put Andy's name on the child's shoe. Those details have been corrected.*

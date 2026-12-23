@@ -6,7 +6,7 @@ import Img from '../../components/Img.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import Newsletter from '../../components/Newsletter.astro';
-import { SITE, CATEGORIES, MIN_INDEXABLE_ARCHIVE_POSTS, categoryBySlug, collectTags, isVisiblePost } from '../../site';
+import { SITE, CATEGORIES, MIN_INDEXABLE_ARCHIVE_POSTS, byListingOrder, categoryBySlug, collectTags, isVisiblePost } from '../../site';
 
 export const prerender = true;
 
@@ -19,7 +19,7 @@ const category = categoryBySlug(slug!)!;
 
 const posts = (await getCollection('posts')).filter(isVisiblePost)
   .filter((p) => p.data.category === slug)
-  .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
+  .sort(byListingOrder);
 
 const [lead, ...others] = posts;
 const otherCategories = CATEGORIES.filter((c) => c.slug !== slug);
