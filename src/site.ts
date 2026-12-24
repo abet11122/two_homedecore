@@ -18,7 +18,7 @@ export const SITE = {
   pinterest: '',
   instagram: '',
   twitter: '',
-  email: 'hello@smallcozyhome.store',
+  email: 'mmubasharshahzad40@gmail.com',
   /**
    * The real person behind the site. Shown in the author box, on the About
    * page and as the article author in structured data. Replace every
