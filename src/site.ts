@@ -28,7 +28,7 @@ export const SITE = {
     name: 'M Mubashar Shahzad',
     role: 'Founder & editor',
     /** Path to your own headshot, e.g. '/images/about/me.webp'. Leave '' to hide. */
-    photo: '/images/about/mubashar.webp',
+    photo: '/images/about/author-portrait.webp',
     bio: "I publish the guides on this site, and they are written with the help of AI tools. They are general references for people decorating their own homes rather than the record of a professional practice, and no design training or trade qualification is claimed.",
     /**
      * Paragraphs for "Who runs this site" on the About page. Any entry still
