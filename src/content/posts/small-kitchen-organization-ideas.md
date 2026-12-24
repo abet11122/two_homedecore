@@ -50,6 +50,11 @@ For each cabinet, write down:
 
 Pull-out baskets and drawers must fit through the opening. Plenty of people buy organizers that fit the cabinet but won't go in through the door.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-kitchen-organization-ideas/illustration-1.webp" srcset="/images/posts/small-kitchen-organization-ideas/illustration-1-480.webp 480w, /images/posts/small-kitchen-organization-ideas/illustration-1-960.webp 960w, /images/posts/small-kitchen-organization-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A double-door cabinet stands open, with an arrow across one opening from the side frame to the center stile." />
+  <figcaption><span>Measure from the side frame to the center stile before buying a pull-out basket.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ## Zone 1: Prep
 
 ### 3. Keep knives, boards and bowls near the main counter

@@ -64,6 +64,11 @@ Under the bed is the largest hidden storage space in most bedrooms, but it's oft
 2. **Measure the usable width and depth** between legs and supports.
 3. **Measure the pull-out space.** A 60 cm deep bin needs 60 cm of clear floor beside the bed to come all the way out.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-bedroom-storage-ideas/illustration-1.webp" srcset="/images/posts/small-bedroom-storage-ideas/illustration-1-480.webp 480w, /images/posts/small-bedroom-storage-ideas/illustration-1-960.webp 960w, /images/posts/small-bedroom-storage-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A low lidded bin pulled fully out from under a bed rests on the clear floor beside the frame." />
+  <figcaption><span>Leave enough clear floor beside the bed to pull the bin all the way out.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 **Example:** the lowest point is 15 cm. A 12 cm-high bin leaves 3 cm, which carpet, wheels and handles can easily use up. A 10 cm bin will slide in reliably. Test with a cardboard box before buying a set.
 
 | Option | Height | Best for |
