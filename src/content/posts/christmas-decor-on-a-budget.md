@@ -98,6 +98,11 @@ Most of what people rebuy each year is replacing what got damaged in storage.
 - **Label one box per room**, so next year starts with carrying rather than sorting.
 - **Compost the foliage and citrus** instead of storing it; it is free again next year.
 
+<figure class="article-figure">
+  <img src="/images/posts/christmas-decor-on-a-budget/illustration-1.webp" srcset="/images/posts/christmas-decor-on-a-budget/illustration-1-480.webp 480w, /images/posts/christmas-decor-on-a-budget/illustration-1-960.webp 960w, /images/posts/christmas-decor-on-a-budget/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A string of small Christmas lights is wound neatly in parallel loops around a flat piece of cardboard." />
+  <figcaption><span>Wind your lights around flat cardboard so they stay untangled until next Christmas.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 In a small home, where it all goes is a design decision rather than an afterthought — [small apartment organization ideas](/post/small-apartment-organization-ideas/) covers finding the space.
 
 <!-- [ADD YOUR PHOTO: the finished room in the evening] {file: photo-2} -->

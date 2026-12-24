@@ -53,6 +53,11 @@ A beautifully styled table that people walk into isn't working. Measure the hall
 
 Group them as a rough triangle rather than a row. Odd numbers look more natural than even ones, and objects of the same height in a line look like a shop shelf.
 
+<figure class="article-figure">
+  <img src="/images/posts/entryway-table-decor-ideas/illustration-1.webp" srcset="/images/posts/entryway-table-decor-ideas/illustration-1-480.webp 480w, /images/posts/entryway-table-decor-ideas/illustration-1-960.webp 960w, /images/posts/entryway-table-decor-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A tall vase, medium stack of books and low key tray form a loose triangle on one side of an entryway table." />
+  <figcaption><span>Group a tall vase, a stack of books and a low key tray in a loose triangle.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ## Proportions that make it look finished
 
 - **Mirror or art:** about **two-thirds the width of the table**, with its bottom edge **15–25 cm** above the tabletop.

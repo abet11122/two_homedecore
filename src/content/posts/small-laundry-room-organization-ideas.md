@@ -54,6 +54,11 @@ The stall point is where you should put your money and effort. Better shelving w
 - **Behind the machines:** most manufacturers want a few centimetres for hoses and airflow. Vented dryers need a clear duct run.
 - **Service access:** taps, shutoff valves and the drain must stay reachable.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-laundry-room-organization-ideas/illustration-1.webp" srcset="/images/posts/small-laundry-room-organization-ideas/illustration-1-480.webp 480w, /images/posts/small-laundry-room-organization-ideas/illustration-1-960.webp 960w, /images/posts/small-laundry-room-organization-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="With a top-loading washer lid standing fully open, a green arrow shows its height from the floor." />
+  <figcaption><span>Measure from the floor to the top of the fully open lid before placing a shelf.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 Check your appliance manual for its required clearances — they override any rule of thumb.
 
 ## Step 3: Put Supplies Where You Use Them

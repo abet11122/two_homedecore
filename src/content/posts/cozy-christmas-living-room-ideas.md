@@ -133,6 +133,11 @@ Nothing over about 30 cm, or it blocks faces across the sofa and the view of the
 
 Three trays that follow those rules: a wooden tray with a 25 cm faux fir, an LED pillar and pinecones; a brass tray with a glass hurricane, a bowl of red and gold ornaments and faux holly; a woven tray with clementines, dried orange slices and cinnamon sticks tied with ribbon.
 
+<figure class="article-figure">
+  <img src="/images/posts/cozy-christmas-living-room-ideas/illustration-1.webp" srcset="/images/posts/cozy-christmas-living-room-ideas/illustration-1-480.webp 480w, /images/posts/cozy-christmas-living-room-ideas/illustration-1-960.webp 960w, /images/posts/cozy-christmas-living-room-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A small potted fir stands at the center of a flat wreath on one low tray, leaving the round coffee table clear around it." />
+  <figcaption><span>Center a small fir in a flat wreath on one tray so the rest of the table stays clear.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ### 15. LED candles on a table people use
 
 A coffee table sits at elbow and sleeve height, within reach of children and pets. LED candles with a warm flicker look almost the same from across the room. If you use a real flame, put it in a heavy holder or a glass hurricane, keep 30 cm between the flame and greenery, paper or fabric, and put it out whenever you leave the room. A small basket under the table keeps remotes and chargers off the tray.

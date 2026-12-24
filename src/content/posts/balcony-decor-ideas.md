@@ -36,6 +36,11 @@ On a small balcony the floor is the one surface you cannot spare, so decor goes 
 
 Measure from the building wall to the inside of the railing, then subtract the 60 cm (24 in) you need to walk to the door. What is left is your furniture zone.
 
+<figure class="article-figure">
+  <img src="/images/posts/balcony-decor-ideas/illustration-1.webp" srcset="/images/posts/balcony-decor-ideas/illustration-1-480.webp 480w, /images/posts/balcony-decor-ideas/illustration-1-960.webp 960w, /images/posts/balcony-decor-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A green arrow spans a narrow balcony from the building wall to the inside face of the railing." />
+  <figcaption><span>Measure balcony depth from the building wall to the inside of the railing.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 | Balcony depth | What fits |
 | --- | --- |
 | Under 90 cm (3 ft) | Standing room. A railing table, railing planters and lights; no floor seating |

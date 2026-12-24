@@ -89,6 +89,11 @@ Coordinate with the wall color: a tone lighter or darker, or one accent color re
 
 Mount the rod 10–15 cm above the window frame and extend it 15–25 cm past each side. Curtains should just touch the floor. The window looks bigger and the ceiling higher. Ready-made curtains in standard lengths (for example, 228 cm or 90 in) are inexpensive.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-bedroom-makeover-ideas/illustration-1.webp" srcset="/images/posts/small-bedroom-makeover-ideas/illustration-1-480.webp 480w, /images/posts/small-bedroom-makeover-ideas/illustration-1-960.webp 960w, /images/posts/small-bedroom-makeover-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A green arrow in the gap above a window shows how high to hang a curtain rod above the top of the window trim." />
+  <figcaption><span>Set the curtain rod 10 to 15 cm above the top of the window frame.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ### Step 9: Fix the lighting
 
 Replace bright cool bulbs with warm white 2700K. Add a bedside lamp or a plug-in wall sconce each side. Turn off the overhead light in the evening. This alone changes the mood of the room.

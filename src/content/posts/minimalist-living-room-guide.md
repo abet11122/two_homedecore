@@ -69,6 +69,11 @@ You need four things: somewhere to sit, somewhere to put things down, somewhere 
 | Rug size | Big enough for at least the front legs of all seating |
 | Art above a sofa | Bottom edge 20–25 cm above the sofa back |
 
+<figure class="article-figure">
+  <img src="/images/posts/minimalist-living-room-guide/illustration-1.webp" srcset="/images/posts/minimalist-living-room-guide/illustration-1-480.webp 480w, /images/posts/minimalist-living-room-guide/illustration-1-960.webp 960w, /images/posts/minimalist-living-room-guide/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A green arrow marks the floor gap between the front of a sofa and the near edge of a round coffee table." />
+  <figcaption><span>Leave 40 to 45 cm between the sofa and coffee table so you can walk between them and still reach the table.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 Pull the sofa a little off the wall if you can — even 10 cm makes a room feel less like a waiting room. Leave one wall or corner mostly empty. If the TV is the hardest thing to place, [where to put the TV](/post/where-to-put-tv-in-living-room/) has the distance table by screen size.
 
 <!-- [ADD YOUR PHOTO: your living room layout from above or from a corner] {file: photo-2} -->

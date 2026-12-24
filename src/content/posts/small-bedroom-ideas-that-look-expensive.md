@@ -64,6 +64,11 @@ If you keep a ceiling fitting, make it big enough to look intentional. A common 
 
 Keep the bedding to your palette's lightest tones. Cream, oatmeal, warm white and soft taupe look calm in a small room.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-bedroom-ideas-that-look-expensive/illustration-1.webp" srcset="/images/posts/small-bedroom-ideas-that-look-expensive/illustration-1-480.webp 480w, /images/posts/small-bedroom-ideas-that-look-expensive/illustration-1-960.webp 960w, /images/posts/small-bedroom-ideas-that-look-expensive/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A made bed shows a white sheet folded over an oatmeal duvet and a sage throw across the foot." />
+  <figcaption><span>Show a fold of sheet above the duvet and lay one textured throw across the bottom third.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ### 6. Two pillows each, then stop
 
 Two sleeping pillows per person, plus one or two cushions in a soft texture such as velvet, bouclé or wool. Three or four well-chosen pieces look richer than ten cheap matching ones, and nobody has to clear a pile every night.

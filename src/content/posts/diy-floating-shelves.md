@@ -77,6 +77,11 @@ If you rent, check the lease and get any permission required for drilling. If yo
 
 Choose a shelf and bracket system whose manufacturer specifies the supported wall types, compatible fixings, maximum shelf dimensions, support spacing, and load limits. Follow those instructions as a set. A bracket rating alone does not establish the capacity of an unknown wall or an unapproved fixing.
 
+<figure class="article-figure">
+  <img src="/images/posts/diy-floating-shelves/illustration-1.webp" srcset="/images/posts/diy-floating-shelves/illustration-1-480.webp 480w, /images/posts/diy-floating-shelves/illustration-1-960.webp 960w, /images/posts/diy-floating-shelves/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A concealed floating-shelf bracket is screwed to the wall, with two metal support rods projecting forward." />
+  <figcaption><span>Choose a shelf, concealed bracket and fixings rated together for your wall and the planned load.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 Check the installation manual before buying: can its required support points be reached in your wall, and does its specified shelf thickness and depth match your plan? If the answer is unclear, choose another product with clearer documentation.
 
 | Planning note | What to record |

@@ -45,6 +45,11 @@ These cost nothing and often make more difference than the first $100 you spend.
 
 **Rehang the art at the right height.** Its center belongs about **145 cm (57 in)** from the floor; above a sofa, 20–25 cm above the sofa back. Art hung too high is the most common mistake in a rental. If you're moving a picture to a new hole, check the lease first — many allow small nail holes that you fill at move-out. [How high to hang art](/post/how-high-to-hang-art/) has the spacing for groups.
 
+<figure class="article-figure">
+  <img src="/images/posts/apartment-decor-ideas-budget/illustration-1.webp" srcset="/images/posts/apartment-decor-ideas-budget/illustration-1-480.webp 480w, /images/posts/apartment-decor-ideas-budget/illustration-1-960.webp 960w, /images/posts/apartment-decor-ideas-budget/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A green arrow marks the vertical gap between the top of a sofa back and the bottom of a framed print." />
+  <figcaption><span>Leave 20 to 25 cm between the top of the sofa back and the bottom of the picture frame.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 **Clean the windows.** Free daylight.
 
 ## Tier 2: about $150, light and textiles

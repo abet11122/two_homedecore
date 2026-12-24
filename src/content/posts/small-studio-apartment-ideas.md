@@ -67,6 +67,11 @@ A studio rarely fails for lack of floor area. It fails because every activity le
 
 Most good dividers are furniture you were going to own anyway, turned ninety degrees.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-studio-apartment-ideas/illustration-1.webp" srcset="/images/posts/small-studio-apartment-ideas/illustration-1-480.webp 480w, /images/posts/small-studio-apartment-ideas/illustration-1-960.webp 960w, /images/posts/small-studio-apartment-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="The back of a sofa separates a sleeping area with a bed from a seating area with a coffee table." />
+  <figcaption><span>Face the sofa toward the coffee table so its back divides the seating area from the bed.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ## Choose Furniture That Does Two Jobs
 
 ### 1. A compact sofa on legs

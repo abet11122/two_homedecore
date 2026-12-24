@@ -67,6 +67,11 @@ Write these down. They decide everything that follows.
 
 **Example:** the wall is 75 cm wide and the cistern is 18 cm deep. A 60 cm wide, 18 cm deep cabinet leaves 7.5 cm each side and sits flush with the cistern front. Mounted 65 cm above the lid, it clears a 1.8 m person's head when standing. That's a good fit. A 30 cm deep cabinet on the same wall would stick out 12 cm past the cistern and likely get bumped.
 
+<figure class="article-figure">
+  <img src="/images/posts/bathroom-over-toilet-storage-ideas/illustration-1.webp" srcset="/images/posts/bathroom-over-toilet-storage-ideas/illustration-1-480.webp 480w, /images/posts/bathroom-over-toilet-storage-ideas/illustration-1-960.webp 960w, /images/posts/bathroom-over-toilet-storage-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A vertical green arrow marks the clear height from the cistern lid to the underside of a wall shelf." />
+  <figcaption><span>Leave about 60 to 75 cm above the cistern lid so it can lift clear of the shelf.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ## Step 4: Install It Safely
 
 1. **Find out what the wall is made of.** Tap it — drywall sounds hollow, masonry and tile sound solid. Each needs different fixings.

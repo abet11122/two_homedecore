@@ -87,6 +87,11 @@ Never dot items across the entire shelf. Group things in clusters of 3-5, leavin
 - Center gap: 12 inches of empty shelf
 - Right cluster: 4 coffee mugs on hooks, one glass pitcher
 
+<figure class="article-figure">
+  <img src="/images/posts/kitchen-open-shelving-styling/illustration-1.webp" srcset="/images/posts/kitchen-open-shelving-styling/illustration-1-480.webp 480w, /images/posts/kitchen-open-shelving-styling/illustration-1-960.webp 960w, /images/posts/kitchen-open-shelving-styling/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="Two groups of everyday dishes sit on an oak kitchen shelf with a wide empty stretch between them." />
+  <figcaption><span>Cluster everyday dishes at the ends of the shelf and leave the middle open.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 <!-- [ADD YOUR PHOTO: your open shelves, straight on, styled with the 70-30 rule] {file: photo-1} -->
 
 ## Styling by Category

@@ -77,6 +77,11 @@ For comparison, a two-door wardrobe of 100 × 55 × 200 cm is about 1,100 liters
 - **Narrow gaps:** measure at the narrowest point, including skirting boards, hoses and cables. Gaps of 12–25 cm turn up beside the fridge, the washing machine, the bed and the sofa.
 - **Above doors:** fix the shelf into studs or the header above the frame, and keep it to light things that wouldn't hurt anyone if they fell.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-apartment-organization-ideas/illustration-1.webp" srcset="/images/posts/small-apartment-organization-ideas/illustration-1-480.webp 480w, /images/posts/small-apartment-organization-ideas/illustration-1-960.webp 960w, /images/posts/small-apartment-organization-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A thick green arrow spans the gap between the continuous skirting board and the side of a front-facing fridge." />
+  <figcaption><span>Measure from the skirting board to the fridge where the gap is narrowest.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 <!-- [ADD YOUR PHOTO: a narrow gap or above-door shelf you turned into storage] {file: photo-2} -->
 
 ## Step 3: Store by how often you use it

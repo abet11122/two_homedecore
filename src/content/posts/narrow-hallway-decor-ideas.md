@@ -45,6 +45,11 @@ Measure the hall's total width, then subtract 75 cm. What remains is your depth 
 | 120–140 cm | 30–40 cm | A tilting shoe cabinet, or a slim bench |
 | Over 140 cm | 40 cm+ | A proper bench with storage underneath |
 
+<figure class="article-figure">
+  <img src="/images/posts/narrow-hallway-decor-ideas/illustration-1.webp" srcset="/images/posts/narrow-hallway-decor-ideas/illustration-1-480.webp 480w, /images/posts/narrow-hallway-decor-ideas/illustration-1-960.webp 960w, /images/posts/narrow-hallway-decor-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A green arrow spans the clear walkway from the front of a slim console to the opposite hallway wall." />
+  <figcaption><span>Reserve 75 to 90 cm of clear walking space when choosing a console depth.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 Measure with **every door open**, including the front door and any internal doors that swing into the hall. A hall that is 110 cm wide with the doors shut can be 60 cm wide at the moment someone walks in.
 
 <!-- [ADD YOUR PHOTO: your hallway, taken from one end] {file: photo-1} -->
