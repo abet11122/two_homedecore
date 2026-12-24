@@ -40,6 +40,11 @@ Most people working from home don't have a spare room. They have a corner of the
 
 So a working office is a rectangle of roughly 100 × 135 cm. Tape it out on the floor before buying anything.
 
+<figure class="article-figure">
+  <img src="/images/posts/small-home-office-ideas/illustration-1.webp" srcset="/images/posts/small-home-office-ideas/illustration-1-480.webp 480w, /images/posts/small-home-office-ideas/illustration-1-960.webp 960w, /images/posts/small-home-office-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="Side view of a chair facing a desk, with a thick green floor arrow from the desk front to the wall behind the chair." />
+  <figcaption><span>Allow about 75 cm from the desk edge to the wall behind the chair so you can push back and stand up.</span><small>Illustration made with AI</small></figcaption>
+</figure>
+
 ## Six places a desk fits
 
 | Spot | Desk depth | Hides away? | Best for |
