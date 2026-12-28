@@ -1,0 +1,127 @@
+---
+import { products } from '../data/products';
+import type { GuidePicks } from '../data/guidePicks';
+
+interface Props {
+  items: GuidePicks['items'];
+  postId: string;
+}
+
+const { items, postId } = Astro.props;
+---
+
+<aside id="shop-guide" class="shop-guide" aria-labelledby="shop-heading" tabindex="-1">
+  <div class="shop-heading" id="shop-heading">Shop this guide</div>
+  <p class="shop-disclosure">
+    As an Amazon Associate I earn from qualifying purchases. <a href="/disclosure/">Disclosure</a>
+  </p>
+  {items.map(([key, tip]) => {
+    const { url, image, name, asin } = products[key];
+    return (
+      <a
+        class="shop-item"
+        href={url}
+        target="_blank"
+        rel="sponsored nofollow noopener"
+        data-asin={asin}
+        data-name={name}
+        data-post={postId}
+      >
+        <img src={image} alt="" width="128" height="128" loading="lazy" decoding="async" data-pin-nopin="true" />
+        <span class="shop-copy">
+          <span class="shop-name">{name}</span>
+          <span class="shop-tip">{tip}</span>
+        </span>
+        <span class="shop-button">
+          View on Amazon
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M4 16 16 4M4 4h12v12" />
+          </svg>
+          <span class="sr-only"> (opens in a new tab)</span>
+        </span>
+      </a>
+    );
+  })}
+  <p class="shop-images">AI illustrations for inspiration. See Amazon for product photos.</p>
+</aside>
+
+<script>
+  // Use the site's existing consent-aware Analytics setup. Navigation is a plain link.
+  const analytics = window as Window & {
+    gtag?: (command: string, event: string, params: Record<string, string | undefined>) => void;
+  };
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.shop-item[data-asin]')) {
+    link.addEventListener('click', () => {
+      analytics.gtag?.('event', 'affiliate_click', {
+        item_id: link.dataset.asin,
+        item_name: link.dataset.name,
+        post_slug: link.dataset.post,
+      });
+    });
+  }
+</script>
+
+<style>
+  .shop-guide {
+    margin-block: 2em;
+    padding: 24px;
+    scroll-margin-top: 165px;
+    background: #fffdf9;
+    border: 1px solid var(--reading-rule);
+    border-top: 3px solid var(--reading-olive);
+    border-radius: 3px;
+  }
+  .shop-heading {
+    font: 500 1.55em/1.25 'Playfair Display', Georgia, serif;
+    letter-spacing: -.02em;
+    color: #333b2c;
+  }
+  .shop-disclosure, .shop-images {
+    font-size: max(.75em, 13px);
+    line-height: 1.6;
+    color: #625e52;
+  }
+  .shop-disclosure { margin: 8px 0 16px; }
+  .shop-images { margin-top: 14px; }
+  .shop-guide .shop-item {
+    display: grid;
+    grid-template-columns: 112px 1fr auto;
+    align-items: center;
+    gap: 18px;
+    padding-block: 20px;
+    text-decoration: none;
+    color: #303729;
+    border-top: 1px solid var(--reading-rule);
+  }
+  .shop-item:last-of-type { border-bottom: 1px solid var(--reading-rule); }
+  .shop-item img { width: 100%; height: auto; margin: 0; mix-blend-mode: multiply; }
+  .shop-name { display: block; font-size: 1em; font-weight: 600; line-height: 1.35; letter-spacing: -.02em; }
+  .shop-tip { display: block; margin-top: 6px; font-size: max(.82em, 14px); line-height: 1.55; color: #58584c; }
+  .shop-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 46px;
+    padding: 12px 15px;
+    border-radius: 3px;
+    background: var(--forest);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .shop-item:is(:hover, :focus-visible) .shop-button { background: #243b2d; }
+  .shop-item:is(:hover, :focus-visible) .shop-name { text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 900px) {
+    .shop-guide { scroll-margin-top: 90px; }
+  }
+  @media (max-width: 680px) {
+    .shop-guide { padding: 18px 16px; }
+    .shop-guide .shop-item { grid-template-columns: 28% minmax(0, 1fr); gap: 14px; }
+    .shop-button { grid-column: 1 / -1; font-size: 14px; }
+  }
+  @media print {
+    .shop-guide { display: none; }
+  }
+</style>

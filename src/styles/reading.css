@@ -30,6 +30,16 @@
 .post-actions .save-idea[aria-pressed='true'] { background: #e8eadf; color: #3b4931; border-color: #b6bba6; }
 .post-start, .post-share { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; font-size: 12px; color: #515644; }
 .post-start:hover, .post-share:hover { color: #8f4728; }
+.post-shop { color: var(--forest); font-weight: 600; }
+.post-actions:has(.post-shop) { container: guide-actions / inline-size; }
+.post-actions:has(.post-shop) .save-idea { margin-top: 0; }
+@container guide-actions (max-width: 470px) {
+  .post-actions .save-idea, .post-actions .post-share { width: 44px; padding-inline: 0; }
+  .post-actions [data-save-label], .post-actions .post-share span { display: none; }
+}
+@container guide-actions (max-width: 350px) {
+  .post-actions .post-start svg { display: none; }
+}
 .post-share { margin-left: auto; }
 .post-share:disabled { opacity: .6; cursor: wait; }
 .post-share-status { font-size: 12px; color: #555c43; margin-top: 10px; }

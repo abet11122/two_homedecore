@@ -9,6 +9,8 @@ import KeyTakeaways from '../components/KeyTakeaways.astro';
 import Faq from '../components/Faq.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
+import GuideProducts from '../components/GuideProducts.astro';
+import { guidePicks } from '../data/guidePicks';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import PostNav from '../components/PostNav.astro';
 import PinterestButton from '../components/PinterestButton.astro';
@@ -29,6 +31,14 @@ const { post, headings, minutes } = Astro.props;
 const d = post.data;
 const isNoindex = Boolean(d.noindex || d.excludeFromListings || d.hideFromSearch);
 const heroCredit = photoCredit(d.heroImage);
+
+// Insert the picks after the selected Markdown section at build time. If an
+// editor removes or renames that heading, omit both the picks and the shortcut.
+const picks = guidePicks[post.id];
+const article = picks ? await Astro.slots.render('default') : '';
+const section = picks ? article.indexOf(`<h2 id="${picks.after}"`) : -1;
+const nextHeading = article.indexOf('<h2 ', section + 1);
+const split = nextHeading === -1 ? article.length : nextHeading;
 
 const all = (await getCollection('posts')).filter(isVisiblePost).sort(
   (a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime()
@@ -143,6 +153,14 @@ const faqSchema = d.faqs?.length
         <div class="post-actions">
           <SaveIdea id={post.id} />
           <a href="#article-body" class="post-start">Start reading <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v14m-5-5 5 5 5-5"/></svg></a>
+          {section !== -1 && (
+            <a href="#shop-guide" class="post-start post-shop">
+              <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M4 6h12l1 12H3L4 6Zm3 2V5a3 3 0 0 1 6 0v3" />
+              </svg>
+              Shop this guide
+            </a>
+          )}
           <button type="button" class="post-share" data-share-url={canonical} data-share-title={d.title} aria-label="Share this article" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 16V3m-4 4 4-4 4 4M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8"/></svg><span>Share</span></button>
         </div>
         <p class="post-share-status" data-share-status role="status"></p>
@@ -189,7 +207,13 @@ const faqSchema = d.faqs?.length
         <ReadingTools minutes={minutes} />
 
         <div class="article reading-article" id="article-body" tabindex="-1">
-          <slot />
+          {picks ? (
+            <>
+              <Fragment set:html={article.slice(0, split)} />
+              {section !== -1 && <GuideProducts items={picks.items} postId={post.id} />}
+              <Fragment set:html={article.slice(split)} />
+            </>
+          ) : <slot />}
         </div>
 
         <a class="reading-back-top" href="#post-title" aria-label="Back to article title" hidden><span>Back to the top</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
