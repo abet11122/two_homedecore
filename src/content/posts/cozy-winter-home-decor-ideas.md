@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["winter decor", "cozy home", "seasonal decorating", "home styling", "hygge"]
 publishDate: 2026-11-21
 updatedDate: 2026-11-21
-heroImage: "photo-1507003211169-0a1dd7228f2d"
-pinImage: "photo-1507003211169-0a1dd7228f2d"
+heroImage: "pexels-30759453"
+heroImageAlt: "A sofa under a charcoal knitted cover, with a lit lamp at one end and slippers on a sheepskin rug"
+pinImage: "pexels-30759453"
 featured: false
 keyTakeaways:
   - "Keep the non-Christmas parts of your holiday decor — lights, greenery, throws — and pack away the rest."

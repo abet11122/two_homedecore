@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["bedroom storage", "storage", "small bedrooms", "renter-friendly", "organization"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
-heroImage: "photo-1595526114035-0d45ed16cfbf"
-pinImage: "photo-1558618666-fcd25c85cd64"
+heroImage: "pexels-5710713"
+heroImageAlt: "A black clothes rail holding jackets beside a bed, with shoes on the rack below"
+pinImage: "pexels-5710713"
 featured: false
 keyTakeaways:
   - "Measure your clothes before you shop: count hanging items and folded piles, not wardrobes."

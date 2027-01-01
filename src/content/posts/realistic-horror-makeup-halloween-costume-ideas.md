@@ -3,6 +3,7 @@ title: "15 Realistic Horror Makeup Halloween Costume Ideas"
 description: "Create a terrifying Halloween look with 15 realistic horror makeup ideas covering wounds, zombie effects, creature transformations, and how to do it safely."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween makeup", "horror makeup", "sfx makeup", "halloween costume", "halloween 2026"]
 publishDate: 2026-09-16
 updatedDate: 2026-12-23

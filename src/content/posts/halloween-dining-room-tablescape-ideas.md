@@ -5,9 +5,9 @@ category: seasonal
 hideFromSearch: true
 tags: ["halloween decor", "tablescape", "dining room decor", "halloween entertaining", "seasonal decorating"]
 publishDate: 2026-09-26
-heroImage: "pexels-5477629"
-heroImageAlt: "A Halloween table with pumpkin pie and candies on orange plates"
-pinImage: "pexels-5477629"
+heroImage: "pexels-5847645"
+heroImageAlt: "A long table set with green plates, candles, dried wheat and small pumpkins"
+pinImage: "pexels-5847645"
 featured: false
 keyTakeaways:
   - "A dark tablecloth is the single most impactful tablescape change — it changes the whole table in one move."

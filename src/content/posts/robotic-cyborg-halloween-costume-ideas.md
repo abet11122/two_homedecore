@@ -3,6 +3,7 @@ title: "17 Robotic & Cyborg Halloween Costume Ideas — DIY Sci-Fi Looks"
 description: "Build a standout robotic or cyborg Halloween costume with 17 sci-fi ideas using metallic makeup, LED accents, silver clothing, and DIY mechanical details."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "cyborg costume", "sci-fi halloween", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-14
 updatedDate: 2026-12-23

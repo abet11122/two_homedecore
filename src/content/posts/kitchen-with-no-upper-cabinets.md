@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["kitchen storage", "open shelving", "small kitchen", "kitchen organization", "styling"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-02
-heroImage: "photo-1484154218962-a197022b5858"
-pinImage: "photo-1560185007-cde436f6a4d0"
+heroImage: "pexels-12316663"
+heroImageAlt: "A small kitchen with wooden lower cabinets, black wall tiles and three open shelves instead of upper cabinets"
+pinImage: "pexels-12316663"
 featured: false
 faqs:
   - q: "Can you have a kitchen with no upper cabinets?"

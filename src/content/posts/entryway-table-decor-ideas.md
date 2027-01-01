@@ -5,8 +5,9 @@ category: "entryway"
 tags: ["entryway", "console table", "styling", "seasonal decor"]
 publishDate: 2026-08-28
 updatedDate: 2026-11-13
-heroImage: "photo-1752061289543-de2e7720b029"
-pinImage: "photo-1752061289543-de2e7720b029"
+heroImage: "pexels-30358305"
+heroImageAlt: "A slim console table by a staircase, with a tall vase of flowers, a small plant and a round mirror above"
+pinImage: "pexels-30358305"
 featured: false
 affiliateDisclosure: false
 keyTakeaways:

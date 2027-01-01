@@ -3,6 +3,7 @@ title: "17 Toy Story 5 & Inside Out 2 Group Halloween Costume Ideas"
 description: "17 group Halloween costumes from Toy Story 5 and Inside Out 2: what each character really wears, easy swaps, and who to pick for two, four or nine people."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "group costume", "toy story", "inside out", "family halloween", "halloween 2026"]
 publishDate: 2026-09-08
 updatedDate: 2026-12-23

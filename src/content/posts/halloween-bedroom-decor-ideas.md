@@ -5,9 +5,9 @@ category: bedroom
 hideFromSearch: true
 tags: ["halloween decor", "bedroom decor", "seasonal decorating", "cozy bedroom", "halloween 2026"]
 publishDate: 2026-09-02
-heroImage: "pexels-6180679"
-heroImageAlt: "A cozy bedroom with warm lighting and soft textiles"
-pinImage: "pexels-6180679"
+heroImage: "pexels-1329711"
+heroImageAlt: "A bed piled with fluffy cushions and throws under a wooden frame strung with small lights"
+pinImage: "pexels-1329711"
 featured: false
 keyTakeaways:
   - "Swap one or two cushion covers for dark velvet or jacquard versions — it reads as Halloween without any obvious themed pieces."

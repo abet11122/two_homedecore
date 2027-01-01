@@ -32,7 +32,7 @@
 .post-start:hover, .post-share:hover { color: #8f4728; }
 .post-shop { color: var(--forest); font-weight: 600; }
 .post-actions:has(.post-shop) { container: guide-actions / inline-size; }
-.post-actions:has(.post-shop) .save-idea { margin-top: 0; }
+.post-actions button.save-idea { margin-top: 0; }
 @container guide-actions (max-width: 470px) {
   .post-actions .save-idea, .post-actions .post-share { width: 44px; padding-inline: 0; }
   .post-actions [data-save-label], .post-actions .post-share span { display: none; }

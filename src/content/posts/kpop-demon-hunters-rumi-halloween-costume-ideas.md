@@ -3,6 +3,7 @@ title: "KPop Demon Hunters Rumi Halloween Costume Ideas"
 description: "Build Rumi's costume from KPop Demon Hunters: the long purple braid, her yellow jacket, the black and gold Golden outfit, and an easy pyjama version."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "kpop", "costume ideas", "seasonal", "halloween 2026"]
 publishDate: 2026-09-01
 updatedDate: 2026-12-23

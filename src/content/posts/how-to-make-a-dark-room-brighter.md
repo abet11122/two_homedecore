@@ -6,7 +6,8 @@ hideFromSearch: true
 tags: ["lighting", "paint colors", "living room", "small spaces", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1502005229762-cf1b2da7c5d6"
+heroImage: "pexels-18601973"
+heroImageAlt: "A tall mirror leaning against a pale wall beside a light sofa"
 pinImage: "photo-1618221195710-dd6b41faaea6"
 featured: false
 keyTakeaways:

@@ -3,6 +3,7 @@ title: "15 Coquette Halloween Costume Ideas — Soft, Pretty & Spooky"
 description: "15 coquette Halloween costume ideas using bows, ballet pink, lace and dark flowers, each with one spooky detail, from a vampire to a ghost bride."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "coquette aesthetic", "soft halloween", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-19
 updatedDate: 2026-12-23

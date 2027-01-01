@@ -6,7 +6,8 @@ hideFromSearch: true
 tags: ["patio", "courtyard", "small spaces", "outdoor decor", "renter-friendly"]
 publishDate: 2026-11-05
 updatedDate: 2026-11-05
-heroImage: "photo-1708223578831-5c737a3074ab"
+heroImage: "pexels-10314949"
+heroImageAlt: "A walled patio with pale green seating, a shade sail overhead and plant pots on a white wall"
 pinImage: "photo-1693643449872-67f203f99560"
 featured: false
 keyTakeaways:

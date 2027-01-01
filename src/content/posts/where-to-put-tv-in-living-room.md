@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["furniture layout", "living room", "styling", "small spaces", "measuring"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1484101403633-562f891dc89a"
-pinImage: "photo-1484101403633-562f891dc89a"
+heroImage: "pexels-39338464"
+heroImageAlt: "A wall-mounted TV above a low white console with two small speakers, in front of round coffee tables"
+pinImage: "pexels-39338464"
 featured: false
 keyTakeaways:
   - "Sit at roughly 1.5 to 2.5 times the screen's diagonal from it."

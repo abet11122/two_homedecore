@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["entryway storage", "shoe storage", "small spaces", "organization", "renter-friendly"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
-heroImage: "photo-1765766599670-a625d0fef258"
-pinImage: "photo-1765766599670-a625d0fef258"
+heroImage: "pexels-19846384"
+heroImageAlt: "An open closet with wooden shelves of shoes, next to two rows of wooden coat pegs"
+pinImage: "pexels-19846384"
 featured: false
 keyTakeaways:
   - "Only the shoes in current rotation belong by the door — usually two or three pairs per person."

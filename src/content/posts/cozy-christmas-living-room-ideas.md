@@ -5,7 +5,8 @@ category: seasonal
 tags: ["christmas decor", "living rooms", "cozy home", "seasonal decorating", "holiday decor"]
 publishDate: 2026-10-04
 updatedDate: 2026-11-13
-heroImage: "photo-1512389142860-9c449e58a543"
+heroImage: "pexels-34890779"
+heroImageAlt: "A brown leather sofa beside a lit Christmas tree, with wrapped presents below and framed pictures on a dark wall"
 pinImage: "photo-1543589077-47d81606c1bf"
 featured: false
 keyTakeaways:

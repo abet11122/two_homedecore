@@ -6,8 +6,8 @@ hideFromSearch: true
 tags: ["lighting", "living room", "renter-friendly", "small spaces", "apartment"]
 publishDate: 2026-12-10
 updatedDate: 2026-12-10
-heroImage: "photo-1772208392480-2ad69429769a"
-heroImageAlt: "A corduroy sofa lit only by a black wall lamp beside the window in a dim living room"
+heroImage: "pexels-34726411"
+heroImageAlt: "A floor lamp glowing in a dark corner above two small side tables"
 pinImage: "photo-1775788990261-7b577b7757d3"
 featured: false
 keyTakeaways:

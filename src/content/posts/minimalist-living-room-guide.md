@@ -5,8 +5,9 @@ category: "living-room"
 tags: ["minimalism", "living rooms", "declutter", "small spaces", "living room styling"]
 publishDate: 2026-08-20
 updatedDate: 2026-11-13
-heroImage: "photo-1616486338812-3dadae4b4ace"
-pinImage: "photo-1616486338812-3dadae4b4ace"
+heroImage: "pexels-7561276"
+heroImageAlt: "A white sofa with one patterned cushion, a round mirror, a framed print and a large potted plant against a white wall"
+pinImage: "pexels-7561276"
 featured: true
 affiliateDisclosure: false
 keyTakeaways:

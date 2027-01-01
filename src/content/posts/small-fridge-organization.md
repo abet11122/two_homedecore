@@ -8,7 +8,7 @@ publishDate: 2026-12-05
 updatedDate: 2026-12-05
 heroImage: "photo-1606859191214-25806e8e2423"
 heroImageAlt: "Stacked clear food containers, kale, strawberries and citrus on the shelves of an organized fridge"
-pinImage: "photo-1710947949965-8150d227d337"
+pinImage: "photo-1606859191214-25806e8e2423"
 featured: false
 keyTakeaways:
   - "Organize by temperature zone, not by how it looks: the door is the warmest part, the bottom shelf the coldest."

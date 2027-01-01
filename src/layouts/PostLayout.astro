@@ -34,7 +34,8 @@ const heroCredit = photoCredit(d.heroImage);
 
 // Insert the picks after the selected Markdown section at build time. If an
 // editor removes or renames that heading, omit both the picks and the shortcut.
-const picks = guidePicks[post.id];
+// SITE.showGuideProducts turns them off everywhere.
+const picks = SITE.showGuideProducts ? guidePicks[post.id] : undefined;
 const article = picks ? await Astro.slots.render('default') : '';
 const section = picks ? article.indexOf(`<h2 id="${picks.after}"`) : -1;
 const nextHeading = article.indexOf('<h2 ', section + 1);

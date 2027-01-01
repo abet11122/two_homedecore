@@ -78,6 +78,13 @@ export const SITE = {
    */
   consentMessageConfigured: true,
   /**
+   * The Amazon "Shop this guide" boxes (picks in src/data/guidePicks.ts).
+   * Off since 1 Jan 2027, until AdSense approves the site. Set to true to
+   * bring them back on all 78 guides. The Disclosure and Privacy pages
+   * follow this switch, so their wording stays true either way.
+   */
+  showGuideProducts: false,
+  /**
    * Optional form endpoint (e.g. a Formspree URL) for the contact form.
    * When empty, the form opens the visitor's email app instead.
    */
@@ -164,7 +171,7 @@ export const CATEGORIES: Category[] = [
     name: 'Entryway',
     blurb:
       'Entryway table styling and seasonal door decor for compact entrances and hallways.',
-    image: 'photo-1765766599670-a625d0fef258',
+    image: 'pexels-24245760',
     primary: true,
   },
   {
@@ -187,7 +194,7 @@ export const CATEGORIES: Category[] = [
     name: 'DIY Decor',
     blurb:
       'Plan a small home project before buying or drilling: measure the space, check the wall, and follow the product instructions.',
-    image: 'photo-1595351298020-038700609878',
+    image: 'pexels-7217966',
   },
   {
     slug: 'outdoor',

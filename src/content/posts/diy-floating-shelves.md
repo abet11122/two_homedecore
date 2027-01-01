@@ -6,7 +6,7 @@ tags: ["diy", "shelving", "woodwork", "storage", "weekend-project"]
 publishDate: 2026-08-14
 updatedDate: 2026-10-24
 heroImage: "photo-1594026112284-02bb6f3352fe"
-pinImage: "photo-1595428774223-ef52624120d2"
+pinImage: "photo-1594026112284-02bb6f3352fe"
 featured: false
 affiliateDisclosure: false
 keyTakeaways:

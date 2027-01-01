@@ -5,9 +5,9 @@ category: kitchen
 hideFromSearch: true
 tags: ["small kitchen", "kitchen organization", "coffee station"]
 publishDate: 2026-11-29
-heroImage: "photo-1772442363790-8daec20b5df0"
-heroImageAlt: "A shiny espresso machine on a kitchen counter in natural light"
-pinImage: "photo-1772442363790-8daec20b5df0"
+heroImage: "pexels-33389378"
+heroImageAlt: "A steel espresso machine with white cups stacked beside it and small green plants"
+pinImage: "pexels-33389378"
 updatedDate: 2026-12-13
 keyTakeaways:
   - "Measure the coffee maker with the lid, tank and drip tray open, not closed."

@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["autumn", "mantel", "seasonal", "styling", "dried-flowers"]
 publishDate: 2026-08-27
 updatedDate: 2026-10-24
-heroImage: "photo-1513694203232-719a280e022f"
-pinImage: "photo-1513694203232-719a280e022f"
+heroImage: "pexels-35259646"
+heroImageAlt: "A pale mantel with a framed picture leaning on it, a glass votive and a tall candlestick, lit from one side"
+pinImage: "pexels-35259646"
 featured: true
 affiliateDisclosure: false
 keyTakeaways:

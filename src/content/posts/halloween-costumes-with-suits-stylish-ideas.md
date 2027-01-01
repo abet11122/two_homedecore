@@ -3,6 +3,7 @@ title: "15 Halloween Costumes With Suits — Sharp & Stylish Ideas"
 description: "Turn a suit into a Halloween costume with 15 sharp and stylish ideas covering classic characters, villains, and creative concepts that work with suits you already own."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "suit costume", "stylish halloween", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-17
 updatedDate: 2026-12-23

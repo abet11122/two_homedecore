@@ -7,7 +7,7 @@ tags: ["neutral bedroom", "bedroom decor", "bedroom styling", "calm bedroom", "n
 publishDate: 2026-11-29
 updatedDate: 2026-11-29
 heroImage: "photo-1616594039964-ae9021a400a0"
-pinImage: "photo-1540518614846-7eded433c457"
+pinImage: "photo-1616594039964-ae9021a400a0"
 featured: false
 keyTakeaways:
   - "Pick whites by undertone and light: warm whites for north-facing rooms, cleaner whites for sunny south-facing ones."

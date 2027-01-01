@@ -6,9 +6,9 @@ hideFromSearch: true
 tags: ["halloween decor", "seasonal decorating", "elegant decor", "autumn", "home styling"]
 publishDate: 2026-09-13
 updatedDate: 2026-10-13
-heroImage: "pexels-10107436"
-heroImageAlt: "A black candle beside a pine branch with cones in a dark still life"
-pinImage: "pexels-10107436"
+heroImage: "pexels-13920419"
+heroImageAlt: "A lit candle in a glass jar beside three small pumpkins"
+pinImage: "pexels-13920419"
 featured: false
 affiliateDisclosure: true
 keyTakeaways:

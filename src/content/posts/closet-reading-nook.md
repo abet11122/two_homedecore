@@ -6,8 +6,8 @@ hideFromSearch: true
 tags: ["reading nook", "small spaces", "renter-friendly", "lighting", "storage"]
 publishDate: 2026-11-29
 updatedDate: 2026-11-29
-heroImage: "photo-1791889785360-2116381eed05"
-heroImageAlt: "A brown leather lounge chair and ottoman beside a floor lamp and a window in a quiet corner"
+heroImage: "pexels-32108889"
+heroImageAlt: "A cushioned seat built into a window, with shelves of books on both sides"
 pinImage: "photo-1749703810919-1f979a9a3982"
 featured: false
 keyTakeaways:

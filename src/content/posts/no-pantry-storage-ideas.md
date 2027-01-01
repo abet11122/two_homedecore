@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["kitchen storage", "pantry organization", "small kitchen", "kitchen organization", "organization"]
 publishDate: 2026-11-02
 updatedDate: 2026-11-22
-heroImage: "photo-1556909172-54557c7e4fb7"
-pinImage: "photo-1556909172-54557c7e4fb7"
+heroImage: "pexels-4440173"
+heroImageAlt: "Two white shelves of labelled glass jars holding nuts, grains and other dry food"
+pinImage: "pexels-4440173"
 featured: false
 keyTakeaways:
   - "A pantry is a function, not a room: one place for dry food, visible, near where you cook."

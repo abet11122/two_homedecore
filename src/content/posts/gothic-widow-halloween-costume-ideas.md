@@ -3,6 +3,7 @@ title: "15 Gothic Widow Halloween Costume Ideas — Dark & Elegant"
 description: "Create a striking gothic widow Halloween costume with 15 ideas covering black lace, veils, dark makeup, Victorian accessories, and elegant styling."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "gothic costume", "widow costume", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-15
 updatedDate: 2026-12-23

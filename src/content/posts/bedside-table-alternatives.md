@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["bedroom storage", "small bedrooms", "bedroom decor", "renter-friendly", "storage"]
 publishDate: 2026-10-29
 updatedDate: 2026-10-29
-heroImage: "photo-1550581190-9c1c48d21d6c"
-pinImage: "photo-1550581190-9c1c48d21d6c"
+heroImage: "pexels-18700883"
+heroImageAlt: "A narrow gold and glass side table between a bed and the wall, holding a black lamp, a vase and three books"
+pinImage: "pexels-18700883"
 featured: false
 keyTakeaways:
   - "A bedside surface has three jobs: a lamp, a drink, and the things you reach for at night."

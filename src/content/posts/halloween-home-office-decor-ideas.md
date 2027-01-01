@@ -5,9 +5,9 @@ category: home-office
 hideFromSearch: true
 tags: ["halloween decor", "home office decor", "seasonal decorating", "desk decor", "halloween 2026"]
 publishDate: 2026-09-27
-heroImage: "pexels-5607526"
-heroImageAlt: "A table with Halloween decorations and a bucket of candy"
-pinImage: "pexels-5607526"
+heroImage: "pexels-9969185"
+heroImageAlt: "A laptop, an open planner and three small pumpkins on a wooden desk"
+pinImage: "pexels-9969185"
 featured: false
 keyTakeaways:
   - "The home office needs seasonal atmosphere without visual clutter — one or two well-chosen pieces are enough."

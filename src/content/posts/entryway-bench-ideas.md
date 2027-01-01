@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["entryway storage", "entryway", "furniture layout", "measuring", "small spaces"]
 publishDate: 2026-11-01
 updatedDate: 2026-11-01
-heroImage: "photo-1777305293159-70adab4ea6ef"
-pinImage: "photo-1777305293159-70adab4ea6ef"
+heroImage: "pexels-19846374"
+heroImageAlt: "A wooden bench with a cushion below coat pegs in a bright, narrow hallway"
+pinImage: "pexels-19846374"
 featured: false
 keyTakeaways:
   - "Seat height 42–48 cm, depth 35–40 cm — the same proportions as a dining chair."

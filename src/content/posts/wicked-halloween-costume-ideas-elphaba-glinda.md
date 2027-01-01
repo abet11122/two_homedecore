@@ -3,6 +3,7 @@ title: "Wicked Movie Halloween Costumes — Elphaba & Glinda Duo Ideas"
 description: "Build an Elphaba or Glinda costume from the Wicked films: the black dress and pointed hat, the pink gown and tall crown, plus hair, makeup and budget tips."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "wicked", "duo costume", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-04
 updatedDate: 2026-12-23

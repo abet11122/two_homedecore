@@ -6,9 +6,9 @@ hideFromSearch: true
 tags: ["halloween decor", "kitchen decor", "seasonal decorating", "halloween 2026", "autumn kitchen"]
 publishDate: 2026-09-07
 updatedDate: 2026-10-13
-heroImage: "pexels-7097778"
-heroImageAlt: "Garlic and pomegranate beside lit candles on a kitchen table"
-pinImage: "pexels-7097778"
+heroImage: "pexels-10117332"
+heroImageAlt: "A pumpkin pie on a dark table with a bowl of flour, a rolling pin and a small pumpkin"
+pinImage: "pexels-10117332"
 featured: false
 keyTakeaways:
   - "The kitchen counter and open shelving are the two best surfaces for Halloween styling — they are visible and functional."

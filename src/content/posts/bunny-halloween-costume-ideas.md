@@ -3,12 +3,13 @@ title: "15 Bunny Halloween Costume Ideas — Cute, Dark & Easy"
 description: "15 bunny Halloween costume ideas, from classic white to dark and spooky, covering ears, tails, outfits, makeup and versions for couples and the office."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # costume guide, off topic for a home site (1 Jan 2027): page stays live for Pinterest, left out of menus
 tags: ["halloween costume", "bunny costume", "cute halloween", "costume ideas", "halloween 2026"]
 publishDate: 2026-09-18
 updatedDate: 2026-12-23
-heroImage: "pexels-7281874"
-heroImageAlt: "Two girls wearing bunny ears against a blue background"
-pinImage: "pexels-7281874"
+heroImage: "pexels-13662629"
+heroImageAlt: "A person in a white bunny mask and a dark plaid shirt standing in long grass, in black and white"
+pinImage: "pexels-13662629"
 featured: false
 keyTakeaways:
   - "Bunny ears are the only essential piece — the rest of the costume is built around whatever you already own."

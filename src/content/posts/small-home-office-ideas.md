@@ -5,7 +5,8 @@ category: "home-office"
 tags: ["home office", "small spaces", "desk", "storage", "lighting"]
 publishDate: 2026-08-29
 updatedDate: 2026-11-13
-heroImage: "photo-1777460978703-32d290b8f9e3"
+heroImage: "pexels-8437032"
+heroImageAlt: "A narrow wooden desk beside a window, with a laptop, a black lamp and a black chair"
 pinImage: "photo-1697809462690-57bc1601f665"
 featured: false
 affiliateDisclosure: false

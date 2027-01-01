@@ -6,8 +6,9 @@ hideFromSearch: true
 tags: ["wall decor", "diy", "styling", "bedroom decor", "renter-friendly"]
 publishDate: 2026-10-27
 updatedDate: 2026-10-27
-heroImage: "photo-1519710164239-da123dc03ef4"
-pinImage: "photo-1519710164239-da123dc03ef4"
+heroImage: "pexels-15683265"
+heroImageAlt: "Framed prints in different sizes arranged on a green wall above a bed"
+pinImage: "pexels-15683265"
 featured: false
 keyTakeaways:
   - "Size first: whatever goes up should be about two-thirds the width of the furniture below it."

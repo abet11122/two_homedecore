@@ -6,9 +6,9 @@ hideFromSearch: true
 tags: ["halloween decor", "renter friendly", "small spaces", "apartment decor", "seasonal decorating"]
 publishDate: 2026-09-03
 updatedDate: 2026-10-13
-heroImage: "pexels-9857024"
-heroImageAlt: "Orange pumpkins and small skeletons arranged on stairs"
-pinImage: "pexels-9857024"
+heroImage: "pexels-5415262"
+heroImageAlt: "Hands placing cut-out bats on black felt beside scissors and two small pumpkins"
+pinImage: "pexels-5415262"
 featured: false
 keyTakeaways:
   - "Check your lease, wall finish, and the adhesive maker's instructions before attaching decor."

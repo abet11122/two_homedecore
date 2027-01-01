@@ -5,8 +5,9 @@ category: kitchen
 tags: ["kitchen organization", "small kitchen", "kitchen storage", "organization", "small spaces"]
 publishDate: 2026-10-11
 updatedDate: 2026-10-24
-heroImage: "photo-1556909114-f6e7ad7d3136"
-pinImage: "photo-1556909114-f6e7ad7d3136"
+heroImage: "pexels-8580742"
+heroImageAlt: "An open white kitchen cabinet with jars of grains and peas above clear containers of pasta and dry food"
+pinImage: "pexels-8580742"
 featured: false
 keyTakeaways:
   - "Organize by zone — prep, cooking, cleaning, food storage — so everything lives where it's used."
