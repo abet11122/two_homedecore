@@ -10,21 +10,30 @@ export const prerender = true;
   eyebrow="Legal"
   description={`How ${SITE.name} handles affiliate links, advertising and sponsored content.`}
   lede="How commercial relationships are shown on this site."
-  updated="January 1, 2027"
+  updated="January 2, 2027"
 >
   <p>
-    {SITE.name} is free to read. Some pages include product links that may earn a commission.
-    Advertising may also appear if it is enabled. Commercial relationships should be identified
+    {SITE.name} is free to read.{SITE.showGuideProducts && ' Some pages include product links that may earn a commission.'}{' '}
+    Advertising may appear if it is enabled. Commercial relationships should be identified
     where they affect a recommendation.
   </p>
 
   <h2>Affiliate links</h2>
-  <p>As an Amazon Associate I earn from qualifying purchases.</p>
-  <p>
-    Some product links may be affiliate links. If you buy through one, {SITE.name} may receive
-    a commission from the retailer. The retailer sets the price and terms. Articles containing
-    affiliate links display a notice near the article content.
-  </p>
+  {SITE.showGuideProducts ? (
+    <>
+      <p>As an Amazon Associate I earn from qualifying purchases.</p>
+      <p>
+        Some product links may be affiliate links. If you buy through one, {SITE.name} may receive
+        a commission from the retailer. The retailer sets the price and terms. Articles containing
+        affiliate links display a notice near the article content.
+      </p>
+    </>
+  ) : (
+    <p>
+      This site has no affiliate links at the moment. If that changes, this page will say so, and
+      articles containing affiliate links will display a notice near the article content.
+    </p>
+  )}
   <p>
     Some articles may link to products sold by Amazon or other retailers. A product link does not mean that we bought, tested,
     or photographed the item. Check its current specifications, price, and return terms with the
@@ -48,7 +57,7 @@ export const prerender = true;
     Article images include illustrative stock photography from third-party image services, including
     Unsplash and Pexels. Individual photographer and source links appear with some images. Images
     should not be read as documentation of a project tested or photographed by Small Cozy Home.
-    Product images may be owned by the relevant retailer.
+    Product images may be owned by the relevant retailer.{' '}
     {SITE.showGuideProducts ? (
       <>
         Some guides use AI-made illustrations. The illustrations in “Shop this guide” show the type
@@ -60,7 +69,7 @@ export const prerender = true;
   </p>
   <h2>Questions</h2>
   <p>
-    If anything here is unclear, or you think we have got a disclosure wrong, tell us at
+    If anything here is unclear, or you think we have got a disclosure wrong, tell us at{' '}
     <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We would rather fix it.
   </p>
 </PageLayout>

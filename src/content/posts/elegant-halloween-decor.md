@@ -3,6 +3,7 @@ title: "17 Elegant Halloween Decor Ideas for a Sophisticated Home"
 description: "Create a stylish seasonal display with 17 elegant Halloween decor ideas using muted palettes, matte pumpkins, taper candles, and restrained styling."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # halloween-off-season (2 Jan 2027): page stays live for Pinterest, back in the menus about August
 tags: ["halloween decor", "seasonal decorating", "elegant decor", "autumn", "home styling"]
 publishDate: 2026-09-13
 updatedDate: 2026-10-13
@@ -10,7 +11,7 @@ heroImage: "pexels-13920419"
 heroImageAlt: "A lit candle in a glass jar beside three small pumpkins"
 pinImage: "pexels-13920419"
 featured: false
-affiliateDisclosure: true
+affiliateDisclosure: false
 keyTakeaways:
   - "Choose a restrained palette of black, cream, and muted orange rather than bright primary colors."
   - "Use matte pumpkins, taper candles, and dried branches for a sophisticated seasonal look."
@@ -39,33 +40,11 @@ A palette of black, cream, and muted orange reads as Halloween without the garis
 
 Matte-finish pumpkins in cream, sage, charcoal, or terracotta suit a neutral interior far better than shiny orange ones. Group two or three together rather than spreading them across every surface.
 
-<aside class="product-callout">
-  <span class="product-callout__label">Product idea</span>
-  <div class="product-callout__content">
-    <div>
-      <p class="product-callout__name">Matte black pumpkins</p>
-      <p class="product-callout__note">A polished focal point for a modern, moody display.</p>
-    </div>
-    <a class="product-callout__button" href="https://amzn.to/4Ah4ZSt" target="_blank" rel="sponsored noopener noreferrer" aria-label="Shop matte black pumpkins on Amazon"><span>Shop on Amazon</span><span class="product-callout__arrow" aria-hidden="true">→</span></a>
-  </div>
-</aside>
-
 ## 3. Use Taper Candles for Height
 
 Black or cream taper candles in simple candlesticks add height and drama without taking up much surface area. Use a stable base and keep flames away from dried materials and textiles.
 
 Flameless LED tapers are a good alternative when open flames are not practical.
-
-<aside class="product-callout">
-  <span class="product-callout__label">Product idea</span>
-  <div class="product-callout__content">
-    <div>
-      <p class="product-callout__name">Black taper candles</p>
-      <p class="product-callout__note">An easy way to add height, warmth, and a little drama.</p>
-    </div>
-    <a class="product-callout__button" href="https://amzn.to/4yKKlZ6" target="_blank" rel="sponsored noopener noreferrer" aria-label="Shop black taper candles on Amazon"><span>Shop on Amazon</span><span class="product-callout__arrow" aria-hidden="true">→</span></a>
-  </div>
-</aside>
 
 ## 4. Add One Moody Floral Arrangement
 
@@ -109,17 +88,6 @@ Swapping a cushion cover or throw for a dark linen, velvet, or jacquard version 
 
 Choose washable or easy-care materials in high-use areas.
 
-<aside class="product-callout">
-  <span class="product-callout__label">Product idea</span>
-  <div class="product-callout__content">
-    <div>
-      <p class="product-callout__name">Velvet table runners</p>
-      <p class="product-callout__note">Soft texture that makes a table look more considered.</p>
-    </div>
-    <a class="product-callout__button" href="https://amzn.to/4dm8Q6I" target="_blank" rel="sponsored noopener noreferrer" aria-label="Shop velvet table runners on Amazon"><span>Shop on Amazon</span><span class="product-callout__arrow" aria-hidden="true">→</span></a>
-  </div>
-</aside>
-
 ## 13. Style a Coffee Table Tray
 
 A tray containing a candle, a small pumpkin, and one or two dark objects keeps the seasonal display contained and easy to move. Leave enough empty surface for everyday use.
@@ -129,17 +97,6 @@ A tray is useful because the whole group can be moved at once.
 ## 14. Add Subtle Skeleton Details
 
 A small ceramic skull, a skeleton hand holding a candle, or a single skeleton figurine hints at Halloween without dominating the room. Use one or two pieces rather than a collection.
-
-<aside class="product-callout">
-  <span class="product-callout__label">Product idea</span>
-  <div class="product-callout__content">
-    <div>
-      <p class="product-callout__name">Gold-rimmed skull decor</p>
-      <p class="product-callout__note">A sculptural detail with just the right amount of Halloween.</p>
-    </div>
-    <a class="product-callout__button" href="https://amzn.to/4hkossB" target="_blank" rel="sponsored noopener noreferrer" aria-label="Shop gold-rimmed skull decor on Amazon"><span>Shop on Amazon</span><span class="product-callout__arrow" aria-hidden="true">→</span></a>
-  </div>
-</aside>
 
 ## 15. Use Warm Amber Lighting
 

@@ -3,6 +3,7 @@ title: "15 Halloween Entryway Decor Ideas for a Spooky First Impression"
 description: "Create a spooky first impression with 15 Halloween entryway decor ideas using wreaths, pumpkin displays, lanterns, and seasonal styling for every size entry."
 category: entryway
 hideFromSearch: true
+excludeFromListings: true # halloween-off-season (2 Jan 2027): page stays live for Pinterest, back in the menus about August
 tags: ["halloween decor", "entryway decor", "seasonal decorating", "halloween 2026", "front door decor"]
 publishDate: 2026-09-09
 heroImage: "pexels-3142467"

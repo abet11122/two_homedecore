@@ -3,6 +3,7 @@ title: "20 Neon Y2K Apocalypse Halloween Party Decor Ideas"
 description: "Throw a Y2K Apocalypse Halloween party with neon LED strips, silver tablecloths, metallic pumpkins, glitch prints and a fog machine."
 category: seasonal
 hideFromSearch: true
+excludeFromListings: true # halloween-off-season (2 Jan 2027): page stays live for Pinterest, back in the menus about August
 tags: ["halloween decor", "y2k decor", "party decor", "neon halloween", "halloween 2026"]
 publishDate: 2026-09-21
 heroImage: "pexels-13765792"

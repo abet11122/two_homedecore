@@ -3,6 +3,7 @@ title: "17 Small Apartment Halloween Decor Ideas — Renter-Friendly"
 description: "Decorate a small rental apartment for Halloween with tabletop displays, clear walkways, and a checklist for lease, surface, and adhesive restrictions."
 category: renter
 hideFromSearch: true
+excludeFromListings: true # halloween-off-season (2 Jan 2027): page stays live for Pinterest, back in the menus about August
 tags: ["halloween decor", "renter friendly", "small spaces", "apartment decor", "seasonal decorating"]
 publishDate: 2026-09-03
 updatedDate: 2026-10-13

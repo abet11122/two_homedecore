@@ -80,8 +80,9 @@ export const SITE = {
   /**
    * The Amazon "Shop this guide" boxes (picks in src/data/guidePicks.ts).
    * Off since 1 Jan 2027, until AdSense approves the site. Set to true to
-   * bring them back on all 78 guides. The Disclosure and Privacy pages
-   * follow this switch, so their wording stays true either way.
+   * bring them back on all 78 guides. They are the site's only affiliate
+   * links, so the wording about affiliate links in the footer and on the
+   * About, Disclaimer, Disclosure and Privacy pages follows this switch.
    */
   showGuideProducts: false,
   /**

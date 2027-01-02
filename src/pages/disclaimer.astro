@@ -10,7 +10,7 @@ export const prerender = true;
   eyebrow="Legal"
   description={`Important information about the home-decor content published by ${SITE.name}.`}
   lede="How to use our ideas, guides and recommendations responsibly."
-  updated="October 13, 2026"
+  updated="January 2, 2027"
 >
   <p>
     The content on {SITE.name} is for general information and inspiration. We share home-decor
@@ -38,9 +38,15 @@ export const prerender = true;
 
   <h2>Affiliate links and advertising</h2>
   <p>
-    Some pages contain affiliate links, and the site may display advertising. We may earn a
-    commission if you buy through an affiliate link. The retailer sets the price and terms.
-    Commercial relationships are explained in our
+    {SITE.showGuideProducts ? (
+      <>
+        Some pages contain affiliate links, and the site may display advertising. We may earn a
+        commission if you buy through an affiliate link. The retailer sets the price and terms.
+      </>
+    ) : (
+      <>The site may display advertising. It has no affiliate links at the moment.</>
+    )}{' '}
+    Commercial relationships are explained in our{' '}
     <a href="/disclosure/">Disclosure</a>. Advertising or a link does not guarantee or certify a
     third party's products or services.
   </p>
@@ -55,7 +61,7 @@ export const prerender = true;
   <h2>Corrections and questions</h2>
   <p>
     We aim to keep our content useful and accurate, but errors or outdated details can happen. If
-    you spot something that needs attention, please contact us at
+    you spot something that needs attention, please contact us at{' '}
     <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
   </p>
 </PageLayout>

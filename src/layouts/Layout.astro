@@ -374,9 +374,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
           <p class="text-xs text-paper/45">
             © {new Date().getFullYear()} {SITE.name}. All rights reserved.
           </p>
-          <p class="text-xs text-paper/45">
-            Some links may earn a commission. <a href="/disclosure/" class="underline underline-offset-2 hover:text-clay-soft">Read our disclosure</a>.
-          </p>
+          {SITE.showGuideProducts && (
+            <p class="text-xs text-paper/45">
+              Some links may earn a commission. <a href="/disclosure/" class="underline underline-offset-2 hover:text-clay-soft">Read our disclosure</a>.
+            </p>
+          )}
         </div>
       </div>
     </footer>
