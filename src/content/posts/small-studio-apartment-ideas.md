@@ -4,7 +4,7 @@ description: "Small studio apartment ideas: which bed, table and sofa fit, how t
 category: small-spaces
 tags: ["studio apartment", "small spaces", "apartment living", "small apartment", "organization"]
 publishDate: 2026-10-25
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "photo-1702014862053-946a122b920d"
 heroImageAlt: "A studio apartment with the bed behind slatted partitions, a small dining table and a galley kitchen."
 pinImage: "photo-1702014862053-946a122b920d"
@@ -60,7 +60,7 @@ Then rank the zones by waking hours per week. The zone with the most hours gets 
 A studio rarely fails for lack of floor area. It fails because every activity leaks into every other one: you eat where you work and sleep where you entertain, and nothing in the room signals that one thing has ended. Five tools fix that, cheapest first.
 
 1. **Rugs.** One rug per zone, with bare floor between them. The gap is the boundary. In the seating zone, at least the front legs of every seat sit on the rug. Vary the texture between zones, a flat-weave under the table and something with pile under the sofa.
-2. **The backs of furniture.** A sofa facing into the seating zone, its back towards the bed, is a wall. A 25–30 cm console behind it strengthens the line and adds a surface. An open-backed shelf unit does the same job and still passes light, which matters if it sits between the window and the rest of the room.
+2. **The backs of furniture.** A sofa facing into the seating zone, its back toward the bed, is a wall. A 25–30 cm console behind it strengthens the line and adds a surface. An open-backed shelf unit does the same job and still passes light, which matters if it sits between the window and the rest of the room.
 3. **Height.** A tall shelf at the edge of the sleeping zone, low furniture in the seating zone, and a pendant hung 75–85 cm above the dining table. The pendant draws a vertical boundary that nothing at floor level can.
 4. **Light on separate switches.** The strongest of the five, because you can turn a zone off. When the desk lamp goes off at night, the work zone stops existing.
 5. **Curtains, last.** A ceiling-track curtain closes fully and disappears when open, but it costs light and makes the room read smaller. Use one when the bed is visible from the front door and that bothers you.
@@ -76,7 +76,7 @@ Most good dividers are furniture you were going to own anyway, turned ninety deg
 
 ### 1. A compact sofa on legs
 
-A 2-seater of 150–180 cm fits most studios. Visible legs show floor beneath and make the room feel bigger. Watch the overall depth more than the width: 80–85 cm front to back instead of 95 cm or more buys circulation space, which is what actually makes a small room feel liveable.
+A 2-seater of 150–180 cm fits most studios. Visible legs show floor beneath and make the room feel bigger. Watch the overall depth more than the width: 80–85 cm front to back instead of 95 cm or more buys circulation space, which is what actually makes a small room feel livable.
 
 ### 2. A table that folds or extends
 
@@ -100,7 +100,7 @@ Two folding chairs hung on a wall hook give you extra seating without floor spac
 ## Store Up and Out of Sight
 
 - **Tall, narrow storage:** a 180–200 cm bookcase or wardrobe uses height, not floor. Anchor it to the wall.
-- **Under the bed:** drawers or an ottoman base often replace a chest of drawers.
+- **Under the bed:** drawers or an ottoman base often replace a dresser.
 - **Closed storage at eye level:** doors or baskets on open shelving keep the room calm.
 - **Above the kitchen cabinets and wardrobe:** lidded boxes for seasonal things.
 - **Behind the front door:** hooks and an over-door rack.
@@ -109,13 +109,27 @@ A television still needs a sensible height and viewing distance in a studio — 
 
 ## Four Sample Layouts
 
-**25 m² (270 sq ft):** Daybed against the long wall as sofa and bed. A drop-leaf table under the window with two folding chairs. A tall wardrobe beside the kitchen. One rug under the daybed and coffee table.
+Each plan is drawn to scale and checked the way you would check it on your own floor: the front door opens, so does every drawer and cabinet, and you can walk to everything. The square meters include the bathroom.
 
-**32 m² (345 sq ft), one window wall, working from home:** Desk across the window, side-on so the light comes from the left. Sofa with its back to the desk, facing into the room on a 200 × 290 cm rug; the sofa back is the wall between work and living. Bed on a low frame in the far, darkest corner, with one tall shelf at its foot and a wall sconce instead of a bedside table. A small round table near the kitchen under a low pendant, on a flat-weave rug. A clear 90 cm run from the front door past the sofa to the kitchen, and 60 cm around three sides of the bed. Four zones, no divider bought.
+### 25 m² (270 sq ft)
 
-**35 m² (375 sq ft):** Double bed in the far corner, screened by an open bookcase. A 2-seater sofa facing away from the bed, with its back acting as a divider. A 75 cm round table near the kitchen. A rug for the living zone, a runner by the bed.
+A daybed on the long wall is the sofa by day and the bed at night, so the room never has to hold both. The TV faces it across the rug. A 90 cm table with two chairs takes the window. The wardrobe stands next to the kitchen, close to the front door, and the middle of the room stays empty.
 
-**45 m² (485 sq ft):** Queen bed behind a ceiling-track curtain. A full sofa and armchair around a coffee table. A small desk in an alcove or at the end of the bed. Separate rugs and lighting for each zone.
+### 32 m² (345 sq ft), with a desk
+
+The desk stands side-on to the window, so the light comes from the left. The sofa has its back to the desk and faces the room across a 160 × 230 cm rug: the sofa back is the wall between work and living. The bed takes the far, darkest corner, with 60 cm on both long sides, a bookcase at its foot and a wall sconce instead of a nightstand. A 75 cm round table stands 93 cm from the kitchen counter, which leaves room to open the oven. Four zones, no divider bought.
+
+### 35 m² (375 sq ft)
+
+The bed gets the corner by the window. An open bookcase, 78 cm from its foot, hides it from the front door and still lets the light through. A two-seat sofa turns its back to the bed and faces the TV. A 75 cm round table stands within reach of the kitchen, and a narrow runner lies where your feet land in the morning.
+
+### 45 m² (485 sq ft)
+
+There is room here for a queen bed behind a curtain on a ceiling track. A full sofa turns its back to the curtain, with an armchair at the end of the rug. The desk stands a meter from the foot of the bed and looks toward the window. A 90 cm round table seats two in comfort and four at a squeeze. Give each zone its own rug and its own light.
+
+### Your own studio
+
+The [room planner](/tools/room-planner/) starts from any of these. Change the walls to yours, move the furniture, and it tells you when a door hits something or a way through gets too narrow.
 
 <!-- [ADD YOUR PHOTO: your studio layout from a high corner] {file: photo-2} -->
 
@@ -124,7 +138,7 @@ A television still needs a sensible height and viewing distance in a studio — 
 - Keep the main route, from the front door to the rest of the room, **75–90 cm** wide, and every other daily route at least **60 cm**. Below 60 cm people turn sideways to pass, and the room feels cramped whatever its size.
 - Walk your real routes before committing: door to bed, bed to bathroom, kitchen to table.
 - Don't put tall furniture in front of the window — it blocks the light the whole studio depends on.
-- Make sure the front door, wardrobe doors and kitchen cupboards open fully.
+- Make sure the front door, wardrobe doors and kitchen cabinets open fully.
 
 ## Light Each Zone Separately
 

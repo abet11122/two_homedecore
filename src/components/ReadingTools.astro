@@ -93,18 +93,20 @@ const { minutes } = Astro.props;
   }
 
   // Preserve table semantics and let wide comparison tables scroll locally.
-  document.querySelectorAll<HTMLTableElement>('.reading-article table').forEach(table => {
+  document.querySelectorAll<HTMLTableElement>('.reading-article table').forEach((table, index) => {
+    // Each one is named after the section it is in, so several on a page can be told apart.
+    let before: Element | null = table;
+    while (before && !/^H[23]$/.test(before.tagName)) before = before.previousElementSibling;
+    const name = `Table ${index + 1}${before?.textContent ? `: ${before.textContent.trim()}` : ''}`;
     const wrapper = document.createElement('div');
     wrapper.className = 'reading-table';
     wrapper.setAttribute('role', 'region');
-    wrapper.setAttribute('aria-label', 'Article comparison table');
     table.before(wrapper);
     wrapper.append(table);
     const updateOverflow = () => {
       const overflowing = wrapper.scrollWidth > wrapper.clientWidth + 1;
       wrapper.tabIndex = overflowing ? 0 : -1;
-      if (overflowing) wrapper.setAttribute('aria-label', 'Article comparison table, scroll horizontally for more');
-      else wrapper.setAttribute('aria-label', 'Article comparison table');
+      wrapper.setAttribute('aria-label', overflowing ? `${name}, scroll sideways for more` : name);
     };
     if ('ResizeObserver' in window) new ResizeObserver(updateOverflow).observe(wrapper);
     updateOverflow();

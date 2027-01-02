@@ -113,7 +113,7 @@ export const guidePicks: Partial<Record<string, GuidePicks>> = {
     ],
   },
   'kitchen-open-shelving-styling': {
-    after: 'the-no-stress-open-shelving-formula',
+    after: 'how-to-arrange-them',
     items: [
       ['cuttingBoards', 'Stand a board behind everyday bowls to bring warm wood into a shelf of white ceramics.'],
       ['vases', 'Repeat one glaze across two shelves and leave the rest of the space for everyday dishes.'],

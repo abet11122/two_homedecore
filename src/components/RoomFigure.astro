@@ -1,0 +1,16 @@
+---
+/* A ready-made room inside a guide, with the way into the room planner under it. */
+import RoomPlan from './RoomPlan.astro';
+
+interface Props { room: string }
+
+const { room } = Astro.props;
+---
+
+<figure class="room-figure">
+  <RoomPlan room={room} />
+  <figcaption>
+    <span>Drawn to scale. Green is where you can walk with 60 cm (24 in) of room.</span>
+    <a href={`/tools/room-planner/#plan=${room}`}>Open this room in the planner</a>
+  </figcaption>
+</figure>

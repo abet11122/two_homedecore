@@ -4,7 +4,7 @@ description: "Where a desk fits in a home with no spare room — closet, corner,
 category: "home-office"
 tags: ["home office", "small spaces", "desk", "storage", "lighting"]
 publishDate: 2026-08-29
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "pexels-8437032"
 heroImageAlt: "A narrow wooden desk beside a window, with a laptop, a black lamp and a black chair"
 pinImage: "photo-1697809462690-57bc1601f665"
@@ -61,7 +61,7 @@ So a working office is a rectangle of roughly 100 × 135 cm. Tape it out on the 
 
 **The corner.** Corners are dead space for most furniture, so a desk there costs almost nothing in usable floor, and you get two walls for shelves.
 
-**A floating wall desk.** No legs, so the floor stays clear underneath and a small room feels less crowded. It takes real load from a monitor and leaning elbows, so it must be fixed into studs or solid masonry, not plasterboard alone.
+**A floating wall desk.** No legs, so the floor stays clear underneath and a small room feels less crowded. It takes real load from a monitor and leaning elbows, so it must be fixed into studs or solid masonry, not drywall alone.
 
 **Under the stairs.** Put the desk at the tall end and check the headroom: you want at least 100 cm above the seat. A wall light and one shelf make it a nook.
 
@@ -75,7 +75,7 @@ So a working office is a rectangle of roughly 100 × 135 cm. Tape it out on the 
 
 Small desks often mean a laptop on a low surface, which is hard on the neck.
 
-- **Screen:** an arm's length away, with its top at or slightly below eye level. A laptop stand plus a separate keyboard and mouse fixes most laptop posture.
+- **Screen:** an arm's length away, with its top at or slightly below eye level. The [Canadian Center for Occupational Health and Safety](https://www.ccohs.ca/oshanswers/ergonomics/office/monitor_positioning.html) gives 40 to 74 cm (16 to 29 in) from your eyes. A laptop stand plus a separate keyboard and mouse fixes most laptop posture.
 - **Elbows** at roughly 90° when typing, shoulders relaxed; **feet** flat, or on a footrest.
 - **Chair:** a dining chair is fine for half an hour and painful after two. If you work more than a couple of hours a day, a task chair matters more than the desk. In a small room choose one with no arms, or removable ones, so it tucks fully under.
 
@@ -120,7 +120,7 @@ Expect the top of each range for anything that adjusts, such as chairs, desks an
 
 - **Forgetting the 75 cm behind the chair.**
 - **Facing the window.** Glare all day.
-- **A floating desk fixed to plasterboard alone.** Use studs.
+- **A floating desk fixed to drywall alone.** Use studs.
 - **A dining chair for full workdays.**
 - **Cables on the floor.** Mount the power strip under the desk.
 

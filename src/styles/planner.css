@@ -1,0 +1,226 @@
+/*
+  The free planners: a question, a few sizes, a drawing to scale and an answer.
+
+  The card answers to its own width, not the window's. The same planner sits in
+  a 688px article column, on a wide /tools/ page and on a phone.
+*/
+.planner {
+  --plan-rule: #dedbd0;
+  --plan-olive: #555c43;
+  --plan-clay: #8f4728;
+  container: planner / inline-size;
+  margin-block: 38px;
+  background: #fffdf9;
+  border: 1px solid var(--plan-rule);
+  border-top: 3px solid var(--plan-olive);
+  border-radius: 3px;
+  color: #3a4135;
+  font-size: 15px;
+  line-height: 1.6;
+  scroll-margin-top: 165px;
+}
+.article > .planner { margin-block: 38px; }
+.planner:focus { outline: none; box-shadow: none; }
+.planner :where(p, ul, dl, dd, fieldset, legend) { margin: 0; padding: 0; border: 0; }
+/* The reader's "Larger text" setting, for a card whose sizes are in pixels. */
+[data-text-size='large'] > .planner { zoom: 1.12; }
+
+.planner-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 14px 24px; padding: 22px 18px 18px; }
+.planner-heading { flex: 1 1 240px; min-width: 0; }
+.planner-kicker { color: var(--plan-olive); font-size: 11px; font-weight: 600; letter-spacing: .14em; line-height: 1.5; text-transform: uppercase; }
+.planner .planner-title { margin: 7px 0 0; color: #303729; font: 500 25px/1.22 'Playfair Display', 'Playfair Fallback', Georgia, serif; letter-spacing: -.02em; }
+
+/* Two small pill groups share this: the units switch and the choices. */
+.planner-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.planner-option { position: relative; display: inline-flex; }
+.planner-option input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.planner-option span { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 13px; background: #fff; border: 1px solid #cfccbf; border-radius: 3px; color: #3a4135; font-size: 14px; line-height: 1.3; }
+.planner-option input:hover + span { border-color: var(--plan-olive); }
+.planner-option input:checked + span { background: #e8ece2; border-color: #344b3c; color: #243b2d; font-weight: 600; box-shadow: inset 0 0 0 1px #344b3c; }
+.planner-option input:focus-visible + span { outline: 2px solid #b05b38; outline-offset: 3px; }
+.planner-units { flex: none; }
+.planner-units .planner-option span { min-width: 48px; justify-content: center; }
+
+.planner-grid { display: grid; grid-template-areas: 'sheet' 'verdict' 'form' 'facts'; }
+
+/* The drawing sits on graph paper, faint enough to stay behind it. */
+.planner-sheet {
+  grid-area: sheet;
+  min-width: 0;
+  padding: 10px 8px;
+  background: #fbf8f4 linear-gradient(#e9e6db 1px, transparent 1px) 0 -1px / 20px 20px;
+  background-image: linear-gradient(#eeebe1 1px, transparent 1px), linear-gradient(90deg, #eeebe1 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: -1px -1px;
+  border-block: 1px solid var(--plan-rule);
+}
+.planner-sheet svg { display: block; width: 100%; max-width: 480px; height: auto; margin: 0 auto; }
+
+.planner-verdict { grid-area: verdict; display: flex; gap: 11px; align-items: flex-start; padding: 18px 18px 0; }
+.planner-verdict svg { flex: none; width: 24px; height: 24px; margin-top: 2px; }
+.planner .planner-headline { color: #303729; font-size: 18px; font-weight: 600; line-height: 1.4; letter-spacing: -.01em; text-wrap: balance; }
+.planner[data-tone='yes'] .planner-verdict svg { color: #344b3c; }
+.planner[data-tone='tight'] .planner-verdict svg { color: #8a5a14; }
+.planner[data-tone='no'] .planner-verdict svg { color: var(--plan-clay); }
+
+.planner-form { grid-area: form; display: grid; gap: 20px; align-content: start; min-width: 0; padding: 20px 18px; }
+.planner-field { min-width: 0; }
+.planner-field[hidden] { display: none; }
+.planner-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.planner-label { color: #303729; font-size: 15px; font-weight: 500; line-height: 1.4; }
+.planner legend.planner-label { float: left; width: 100%; margin-bottom: 8px; }
+.planner legend.planner-label + * { clear: both; }
+.planner-box { display: inline-flex; flex: none; align-items: center; background: #fff; border: 1px solid #b9b7a8; border-radius: 3px; }
+.planner-box:focus-within { border-color: #344b3c; box-shadow: 0 0 0 3px rgb(52 75 60 / .14); }
+/* 16px, or iPhones zoom the page in when the box is tapped. */
+.planner-box input { width: 62px; height: 42px; padding: 0 2px 0 8px; background: none; border: 0; color: #1f1b17; font: 500 16px/1 Inter, 'Inter Fallback', sans-serif; text-align: right; appearance: textfield; -moz-appearance: textfield; }
+.planner-box input:focus { outline: none; box-shadow: none; }
+.planner-box input::-webkit-inner-spin-button, .planner-box input::-webkit-outer-spin-button { margin: 0; appearance: none; -webkit-appearance: none; }
+/* A count has no unit after it. */
+.planner-box input:only-child { padding-right: 12px; }
+.planner-box span { min-width: 34px; padding: 0 9px 0 4px; color: #625e52; font-size: 14px; }
+/* Room sizes typed in inches are repeated in feet, under the box and in a space of their own. */
+.planner-slide { display: flex; align-items: center; gap: 12px; margin-top: 2px; }
+.planner-feet { flex: 0 0 80px; color: #625e52; font-size: 13px; line-height: 1.4; text-align: right; white-space: nowrap; }
+.planner-feet:empty { display: none; }
+.planner-range { display: block; flex: 1 1 0; width: 100%; min-width: 0; height: 32px; margin: 0; background: none; cursor: pointer; appearance: none; -webkit-appearance: none; }
+.planner-range::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(90deg, #344b3c var(--fill, 50%), #cfccbf var(--fill, 50%)); border-radius: 2px; }
+.planner-range::-moz-range-track { height: 3px; background: #cfccbf; border-radius: 2px; }
+.planner-range::-moz-range-progress { height: 3px; background: #344b3c; border-radius: 2px; }
+.planner-range::-webkit-slider-thumb { width: 22px; height: 22px; margin-top: -9.5px; background: #fffdf9; border: 2px solid #344b3c; border-radius: 50%; box-shadow: 0 1px 3px rgb(31 27 23 / .18); appearance: none; -webkit-appearance: none; }
+.planner-range::-moz-range-thumb { width: 18px; height: 18px; background: #fffdf9; border: 2px solid #344b3c; border-radius: 50%; box-shadow: 0 1px 3px rgb(31 27 23 / .18); }
+.planner-range:focus-visible { outline: 2px solid #b05b38; outline-offset: 2px; box-shadow: none; }
+.planner .planner-help { margin-top: 2px; color: #625e52; font-size: 13px; line-height: 1.5; }
+.planner .planner-limit { margin-top: 4px; color: var(--plan-clay); font-size: 13px; line-height: 1.5; }
+.planner-limit:empty { display: none; }
+
+.planner-facts { grid-area: facts; padding: 0 18px 20px; }
+.planner-stats { display: grid; gap: 0; border-top: 1px solid var(--plan-rule); }
+.planner-stats > div { padding: 12px 0; border-bottom: 1px solid var(--plan-rule); }
+.planner-stats dt { color: #625e52; font-size: 13px; line-height: 1.45; }
+.planner-stats dd { color: #303729; font-size: 17px; font-weight: 600; line-height: 1.4; }
+.planner-stats dd small { display: block; color: #625e52; font-size: 13px; font-weight: 400; line-height: 1.45; }
+.planner .planner-notes { display: grid; gap: 9px; margin-top: 16px; list-style: none; }
+.planner .planner-notes li { position: relative; margin: 0; padding-left: 18px; color: #3f4539; font-size: 15px; line-height: 1.6; }
+.planner .planner-notes li::before { content: ''; position: absolute; top: .68em; left: 2px; width: 6px; height: 6px; background: none; border: 1.5px solid #8a987d; border-radius: 50%; }
+
+.planner-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; padding: 13px 18px; border-top: 1px solid var(--plan-rule); color: #625e52; font-size: 13px; line-height: 1.5; }
+.planner .planner-foot a { display: inline-flex; align-items: center; min-height: 24px; color: #344b3c; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+
+@container planner (min-width: 560px) {
+  .planner-head { padding: 24px 26px 20px; }
+  .planner .planner-title { font-size: 28px; }
+  .planner-grid { grid-template: 'form sheet' auto 'verdict verdict' auto 'facts facts' auto / minmax(0, 1fr) minmax(0, 1.18fr); border-top: 1px solid var(--plan-rule); }
+  .planner-sheet { display: grid; align-items: start; padding: 22px 12px; border-block: 0; border-left: 1px solid var(--plan-rule); }
+  /* Beside a long list of sizes, the drawing follows down the page. */
+  .planner-sheet svg { position: sticky; top: 170px; }
+  .planner-form { padding: 22px 24px 20px 26px; }
+  .planner-verdict { padding: 20px 26px 0; border-top: 1px solid var(--plan-rule); }
+  .planner .planner-headline { font-size: 20px; }
+  .planner-facts { padding: 16px 26px 24px; }
+  .planner-stats { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 24px; }
+  .planner-stats > div { border-bottom: 0; }
+  .planner-stats { border-bottom: 1px solid var(--plan-rule); }
+  .planner-foot { padding: 14px 26px; }
+}
+@container planner (min-width: 900px) {
+  .planner-grid { grid-template: 'form sheet' auto 'verdict sheet' auto 'facts sheet' 1fr / minmax(0, 1fr) minmax(0, 1.12fr); }
+  .planner-sheet { padding: 24px; }
+  .planner-sheet svg { max-width: 560px; }
+}
+@media (max-width: 900px) {
+  .planner { scroll-margin-top: 90px; }
+  .planner-sheet svg { top: 90px; }
+}
+
+/* A ready-made room as a picture in a guide. */
+.article > .room-figure { margin-block: 28px 38px; }
+.room-figure .room-plan { padding: 14px; background: #fbf8f4; border: 1px solid #dedbd0; border-radius: 3px; }
+.room-plan svg { display: block; width: 100%; max-width: 470px; height: auto; margin: 0 auto; }
+.room-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; margin-top: 10px; color: #625e52; font-size: 14px; line-height: 1.55; }
+.room-figure figcaption a { display: inline-flex; align-items: center; min-height: 24px; color: #344b3c; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+@media print {
+  .planner { break-inside: avoid; }
+  .planner-range, .planner-units, .planner-foot { display: none; }
+}
+
+/* ------------------------------------------------------------------
+   The drawings
+
+   src/planners/draw.ts writes the shapes and names what each one is. Lines
+   keep their width when the drawing is scaled, so a phone gets the same
+   crisp 1px as a desktop.
+------------------------------------------------------------------- */
+.planner-art * { vector-effect: non-scaling-stroke; }
+.planner-art text { font: 500 13px Inter, 'Inter Fallback', Arial, sans-serif; letter-spacing: 0; }
+
+/* Rooms and walls */
+.pl-floor { fill: #fffdf9; }
+.pl-deck { fill: #f6f1e6; }
+.pl-under { fill: #efeadd; stroke: #b9b7a8; stroke-dasharray: 4 3; }
+.pl-wall { fill: #4b5140; }
+.pl-block { fill: #d9d4c4; }
+.pl-edge { fill: none; stroke: #8d927f; stroke-dasharray: 5 4; }
+.pl-hair { fill: none; stroke: #e2dccb; }
+.pl-front { fill: none; stroke: #4b5140; stroke-width: 2; }
+.pl-stud { fill: #dfe4d5; }
+.pl-stud-off { fill: #efece1; }
+
+/* What is free, and what is not */
+.pl-zone { fill: #e4eadb; stroke: #8a9b7c; stroke-dasharray: 4 3; }
+.pl-clash { fill: #f1e2da; stroke: #b05b38; stroke-dasharray: 4 3; }
+.pl-ghost { fill: none; stroke: #b05b38; stroke-dasharray: 4 3; }
+
+/* Furniture */
+.pl-wood { fill: #e6d3b8; stroke: #8a6b47; }
+.pl-soft { fill: #cfd8c2; stroke: #66754f; }
+.pl-key { fill: #fffdf9; stroke: #7d7461; }
+.pl-dark { fill: #4b5140; }
+.pl-leg { fill: none; stroke: #8a6b47; stroke-width: 2; }
+.pl-fold { fill: none; stroke: #66754f; stroke-opacity: .55; }
+.pl-frame { fill: #fffdf9; stroke: #6c5336; stroke-width: 2; }
+.pl-art { fill: #d5dec8; stroke: none; }
+.pl-glass { fill: #e6eef0; stroke: #7d8f93; }
+.pl-bar { fill: none; stroke: #7d8f93; }
+.pl-rug { fill: #ecd9cb; stroke: #b07a5b; }
+.pl-rug-in { fill: none; stroke: #b07a5b; stroke-opacity: .6; }
+.pl-pot { fill: #d9a88a; stroke: #9a5f3f; }
+.pl-leaf { fill: #7c9468; stroke: #55704a; }
+.pl-slide { fill: #e6d3b8; fill-opacity: .55; stroke: #8a6b47; stroke-dasharray: 4 3; }
+.pl-tree { fill: #8aa37c; stroke: #55704a; stroke-linejoin: round; }
+.pl-light { fill: #f5d98b; stroke: #b98a2e; }
+
+/* People, doors and marks */
+.pl-person { fill: #344b3c; }
+.pl-head { fill: #6f8569; stroke: #344b3c; }
+.pl-way { fill: none; stroke: #344b3c; stroke-width: 1.5; stroke-dasharray: 5 4; stroke-linecap: round; stroke-linejoin: round; }
+.pl-swing { fill: #f1e2da; fill-opacity: .8; stroke: #b98a73; stroke-dasharray: 3 3; }
+.pl-door { fill: none; stroke: #8a6b47; stroke-width: 3; }
+.pl-nail { fill: none; stroke: #8f4728; stroke-width: 2; stroke-linecap: round; }
+.pl-guide { fill: none; stroke: #b98a73; stroke-dasharray: 2 3; }
+
+/* Figures and words. The paper-coloured outline keeps a figure readable when a line runs behind it. */
+.pl-dim, .pl-tick { fill: none; stroke: #8f4728; }
+.pl-tick { stroke-width: 1.5; stroke-linecap: round; }
+.pl-d, .pl-t { paint-order: stroke; stroke: #fbf8f4; stroke-width: 4px; stroke-linejoin: round; }
+.planner-art .pl-d { fill: #8f4728; font-weight: 600; }
+.planner-art .pl-t { fill: #3a4135; }
+.planner-art .pl-soft-t { fill: #625e52; }
+.planner-art .pl-b { font-weight: 600; }
+.planner-art .pl-mark-yes { fill: #344b3c; font-weight: 600; }
+.planner-art .pl-mark-tight { fill: #8a5a14; font-weight: 600; }
+.planner-art .pl-mark-no { fill: #8f4728; font-weight: 600; }
+
+/* Room plans */
+.pl-walk { fill: #e4eadb; stroke: #e4eadb; stroke-linejoin: round; }
+.planner-art .pl-walk { vector-effect: none; }
+.pl-gap { fill: #fbf8f4; }
+.pl-window { fill: #e6eef0; stroke: #7d8f93; }
+.pl-partition { fill: none; stroke: #4b5140; stroke-width: 3; }
+.pl-curtain { fill: none; stroke: #66754f; stroke-width: 2; stroke-linecap: round; }
+.pl-spine { fill: none; stroke: #8a6b47; stroke-opacity: .65; }
+.pl-ring { fill: none; stroke: #7d7461; }
+.pl-outline { fill: none; stroke: none; }
+.pl-item.is-tight > .pl-outline { stroke: #b07a1f; stroke-width: 1.5; stroke-dasharray: 5 3; }
+.pl-item.is-no > .pl-outline { stroke: #b05b38; stroke-width: 2; stroke-dasharray: 5 3; }
+.planner-art .pl-name { fill: #303729; font-size: 11.5px; font-weight: 600; paint-order: stroke; stroke: #fffdf9; stroke-opacity: .75; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }

@@ -1,0 +1,94 @@
+/*
+  The room planner's own parts. The card, the drawing and the answer come from planner.css.
+
+  Phone order: plan, answer, the piece in hand, everything else. Wide: the plan
+  stays on the left while the sizes scroll on the right.
+*/
+.room-planner [hidden] { display: none !important; }
+.room-planner .planner-grid { display: grid; grid-template: 'main' 'verdict' 'form' 'facts' / minmax(0, 1fr); border-top: 0; }
+.room-main { grid-area: main; min-width: 0; }
+
+.room-planner .room-label { margin: 0; color: #303729; font: 600 15px/1.4 Inter, 'Inter Fallback', sans-serif; letter-spacing: -.01em; }
+.room-start { padding: 0 18px 20px; }
+.room-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+.room-chips:empty { display: none; }
+.room-chip, .room-actions button, .room-moves button, .room-add button, .room-done {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 13px;
+  background: #fff; border: 1px solid #cfccbf; border-radius: 3px; color: #3a4135; font: 500 14px/1.3 Inter, 'Inter Fallback', sans-serif; cursor: pointer;
+}
+.room-planner button:hover { border-color: var(--plan-olive); }
+.room-planner button:focus-visible, .room-select:focus-visible { outline: 2px solid #b05b38; outline-offset: 3px; }
+.room-planner button:disabled { border-color: #e2dfd4; color: #77746a; cursor: default; }
+.room-chip[aria-pressed='true'] { background: #e8ece2; border-color: #344b3c; color: #243b2d; font-weight: 600; box-shadow: inset 0 0 0 1px #344b3c; }
+
+/* The plan. A finger on a piece drags it; a finger on the floor still scrolls the page. */
+.room-planner .room-sheet { display: block; padding: 10px 8px; border: solid var(--plan-rule); border-width: 1px 0; user-select: none; -webkit-user-select: none; }
+.room-planner .room-sheet:focus-visible { outline: 2px solid #b05b38; outline-offset: -4px; }
+.room-planner .room-sheet svg { position: static; width: 100%; max-width: 760px; max-height: calc(max(380px, 72vh) + 55px); margin: 0 auto; }
+.room-sheet [data-i], .room-sheet [data-part] { cursor: grab; touch-action: none; }
+.room-planner[data-dragging] .room-sheet, .room-planner[data-dragging] .room-sheet * { cursor: grabbing; }
+.room-sheet [data-i] > .pl-outline { pointer-events: all; }
+.room-sheet [data-layer='over'], .room-sheet .pl-swing { pointer-events: none; }
+.room-sheet .pl-item.is-selected > .pl-outline { stroke: #243b2d; stroke-width: 2.5; stroke-dasharray: none; }
+.pl-grip { fill: none; stroke: none; pointer-events: all; }
+.room-sheet .is-selected > .pl-grip { stroke: #243b2d; stroke-width: 2; }
+
+.room-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 12px 18px; border-bottom: 1px solid var(--plan-rule); }
+.room-actions > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.room-planner .room-legend { position: relative; padding-left: 26px; color: #55584c; font-size: 13px; line-height: 1.45; }
+.room-legend::before { content: ''; position: absolute; top: .1em; left: 0; width: 17px; height: 17px; background: #e4eadb; border: 1px solid #a9b69c; border-radius: 2px; }
+.room-planner .room-shared { padding: 11px 18px; background: #e8ece2; color: #243b2d; font-size: 14px; }
+.room-planner .room-shared:empty { display: none; }
+
+.room-form { grid-area: form; display: grid; gap: 24px; align-content: start; min-width: 0; padding: 20px 18px 22px; }
+.room-form fieldset { min-width: 0; }
+.room-planner .room-hint { padding: 11px 13px; background: #f3f0e6; border-radius: 3px; color: #4f5146; font-size: 14px; line-height: 1.5; }
+.room-panel { padding: 14px; background: #f3f0e6; border: 1px solid #cfccbf; border-radius: 3px; }
+.room-panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.room-panel-head .room-label { font-size: 16px; }
+.room-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; margin-top: 9px; }
+.room-field { display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; min-width: 0; color: #4f5146; font-size: 13px; line-height: 1.4; }
+.room-field .planner-box { width: 100%; }
+.room-field .planner-box input { flex: 1 1 auto; width: 0; min-width: 0; text-align: left; padding-left: 11px; }
+.room-field .planner-box span { min-width: 0; padding-right: 10px; }
+.room-feet { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.room-select {
+  width: 100%; height: 44px; padding: 0 30px 0 11px; border: 1px solid #b9b7a8; border-radius: 3px; color: #1f1b17; font: 400 16px/1.2 Inter, 'Inter Fallback', sans-serif;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23625e52' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E") no-repeat right 11px center;
+  appearance: none; -webkit-appearance: none; cursor: pointer; text-overflow: ellipsis;
+}
+.room-moves { display: grid; grid-template-columns: repeat(4, minmax(44px, 1fr)); gap: 6px; margin-top: 14px; }
+.room-moves button { min-height: 44px; padding-inline: 6px; }
+.room-moves button:nth-child(n + 5) { grid-column: span 2; }
+.room-moves svg { width: 20px; height: 20px; }
+.room-add { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; margin-top: 10px; }
+.room-add button { min-height: 44px; padding-inline: 20px; background: #344b3c; border-color: #344b3c; color: #fff; font-weight: 600; }
+.room-planner .room-add button:hover { background: #243b2d; }
+
+@container planner (max-width: 559px) {
+  /* One row that slides sideways, so the plan stays near the top of a phone. */
+  .room-start .room-chips { flex-wrap: nowrap; margin-inline: -18px; padding: 4px 18px; overflow-x: auto; scrollbar-width: none; }
+  .room-start .room-chips::-webkit-scrollbar { display: none; }
+  .room-start .room-chip { flex: none; }
+  .room-start { padding-bottom: 14px; }
+}
+@container planner (max-width: 330px) {
+  .room-pair:has(select) { grid-template-columns: minmax(0, 1fr); }
+}
+@container planner (min-width: 560px) {
+  .room-start { padding: 0 26px 22px; }
+  .room-actions, .room-planner .room-shared { padding-inline: 26px; }
+  .room-form { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 30px; padding: 22px 26px; }
+  .room-hint, .room-panel { grid-column: 1 / -1; }
+  .room-planner .planner-verdict { border-top: 0; }
+}
+@container planner (min-width: 820px) {
+  .room-planner .planner-grid { grid-template: 'main form' auto 'verdict form' auto 'facts form' 1fr / minmax(0, 1fr) minmax(300px, 35%); border-top: 1px solid var(--plan-rule); }
+  .room-planner .room-sheet { border-top: 0; padding: 18px 12px; }
+  .room-form { grid-template-columns: minmax(0, 1fr); gap: 24px; border-left: 1px solid var(--plan-rule); }
+  .room-planner .planner-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media print {
+  .room-start, .room-form, .room-actions, .room-shared { display: none !important; }
+  .room-planner .planner-grid { display: block; }
+}

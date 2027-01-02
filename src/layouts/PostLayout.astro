@@ -11,6 +11,9 @@ import AuthorBox from '../components/AuthorBox.astro';
 import AffiliateDisclosure from '../components/AffiliateDisclosure.astro';
 import GuideProducts from '../components/GuideProducts.astro';
 import { guidePicks } from '../data/guidePicks';
+import { guidePlanners } from '../data/guidePlanners';
+import Planner from '../components/Planner.astro';
+import RoomFigure from '../components/RoomFigure.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import PostNav from '../components/PostNav.astro';
 import PinterestButton from '../components/PinterestButton.astro';
@@ -32,14 +35,35 @@ const d = post.data;
 const isNoindex = Boolean(d.noindex || d.excludeFromListings || d.hideFromSearch);
 const heroCredit = photoCredit(d.heroImage);
 
-// Insert the picks after the selected Markdown section at build time. If an
-// editor removes or renames that heading, omit both the picks and the shortcut.
-// SITE.showGuideProducts turns them off everywhere.
+/* ------------------------------------------------------------------
+   Planners, room plans and product picks
+
+   Each goes in at build time, at the end of the section its heading
+   starts. Picks are left out when their heading is gone, and
+   SITE.showGuideProducts turns them off everywhere. A planner with no
+   heading stops the build instead, so it cannot disappear unnoticed.
+------------------------------------------------------------------- */
+const slots = guidePlanners[post.id] ?? [];
 const picks = SITE.showGuideProducts ? guidePicks[post.id] : undefined;
-const article = picks ? await Astro.slots.render('default') : '';
-const section = picks ? article.indexOf(`<h2 id="${picks.after}"`) : -1;
-const nextHeading = article.indexOf('<h2 ', section + 1);
-const split = nextHeading === -1 ? article.length : nextHeading;
+const article = slots.length || picks ? await Astro.slots.render('default') : '';
+function endOfSection(id: string): number {
+  const start = article.search(new RegExp(`<h[23] id="${id}"`));
+  if (start === -1) return -1;
+  // A smaller heading ends its part at the next heading of either size.
+  const next = article.startsWith('<h2', start) ? /<h2 /g : /<h[23] /g;
+  next.lastIndex = start + 3;
+  return next.exec(article)?.index ?? article.length;
+}
+const extras = [
+  ...slots.map((slot) => {
+    const at = endOfSection(slot.after);
+    if (at === -1) throw new Error(`${post.id} has no heading "${slot.after}" for its planner (src/data/guidePlanners.ts)`);
+    return { at, slot };
+  }),
+  ...(picks ? [{ at: endOfSection(picks.after), slot: undefined }] : []),
+].filter(({ at }) => at !== -1).sort((a, b) => a.at - b.at);
+const showsPicks = extras.some(({ slot }) => !slot);
+const hasPlanner = slots.some((slot) => 'planner' in slot);
 
 const all = (await getCollection('posts')).filter(isVisiblePost).sort(
   (a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime()
@@ -154,7 +178,15 @@ const faqSchema = d.faqs?.length
         <div class="post-actions">
           <SaveIdea id={post.id} />
           <a href="#article-body" class="post-start">Start reading <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v14m-5-5 5 5 5-5"/></svg></a>
-          {section !== -1 && (
+          {hasPlanner && (
+            <a href="#planner" class="post-start post-planner">
+              <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 13.5 13.5 2.5l4 4-11 11-4-4Zm3-3 1.6 1.6m1-4.2 1.6 1.6m1-4.2 1.6 1.6" />
+              </svg>
+              Try your own sizes
+            </a>
+          )}
+          {showsPicks && (
             <a href="#shop-guide" class="post-start post-shop">
               <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                 <path d="M4 6h12l1 12H3L4 6Zm3 2V5a3 3 0 0 1 6 0v3" />
@@ -208,11 +240,17 @@ const faqSchema = d.faqs?.length
         <ReadingTools minutes={minutes} />
 
         <div class="article reading-article" id="article-body" tabindex="-1">
-          {picks ? (
+          {extras.length > 0 ? (
             <>
-              <Fragment set:html={article.slice(0, split)} />
-              {section !== -1 && <GuideProducts items={picks.items} postId={post.id} />}
-              <Fragment set:html={article.slice(split)} />
+              <Fragment set:html={article.slice(0, extras[0].at)} />
+              {extras.map(({ at, slot }, i) => (
+                <>
+                  {!slot && picks && <GuideProducts items={picks.items} postId={post.id} />}
+                  {slot && 'planner' in slot && <Planner planner={slot.planner} preset={slot.preset} title={slot.title} />}
+                  {slot && 'room' in slot && <RoomFigure room={slot.room} />}
+                  <Fragment set:html={article.slice(at, extras[i + 1]?.at)} />
+                </>
+              ))}
             </>
           ) : <slot />}
         </div>

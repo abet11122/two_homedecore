@@ -1,0 +1,194 @@
+---
+/*
+  The room planner: a plan to drag furniture around in, and what is wrong with it.
+
+  The bedroom below is finished HTML, drawn and checked when the site is built.
+  The script then makes it move, or opens the plan from a link or the last visit.
+*/
+import '../styles/planner.css';
+import '../styles/room-planner.css';
+import { facts, mark, tie } from '../planners/markup';
+import { KINDS, LIMITS, inspect } from '../planners/room/model';
+import { PRESETS, build, presetName } from '../planners/room/presets';
+import { roomSvg } from '../planners/room/draw';
+import { summary } from '../planners/room/summary';
+import { toField } from '../planners/units';
+
+const room = build(PRESETS[0], 'cm');
+const report = inspect(room, 'cm');
+const { stats, notes, alt } = summary(room, report, 'cm');
+const window = room.window!;
+
+const kinds = Object.entries(KINDS);
+const groups = [...new Set(kinds.map(([, kind]) => kind.group))];
+const WALLS = [['n', 'Top wall'], ['e', 'Right wall'], ['s', 'Bottom wall'], ['w', 'Left wall']];
+const sides = [
+  { axis: 'w', label: 'Width ↔', words: 'Width of the room, left to right', value: room.w },
+  { axis: 'd', label: 'Length ↕', words: 'Length of the room, top to bottom', value: room.d },
+];
+const pieceBoxes = [
+  { id: 'piece-w', label: 'Width' },
+  { id: 'piece-d', label: 'Depth' },
+  { id: 'piece-x', label: 'From the left wall' },
+  { id: 'piece-y', label: 'From the top wall' },
+];
+const moves = [
+  { to: 'left', label: 'Move left', d: 'M15 5l-7 7 7 7' },
+  { to: 'up', label: 'Move up', d: 'M5 15l7-7 7 7' },
+  { to: 'down', label: 'Move down', d: 'M5 9l7 7 7-7' },
+  { to: 'right', label: 'Move right', d: 'M9 5l7 7-7 7' },
+];
+---
+
+<section id="planner" class="planner room-planner" data-tone={report.tone} aria-labelledby="room-planner-title">
+  <div class="planner-head">
+    <div class="planner-heading">
+      <p class="planner-kicker">Your room</p>
+      <h2 id="room-planner-title" class="planner-title">Drag the furniture and see what gets in the way</h2>
+    </div>
+    <fieldset class="planner-units planner-options">
+      <legend class="sr-only">Units</legend>
+      <label class="planner-option"><input type="radio" name="room-unit" value="cm" checked autocomplete="off" /><span>cm</span></label>
+      <label class="planner-option"><input type="radio" name="room-unit" value="in" autocomplete="off" /><span>in</span></label>
+    </fieldset>
+  </div>
+
+  <div class="room-start" role="group" aria-labelledby="room-start-title">
+    <p id="room-start-title" class="room-label">Start with</p>
+    <div class="room-chips">
+      {PRESETS.map((preset) => (
+        <button type="button" class="room-chip" data-do="preset" data-preset={preset.id} aria-pressed={String(preset === PRESETS[0])}>
+          {presetName(preset, 'cm') === presetName(preset, 'in') ? preset.name : (
+            <Fragment><span data-only="cm">{presetName(preset, 'cm')}</span><span data-only="in" hidden>{presetName(preset, 'in')}</span></Fragment>
+          )}
+        </button>
+      ))}
+      <button type="button" class="room-chip" data-do="preset" data-preset="empty" aria-pressed="false">Empty room</button>
+    </div>
+  </div>
+
+  <div class="planner-grid">
+    <div class="room-main">
+      <div class="planner-sheet planner-art room-sheet" tabindex="0" role="group" aria-label="Room plan. Pick a piece of furniture, then move it with the arrow keys." set:html={roomSvg(room, report, alt, { unit: 'cm' })} />
+      <div class="room-actions">
+        <p class="room-legend">Green: where you can walk with <span data-wide>60 cm</span> of room</p>
+        <div>
+          <button type="button" data-do="undo" disabled>Undo</button>
+          <button type="button" data-do="share">Copy link</button>
+          <button type="button" data-do="print">Print</button>
+        </div>
+      </div>
+      <p class="room-shared" role="status" data-shared></p>
+    </div>
+
+    <div class="planner-verdict">
+      <span class="planner-mark" set:html={mark(report.tone)} />
+      <p class="planner-headline">{tie(report.headline)}</p>
+    </div>
+
+    <form class="room-form" autocomplete="off" novalidate>
+      <p class="room-hint" data-hint>Drag the furniture, the door or the window. To change a size, pick a piece first.</p>
+      <div class="room-panel" data-panel hidden>
+        <div class="room-panel-head">
+          <h3 class="room-label" data-name></h3>
+          <button type="button" class="room-done" data-do="done">Done</button>
+        </div>
+        <div class="room-pair">
+          {pieceBoxes.map(({ id, label }) => (
+            <label class="room-field">
+              <span>{label}<span class="sr-only">, in <span data-word>centimeters</span></span></span>
+              <span class="planner-box"><input type="number" name={`room-${id}`} inputmode="decimal" step="any" autocomplete="off" /><span aria-hidden="true" data-suffix>cm</span></span>
+            </label>
+          ))}
+        </div>
+        <div class="room-moves">
+          {moves.map(({ to, label, d }) => (
+            <button type="button" data-do={to} aria-label={label}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={d} /></svg></button>
+          ))}
+          <button type="button" data-do="turn">Turn</button>
+          <button type="button" data-do="remove">Remove</button>
+        </div>
+      </div>
+
+      <fieldset>
+        <legend class="room-label">Furniture</legend>
+        <div class="room-chips" data-pieces></div>
+        <p class="planner-help" data-none hidden>Nothing in the room yet.</p>
+        <div class="room-add">
+          <select name="room-add" class="room-select" aria-label="Piece to add" autocomplete="off">
+            {groups.map((group) => (
+              <optgroup label={group}>
+                {kinds.filter(([, kind]) => kind.group === group).map(([id, kind]) => <option value={id}>{kind.name}</option>)}
+              </optgroup>
+            ))}
+          </select>
+          <button type="button" data-do="add">Add</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="room-label">Room</legend>
+        <div class="room-pair">
+          {sides.map(({ axis, label, words, value }) => (
+            <div class="room-field">
+              <span aria-hidden="true">{label}</span>
+              <span class="planner-box" data-only="cm"><input type="number" name={`room-${axis}`} inputmode="decimal" step="any" min={LIMITS.room[0]} max={LIMITS.room[1]} value={toField(value, 'cm')} aria-label={`${words}, in centimeters`} autocomplete="off" /><span aria-hidden="true">cm</span></span>
+              <span class="room-feet" data-only="in" hidden>
+                <span class="planner-box"><input type="number" name={`room-${axis}-ft`} inputmode="numeric" step="1" aria-label={`${words}, feet`} autocomplete="off" /><span aria-hidden="true">ft</span></span>
+                <span class="planner-box"><input type="number" name={`room-${axis}-in`} inputmode="numeric" step="1" aria-label={`${words}, and inches`} autocomplete="off" /><span aria-hidden="true">in</span></span>
+              </span>
+            </div>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="room-label">Door</legend>
+        <div class="room-pair">
+          <label class="room-field"><span>In the</span>
+            <select name="room-door-side" class="room-select" autocomplete="off">{WALLS.map(([side, name]) => <option value={side} selected={side === room.door.side}>{name}</option>)}</select>
+          </label>
+          <label class="room-field"><span>Opens</span>
+            <select name="room-door-opens" class="room-select" autocomplete="off"><option value="in" selected>Into the room</option><option value="out">Out, or slides</option></select>
+          </label>
+          <label class="room-field"><span><span data-from="door">From the left corner</span><span class="sr-only">, in <span data-word>centimeters</span></span></span>
+            <span class="planner-box"><input type="number" name="room-door-at" inputmode="decimal" step="any" value={toField(room.door.at, 'cm')} autocomplete="off" /><span aria-hidden="true" data-suffix>cm</span></span>
+          </label>
+          <label class="room-field"><span>Door width<span class="sr-only">, in <span data-word>centimeters</span></span></span>
+            <span class="planner-box"><input type="number" name="room-door-size" inputmode="decimal" step="any" value={toField(room.door.size, 'cm')} autocomplete="off" /><span aria-hidden="true" data-suffix>cm</span></span>
+          </label>
+          <label class="room-field"><span>Hinges</span>
+            <select name="room-door-hinge" class="room-select" autocomplete="off"><option value="start" selected={room.door.hinge === 'start'}>On the left</option><option value="end" selected={room.door.hinge === 'end'}>On the right</option></select>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="room-label">Window</legend>
+        <div class="room-pair">
+          <label class="room-field"><span>In the</span>
+            <select name="room-window-side" class="room-select" autocomplete="off">{WALLS.map(([side, name]) => <option value={side} selected={side === window.side}>{name}</option>)}<option value="none">No window</option></select>
+          </label>
+          <label class="room-field" data-window><span>Window width<span class="sr-only">, in <span data-word>centimeters</span></span></span>
+            <span class="planner-box"><input type="number" name="room-window-size" inputmode="decimal" step="any" value={toField(window.size, 'cm')} autocomplete="off" /><span aria-hidden="true" data-suffix>cm</span></span>
+          </label>
+          <label class="room-field" data-window><span><span data-from="window">From the top corner</span><span class="sr-only">, in <span data-word>centimeters</span></span></span>
+            <span class="planner-box"><input type="number" name="room-window-at" inputmode="decimal" step="any" value={toField(window.at, 'cm')} autocomplete="off" /><span aria-hidden="true" data-suffix>cm</span></span>
+          </label>
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="planner-facts" set:html={facts(stats, notes)} />
+  </div>
+
+  <p class="sr-only" role="status" data-say></p>
+  <p class="planner-foot"><span>Drawn to scale. The plan stays on your device, unless you copy the link and share it.</span></p>
+  <noscript><p class="planner-foot">Turn on JavaScript to move the furniture. The plan above is one bedroom that works.</p></noscript>
+</section>
+
+<script>
+  import { mount } from '../planners/room/client';
+  const root = document.querySelector<HTMLElement>('.room-planner');
+  if (root) mount(root);
+</script>

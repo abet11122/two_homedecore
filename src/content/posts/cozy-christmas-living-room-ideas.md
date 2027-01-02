@@ -4,7 +4,7 @@ description: "Cozy Christmas living room ideas: tree placement and lights, garla
 category: seasonal
 tags: ["christmas decor", "living rooms", "cozy home", "seasonal decorating", "holiday decor"]
 publishDate: 2026-10-04
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "pexels-34890779"
 heroImageAlt: "A brown leather sofa beside a lit Christmas tree, with wrapped presents below and framed pictures on a dark wall"
 pinImage: "photo-1543589077-47d81606c1bf"
@@ -23,7 +23,7 @@ faqs:
   - q: "How many lights do I need for a Christmas tree?"
     a: "A common rule is about 100 mini lights per 30 cm (1 ft) of tree height, so a 180 cm (6 ft) tree takes around 600. For a softer look, use fewer; for a dense glow, up to 150 per 30 cm. Wrap from the trunk outwards along each branch, not just around the outside."
   - q: "Where should the Christmas tree go in a living room?"
-    a: "Where you can see it from the main seating, out of the walkway, near a socket, and at least 1 meter (3 ft) from radiators, heaters and fireplaces. A corner or the space beside a window often works. Don't block the TV, doors or escape routes."
+    a: "Where you can see it from the main seating, out of the walkway, near an outlet, and at least 1 meter (3 ft) from radiators, heaters and fireplaces. A corner or the space beside a window often works. Don't block the TV, doors or escape routes."
   - q: "How tall should my Christmas tree be?"
     a: "Leave 15–30 cm (6–12 in) between the tree top and the ceiling for the topper and the stand. With a standard 240 cm (8 ft) ceiling, a 180–210 cm (6–7 ft) tree fits well."
   - q: "How do I make my living room cozy for Christmas?"
@@ -44,11 +44,11 @@ This guide is for the main living room. For a whole small apartment, see [small-
 
 - Visible from the main seating.
 - Out of the walkway and away from doors.
-- At least 1 m (3 ft) from radiators, heaters and fireplaces.
-- Near a socket, so no cable runs across the floor.
+- At least 1 m (3 ft) from radiators, heaters and fireplaces, which is the [US Fire Administration's](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/holiday/) distance.
+- Near an outlet, so no cable runs across the floor.
 - Not blocking the TV or a window you open.
 
-A corner or the space beside a window usually works best. Measure the spot's width: a full tree is often 100–130 cm wide at the base, a slim one 60–75 cm.
+A corner or the space beside a window usually works best. Measure the spot's width: a full tree is often 110–130 cm wide at the base, a slim one 70–85 cm.
 
 ### 2. Size it to the ceiling
 
@@ -70,7 +70,7 @@ Two or three colors look more considered than every ornament you own. Put your s
 
 ### 5. Look after a real tree
 
-Cut 2–3 cm off the trunk before putting it in the stand, fill it with water straight away, and check every day. A fresh tree can drink a liter or more a day in the first week. When needles fall at a touch, it's time to take it down.
+Cut a slice about 6 mm (¼ in) thick off the base before the tree goes in the stand. [Penn State Extension](https://extension.psu.edu/caring-for-your-cut-christmas-tree) says that is enough. Fill the stand with water straight away and check it every day: [NC State Extension](https://jackson.ces.ncsu.edu/news/christmas-tree-care-8) reckons on about a quart (1 liter) a day for each inch of trunk. When needles fall at a touch, it's time to take it down.
 
 <!-- [ADD YOUR PHOTO: your tree close up, showing the lights and ornaments] {file: photo-2} -->
 
@@ -100,7 +100,7 @@ On a mantel or shelf, a garland should be about 1.5 times the surface's length i
 
 ### 11. Use real greenery for scent
 
-Fir, pine, cedar and eucalyptus branches in a tall vase or along a shelf bring the smell of Christmas. Keep them in water and away from heat. Keep holly, mistletoe and poinsettias away from pets.
+Fir, pine, cedar and eucalyptus branches in a tall vase or along a shelf bring the smell of Christmas. Keep them in water and away from heat. Keep holly and mistletoe away from pets: both upset the stomach, and mistletoe can affect the heart. Poinsettia is milder, but it still irritates ([ASPCA](https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips)).
 
 ### 12. Hang a wreath inside
 
@@ -129,7 +129,7 @@ Everything sits on the tray, so the whole display lifts off in one go when the t
 
 Nothing over about 30 cm, or it blocks faces across the sofa and the view of the TV. How the three heights are arranged depends on the shape of the table, because it is seen from different sides:
 
-- **Rectangular table:** group off-center. Tall piece towards one end of the tray, medium piece beside it, fillers in the gaps. It is mostly seen from the sofa, and an uneven group looks more natural than a symmetrical row.
+- **Rectangular table:** group off-center. Tall piece toward one end of the tray, medium piece beside it, fillers in the gaps. It is mostly seen from the sofa, and an uneven group looks more natural than a symmetrical row.
 - **Round table or ottoman:** it is seen from every side, so build to the middle instead. Tallest piece in the center, the rest stepping down evenly around it. A 30–40 cm wreath laid flat with a lantern in its middle does this in one move.
 
 Three trays that follow those rules: a wooden tray with a 25 cm faux fir, an LED pillar and pinecones; a brass tray with a glass hurricane, a bowl of red and gold ornaments and faux holly; a woven tray with clementines, dried orange slices and cinnamon sticks tied with ribbon.
@@ -141,7 +141,7 @@ Three trays that follow those rules: a wooden tray with a 25 cm faux fir, an LED
 
 ### 15. LED candles on a table people use
 
-A coffee table sits at elbow and sleeve height, within reach of children and pets. LED candles with a warm flicker look almost the same from across the room. If you use a real flame, put it in a heavy holder or a glass hurricane, keep 30 cm between the flame and greenery, paper or fabric, and put it out whenever you leave the room. A small basket under the table keeps remotes and chargers off the tray.
+A coffee table sits at elbow and sleeve height, within reach of children and pets. LED candles with a warm flicker look almost the same from across the room. If you use a real flame, put it in a heavy holder or a glass hurricane, keep 30 cm (12 in) between the flame and anything that burns, as the [US Fire Administration](https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/candle/) advises, and put it out whenever you leave the room. A small basket under the table keeps remotes and chargers off the tray.
 
 ## Textiles
 

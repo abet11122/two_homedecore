@@ -4,7 +4,7 @@ description: "Small balcony decor planned by depth: railing tables, folding seat
 category: "outdoor"
 tags: ["outdoor", "balcony", "small spaces", "privacy", "renter-friendly"]
 publishDate: 2026-08-25
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "photo-1486484290742-0ce4eb743a34"
 pinImage: "photo-1486484290742-0ce4eb743a34"
 featured: false
@@ -23,7 +23,7 @@ faqs:
   - q: "What is the best balcony privacy screen for wind?"
     a: "Something the wind can pass through. Slatted screening, privacy mesh and woven willow all let air move, while a solid panel acts as a sail and puts real force on whatever holds it. On an exposed balcony, a permeable screen that is properly tied on will outlast a solid one."
   - q: "How do you get privacy on a balcony without drilling?"
-    a: "Use weight instead of fixings: tall planters along the overlooked edge, a freestanding screen with a heavy base, or an outdoor curtain on a tension rod between two walls. Screen only the side you are overlooked from, at seated eye level, which is usually 120–150 cm."
+    a: "Use weight instead of screws: tall planters along the overlooked edge, a freestanding screen with a heavy base, or an outdoor curtain on a tension rod between two walls. Screen only the side you are overlooked from, at seated eye level, which is usually 120–150 cm."
   - q: "How do I decorate a rental balcony without damaging it?"
     a: "Choose things that clip, hook, click together or stand: interlocking deck tiles, hook-over planters and tables, cable-tied screening, tension rods and freestanding furniture. Check the lease before attaching anything to the railing, and photograph the balcony before you start."
 ---
@@ -44,7 +44,8 @@ Measure from the building wall to the inside of the railing, then subtract the 6
 | Balcony depth | What fits |
 | --- | --- |
 | Under 90 cm (3 ft) | Standing room. A railing table, railing planters and lights; no floor seating |
-| 90–120 cm (3–4 ft) | One folding chair or a 30–35 cm bench against the wall |
+| 90–105 cm (3–3½ ft) | A 30–35 cm bench against the wall, or a low shelf |
+| 105–120 cm (3½–4 ft) | One folding chair |
 | 120–150 cm (4–5 ft) | Two folding chairs and a 50–60 cm round table, if everything folds |
 | Over 150 cm (5 ft) | A bistro set, or a small bench with storage inside |
 
@@ -64,17 +65,17 @@ Then the walls: a fold-down wall table that lies flat when not in use, a hook fo
 
 Bare concrete is what makes a balcony feel like a ledge. **Interlocking deck tiles**, usually 30 × 30 cm, click together over it and lift out when you move. A polypropylene outdoor rug handles rain and marks out the seating area.
 
-Leave the drain and the drainage gaps at the base of the railing clear. Most balconies slope slightly towards one, and covering it causes pooling on your floor or a stream onto the balcony below.
+Leave the drain and the drainage gaps at the base of the railing clear. Most balconies slope slightly toward one, and covering it causes pooling on your floor or a stream onto the balcony below.
 
 <!-- [ADD YOUR PHOTO: your railing table or folding seating set up] {file: photo-2} -->
 
 ## Privacy: screen for the wind, not the view
 
-A balcony is the most exposed part of a home, and a **solid screen is a sail**. In a gust it catches the wind rather than deflecting it, and the force goes straight into whatever holds it. That is why so many balcony privacy projects end up on the floor, or on the pavement below.
+A balcony is the most exposed part of a home, and a **solid screen is a sail**. In a gust it catches the wind rather than deflecting it, and the force goes straight into whatever holds it. That is why so many balcony privacy projects end up on the floor, or on the sidewalk below.
 
 **Permeable screening lets air through and stays put.** It looks a little less solid; on an exposed balcony that is the whole trade.
 
-Before buying, stand on the balcony and work out where you are actually overlooked from. It is usually one neighbor or the flats opposite, not every side. Then sit down: **seated eye level is what matters**, because that is how a balcony gets used. A screen of 120–150 cm usually does it. Screening to standing height takes more material, more wind load and more light.
+Before buying, stand on the balcony and work out where you are actually overlooked from. It is usually one neighbor or the apartments opposite, not every side. Then sit down: **seated eye level is what matters**, because that is how a balcony gets used. A screen of 120–150 cm usually does it. Screening to standing height takes more material, more wind load and more light.
 
 | Option | Wind | Fixing | Lasts |
 | --- | --- | --- | --- |
@@ -83,20 +84,20 @@ Before buying, stand on the balcony and work out where you are actually overlook
 | Tall planters of grasses or bamboo | Permeable | None, held by weight | As long as you water them |
 | Freestanding slatted screen | Mostly permeable | None, weighted base | Years; bring it in before storms |
 | Outdoor curtain on a tension rod | Catches wind | Between two solid walls | Tie it back in wind |
-| Solid panel | A sail | Needs a rated fixing | Not on an exposed balcony |
+| Solid panel | A sail | Needs hardware rated for wind | Not on an exposed balcony |
 
-Use UV-stable cable ties, more of them than seems necessary, and check every fixing at the start of each season. Overlooked from above? Only a parasol or a sail shade deals with that, and either must come down before strong wind is forecast.
+Use UV-stable cable ties, more of them than seems necessary, and check every one at the start of each season. Overlooked from above? Only a parasol or a sail shade deals with that, and either must come down before strong wind is forecast.
 
 **Read the lease first.** Many leases and building rules restrict anything attached to a railing or exterior wall, for structural, fire or appearance reasons. Get permission in writing, and photograph the railing before anything goes on it. Where nothing can be attached, planters and a weighted freestanding screen are the renter's answer.
 
 ## Weight and building rules
 
-Balconies are built for a certain load, and that varies with the building's age and design. Before adding anything heavy, ask the landlord or building manager about limits and about rules on screens, planters and barbecues.
+Balconies are built for a certain load, and that varies with the building's age and design. Before adding anything heavy, ask the landlord or building manager about limits and about rules on screens, planters and grills.
 
-- **Wet soil weighs about 1–1.5 kg per liter.** A 50-liter planter can weigh 60 kg or more after watering.
+- **Wet soil weighs about 1.1–1.4 kg per liter.** That is the 70 to 90 lb per cubic foot that [Rutgers Cooperative Extension](https://extension.rutgers.edu/fs812) gives for wet potting mix, so a 50-liter planter holds 56 to 72 kg after watering.
 - **Heavy pots go against the building wall**, not at the outer edge or on the railing.
 - **Use lightweight potting mix** and plastic or fiberglass pots for anything large. The [RHS container guide](https://www.rhs.org.uk/container-gardening/growing-plants-in-containers) notes that plastic is lighter than terracotta and holds moisture better.
-- **No open flames or charcoal barbecues** where building or fire rules prohibit them, which many apartment buildings do.
+- **No grill.** The [US Fire Administration](https://www.usfa.fema.gov/prevention/outdoor-fires/) says not to store or use one on a porch or balcony, and many apartment buildings ban open flames outright.
 
 Which plants survive balcony wind, how often containers need water, and how to stop runoff dripping on the neighbor below are covered in [balcony container garden ideas](/post/balcony-container-garden-ideas/). One check before buying anything green: count the hours of direct sun. A north-facing balcony in the northern hemisphere is a shade garden.
 

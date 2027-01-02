@@ -1,10 +1,10 @@
 ---
 title: "Small Apartment Organization: Find the Storage You Already Have"
-description: "Small apartment organization in order: a drop zone at the door, then six hidden spaces most flats waste, measured — about 690 liters in a typical one-bedroom."
+description: "Small apartment organization in order: a drop zone at the door, then six hidden spaces most apartments waste, measured — about 690 liters in a typical one-bedroom."
 category: small-spaces
 tags: ["small apartment", "organization", "storage", "small spaces", "decluttering"]
 publishDate: 2026-09-13
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "pexels-8581052"
 heroImageAlt: "Two lined woven baskets side by side on a white shelf above a drawer"
 pinImage: "pexels-8581052"
@@ -13,13 +13,13 @@ keyTakeaways:
   - "Start at the front door, where clutter enters: hooks, one place for keys, one for post, a fixed number of shoes."
   - "Six hidden spaces — under the bed and sofa, wardrobe tops, above and behind doors, narrow gaps — add up to about 690 liters in a typical one-bedroom."
   - "Store by how often you use things: daily between hip and shoulder height, seasonal at the top of the wardrobe."
-  - "Measure every gap at its narrowest point, including skirting boards, hoses and cables."
+  - "Measure every gap at its narrowest point, including baseboards, hoses and cables."
   - "A ten-minute evening reset and one-in, one-out keep it working after the first weekend."
 faqs:
   - q: "How do I organize a small apartment with no storage?"
     a: "Use the space you don't normally count: under the bed (often 15–18 cm), the top of wardrobes, above doors, the backs of doors, and narrow gaps beside the fridge or sofa. In a typical one-bedroom those add up to roughly 690 liters, more than half a two-door wardrobe. Then choose furniture that stores, like an ottoman or a bed with drawers."
   - q: "Where should I start organizing a small apartment?"
-    a: "At the front door, because that's where clutter enters. Set up hooks, one place for keys, one for post and a fixed number of shoes per person. Then move to the kitchen counter, then the main living surface. Fixing one zone at a time works better than trying to do the whole flat in a weekend."
+    a: "At the front door, because that's where clutter enters. Set up hooks, one place for keys, one for mail and a fixed number of shoes per person. Then move to the kitchen counter, then the main living surface. Fixing one zone at a time works better than trying to do the whole apartment in a weekend."
   - q: "What is the best storage furniture for a small apartment?"
     a: "A storage ottoman (seat, footrest and blanket box in one), a bed with drawers or a lift-up base, a slim console of 25–35 cm deep by the door, and a tall, narrow bookcase anchored to the wall. Each does two jobs in one footprint."
   - q: "Where should seasonal things go in a small apartment?"
@@ -28,9 +28,9 @@ faqs:
     a: "Give everything one home, run a ten-minute reset each evening so surfaces are clear and things are back in their zones, and follow one in, one out: when something new comes in, something old leaves. Small spaces fill up fast without a rule."
 ---
 
-Small apartments are rarely short of storage space. They are short of storage that has been *counted*. Start at the front door, where clutter comes in, then measure the six places most flats leave empty — under the bed and sofa, the tops of wardrobes, above and behind doors, and the narrow gaps beside furniture. In a typical one-bedroom those add up to roughly 690 liters, more than half a two-door wardrobe, before you buy a single piece of furniture.
+Small apartments are rarely short of storage space. They are short of storage that has been *counted*. Start at the front door, where clutter comes in, then measure the six places most apartments leave empty — under the bed and sofa, the tops of wardrobes, above and behind doors, and the narrow gaps beside furniture. In a typical one-bedroom those add up to roughly 690 liters, more than half a two-door wardrobe, before you buy a single piece of furniture.
 
-This guide is written for a studio or one-bedroom of around 35–55 m² (375–600 sq ft). It works through the flat in the order that helps most.
+This guide is written for a studio or one-bedroom of around 35–55 m² (375–600 sq ft). It works through the apartment in the order that helps most.
 
 <!-- [ADD YOUR PHOTO: your main living space before organizing] {file: photo-1} -->
 
@@ -40,11 +40,11 @@ Buying storage before decluttering is the most common reason systems fail. You e
 
 Work one zone at a time, starting at the door. Empty the zone, sort what was there into keep, move and let go, then measure the space. Only then choose a storage solution, and live with it for a week before moving to the next zone.
 
-While you sort, give every category exactly one home: chargers, batteries, scissors, tape, spare keys, medicine, paperwork. A single drawer with dividers beats six random places, because everyone in the flat knows where to look and where to put it back.
+While you sort, give every category exactly one home: chargers, batteries, scissors, tape, spare keys, medicine, paperwork. A single drawer with dividers beats six random places, because everyone in the home knows where to look and where to put it back.
 
 ## Step 1: The drop zone at the door
 
-Everything that clutters a flat comes in through the front door. Four things need a fixed place within arm's reach of it:
+Everything that clutters an apartment comes in through the front door. Four things need a fixed place within arm's reach of it:
 
 - **Coats and bags:** a screwed-in hook rail at around 165 cm for adults, one or two hooks per person. Adhesive hooks fail under a winter coat.
 - **Keys:** one hook or one small dish, used every time.
@@ -74,12 +74,12 @@ For comparison, a two-door wardrobe of 100 × 55 × 200 cm is about 1,100 liters
 - **Under the bed:** measure at the lowest point of the frame, not the middle. Many beds have 15–18 cm; 10–15 cm bed risers add more if the frame is stable on them.
 - **Wardrobe tops:** leave about 5 cm above the boxes so the lids lift off, and check you can reach them from a step stool.
 - **Behind doors:** check the over-door hooks suit the door's thickness, usually 35–45 mm, and that the loaded rack still lets the door close. Felt pads stop it rattling.
-- **Narrow gaps:** measure at the narrowest point, including skirting boards, hoses and cables. Gaps of 12–25 cm turn up beside the fridge, the washing machine, the bed and the sofa.
+- **Narrow gaps:** measure at the narrowest point, including baseboards, hoses and cables. Gaps of 12–25 cm turn up beside the fridge, the washing machine, the bed and the sofa.
 - **Above doors:** fix the shelf into studs or the header above the frame, and keep it to light things that wouldn't hurt anyone if they fell.
 
 <figure class="article-figure">
-  <img src="/images/posts/small-apartment-organization-ideas/illustration-1.webp" srcset="/images/posts/small-apartment-organization-ideas/illustration-1-480.webp 480w, /images/posts/small-apartment-organization-ideas/illustration-1-960.webp 960w, /images/posts/small-apartment-organization-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A thick green arrow spans the gap between the continuous skirting board and the side of a front-facing fridge." />
-  <figcaption><span>Measure from the skirting board to the fridge where the gap is narrowest.</span><small>Illustration made with AI</small></figcaption>
+  <img src="/images/posts/small-apartment-organization-ideas/illustration-1.webp" srcset="/images/posts/small-apartment-organization-ideas/illustration-1-480.webp 480w, /images/posts/small-apartment-organization-ideas/illustration-1-960.webp 960w, /images/posts/small-apartment-organization-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A thick green arrow spans the gap between the continuous baseboard and the side of a front-facing fridge." />
+  <figcaption><span>Measure from the baseboard to the fridge where the gap is narrowest.</span><small>Illustration made with AI</small></figcaption>
 </figure>
 
 <!-- [ADD YOUR PHOTO: a narrow gap or above-door shelf you turned into storage] {file: photo-2} -->
@@ -91,7 +91,7 @@ Space in the wrong place is almost as bad as no space. Match each item to a heig
 | How often | Where it goes | Examples |
 | --- | --- | --- |
 | Daily | Between hip and shoulder height, in the zone where it's used | Keys, chargers, everyday mugs, today's clothes |
-| Weekly | Low cupboards, backs of doors, the gap cart | Cleaning supplies, laundry, board games |
+| Weekly | Low cabinets, backs of doors, the gap cart | Cleaning supplies, laundry, board games |
 | Monthly | Under the bed and sofa | Spare bedding, wrapping paper, the toolbox |
 | Seasonal | Wardrobe tops, above-door shelves | Winter coats in summer, decorations, suitcases |
 
@@ -102,7 +102,7 @@ A suitcase on a wardrobe top is itself storage: keep the off-season clothes insi
 When you do buy furniture, make every piece do two jobs in one footprint.
 
 - **A storage ottoman.** A footrest, extra seat and blanket box in one. A 45 × 45 cm cube by the sofa, or a bench-style ottoman at the foot of the bed.
-- **A bed with storage.** Drawers suit clothes you reach for weekly; a lift-up base holds more but means lifting the mattress, so it suits seasonal things. Either can replace a chest of drawers.
+- **A bed with storage.** Drawers suit clothes you reach for weekly; a lift-up base holds more but means lifting the mattress, so it suits seasonal things. Either can replace a dresser.
 - **A slim console, 25–35 cm deep,** behind the sofa or by the door, with drawers for remotes, chargers and post.
 - **A tall, narrow bookcase.** At 180–200 cm tall and 40–60 cm wide it uses very little floor. Baskets on the lower shelves hide what you don't want on display. Anchor it to the wall with the anti-tip kit.
 
@@ -116,7 +116,7 @@ A studio still has distinct activities: coming in, cooking, eating, relaxing, sl
 
 **Keep the big surfaces mostly clear.** The kitchen counter, dining table and coffee table are what you see most. Each gets a few things on one tray, and nothing else.
 
-**A ten-minute evening reset.** Dishes in the sink or dishwasher, post sorted, shoes on the rack, surfaces cleared, everything back in its zone.
+**A ten-minute evening reset.** Dishes in the sink or dishwasher, mail sorted, shoes on the rack, surfaces cleared, everything back in its zone.
 
 **One in, one out.** When something new comes in, something old leaves. In a small space this rule does more than any organizer.
 

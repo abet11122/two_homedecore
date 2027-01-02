@@ -11,7 +11,7 @@ export const prerender = true;
   eyebrow="Legal"
   description={`How ${SITE.name} collects, uses and protects your information.`}
   lede="What this site stores in your browser and what outside services may receive."
-  updated="January 1, 2027"
+  updated="January 2, 2027"
 >
   <p>
     This policy explains how {SITE.name} ("we", "us") handles information when you visit{' '}
@@ -30,7 +30,8 @@ export const prerender = true;
     </li>
     <li>
       <strong>Saved ideas and reading preferences.</strong> The save buttons and text-size control
-      store post IDs and your selected text size in your browser's local storage. This information
+      store post IDs and your selected text size in your browser's local storage. The planners store
+      your choice of inches or centimeters there, and your last room plan. This information
       stays in that browser and is not sent to us. You can clear it through your browser settings.
     </li>
     <li>
@@ -42,6 +43,7 @@ export const prerender = true;
       <strong>Outside services.</strong> The site loads a Google Analytics 4 tag to measure visits.
       In the EEA, the UK and Switzerland it sets no analytics cookies until you agree, though Google
       may still receive limited signals; elsewhere it uses cookies to count visits and page views.
+      It also counts which planners are used, without the sizes you type in.
       The site uses Google AdSense on some pages. When ads are served, Google and its partners may use
       cookies or similar technologies as described below. The site also loads Pinterest's sharing script;
       Pinterest may process information under its own{' '}
@@ -86,7 +88,7 @@ export const prerender = true;
     services it uses may set the following:
   </p>
   <ul>
-    <li><strong>Strictly necessary / local storage</strong> — your saved ideas and text-size choice, kept only in your browser.</li>
+    <li><strong>Strictly necessary / local storage</strong> — your saved ideas, text-size choice, planner units and last room plan, kept only in your browser.</li>
     <li><strong>Analytics (Google Analytics 4)</strong> — cookies such as <code>_ga</code> that measure visits and page views, only where analytics storage is permitted.</li>
     <li><strong>Advertising (Google AdSense and its partners)</strong> — cookies such as <code>__gads</code>, <code>__gpi</code> and <code>IDE</code> used to serve, cap, measure and, where permitted, personalise ads.</li>
     <li><strong>Pinterest</strong> — cookies set by Pinterest's save-button script.</li>
@@ -152,8 +154,8 @@ export const prerender = true;
   <h2>Retention and security</h2>
   <p>
     We retain direct email messages for as long as needed to handle the conversation and meet our
-    legal obligations. Saved ideas and reading preferences remain in your browser until you clear
-    its local storage. The site is served over HTTPS. No method of transmission over the internet
+    legal obligations. Saved ideas, reading preferences and room plans remain in your browser until you
+    clear its local storage. The site is served over HTTPS. No method of transmission over the internet
     is completely secure, and we cannot guarantee absolute security.
   </p>
   <h2>Children</h2>

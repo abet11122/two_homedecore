@@ -1,0 +1,19 @@
+---
+/* One ready-made room as a picture, checked by the same rules as the planner. */
+import '../styles/planner.css';
+import { inspect } from '../planners/room/model';
+import { build, preset } from '../planners/room/presets';
+import { roomSvg } from '../planners/room/draw';
+import { summary } from '../planners/room/summary';
+
+interface Props { room: string }
+
+const known = preset(Astro.props.room);
+if (!known) throw new Error(`There is no ready-made room called "${Astro.props.room}"`);
+const room = build(known, 'cm');
+const report = inspect(room, 'cm');
+// A plan shown as an example has to work.
+if (report.tone !== 'yes') throw new Error(`The room "${known.id}" has a problem: ${report.issues.map((issue) => issue.text).join(' ')}`);
+---
+
+<div class="planner-art room-plan" set:html={roomSvg(room, report, summary(room, report, 'cm').alt, { unit: 'cm' })} />

@@ -4,7 +4,7 @@ description: "Small bedroom ideas that look expensive and feel cozy: warm light 
 category: "bedroom"
 tags: ["small bedrooms", "bedroom decor", "cozy bedroom", "lighting", "small spaces"]
 publishDate: 2026-09-02
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "photo-1615874959474-d609969a20ed"
 pinImage: "photo-1499916078039-922301b0eb9b"
 featured: false
@@ -48,7 +48,7 @@ Check the box for the color temperature: **2700K** is standard warm white, **220
 
 ### 3. Move bedside lights onto the wall
 
-If the bedside tables are small or missing, plug-in wall sconces with a cord cover free the whole surface and need no electrician. Mount them so the bottom of the shade sits about **40–50 cm above the top of the mattress**, which is comfortable for reading. A matching pair either side of the bed adds symmetry, and symmetry is most of what makes a hotel room look expensive.
+If the nightstands are small or missing, plug-in wall sconces with a cord cover free the whole surface and need no electrician. Mount them so the bottom of the shade sits about **40–50 cm above the top of the mattress**, which is comfortable for reading. A matching pair either side of the bed adds symmetry, and symmetry is most of what makes a hotel room look expensive.
 
 ### 4. Choose one ceiling fitting at the right size
 
@@ -59,7 +59,7 @@ If you keep a ceiling fitting, make it big enough to look intentional. A common 
 ### 5. Layer it in three parts
 
 1. **Base:** breathable sheets. Cotton percale for warm sleepers, sateen or brushed cotton for cool sleepers, linen for either.
-2. **Middle:** a duvet with the right fill weight for the season. In many homes a medium weight covers spring and autumn and a heavier one covers winter.
+2. **Middle:** a duvet with the right fill weight for the season. In many homes a medium weight covers spring and fall and a heavier one covers winter.
 3. **Top:** one throw or quilt folded across the bottom third of the bed, in a texture different from the sheets. It adds the expensive look and gets pulled up on cold nights.
 
 Keep the bedding to your palette's lightest tones. Cream, oatmeal, warm white and soft taupe look calm in a small room.
@@ -87,7 +87,7 @@ Six small frames on a small wall make it look busier and smaller. One piece abou
 
 ### 9. Three tones, three textures
 
-Choose about three colors and repeat them: warm white, oatmeal and walnut, or cream, sage and oak. Then vary the texture instead of adding colors: something smooth (cotton sheets), something nubby (a knit or waffle throw), something soft (a wool rug or a velvet cushion). Warm wood in a frame, a bench or a bedside table stops a neutral room feeling cold. Darker, warmer walls such as mushroom, clay or deep green make a small room feel wrapped rather than boxed in, as long as it is not crowded.
+Choose about three colors and repeat them: warm white, oatmeal and walnut, or cream, sage and oak. Then vary the texture instead of adding colors: something smooth (cotton sheets), something nubby (a knit or waffle throw), something soft (a wool rug or a velvet cushion). Warm wood in a frame, a bench or a nightstand stops a neutral room feeling cold. Darker, warmer walls such as mushroom, clay or deep green make a small room feel wrapped rather than boxed in, as long as it is not crowded.
 
 ### 10. Hang the curtains high, wide and to the floor
 
@@ -95,17 +95,17 @@ Mount the rod **10–15 cm above the window frame**, or just under the ceiling i
 
 ### 11. Put a rug where your feet land
 
-A rug that is too small is one of the clearest signs of a cheap room. For a double bed, a **200 × 300 cm** rug set crosswise under the lower two-thirds of the bed leaves 45–60 cm of rug on both sides and at the foot. In a small room, two runners, one down each side, cost less and fit better, and in a very small one a single 60 × 120 cm runner on the side you get up from is enough. [What size rug do I need](/post/what-size-rug-do-i-need/) has the sizes for every bed.
+A rug that is too small is one of the clearest signs of a cheap room. Set it crosswise under the lower two-thirds of the bed. For a double bed, a **160 × 230 cm** rug then leaves 45 cm on each side, and a **200 × 300 cm** one leaves 80 cm if the room is wide enough. In a small room, two runners, one down each side, cost less and fit better, and in a very small one a single 60 × 120 cm runner on the side you get up from is enough. [What size rug do I need](/post/what-size-rug-do-i-need/) has the sizes for every bed.
 
 ## Calm
 
 ### 12. Clear what you can see from the bed
 
-Lie down and look around. Laundry, chargers, a cluttered dresser or a desk full of work all keep the eye busy and make the room look cheaper than it is. Put a lidded hamper by the wardrobe, keep the bedside table to a lamp, a book and one object, and if the desk is in the bedroom, cover it or screen it at night. Under-bed drawers and closed boxes do the rest; [small bedroom storage](/post/small-bedroom-storage-ideas/) has the measurements.
+Lie down and look around. Laundry, chargers, a cluttered dresser or a desk full of work all keep the eye busy and make the room look cheaper than it is. Put a lidded hamper by the wardrobe, keep the nightstand to a lamp, a book and one object, and if the desk is in the bedroom, cover it or screen it at night. Under-bed drawers and closed boxes do the rest; [small bedroom storage](/post/small-bedroom-storage-ideas/) has the measurements.
 
 ### 13. Keep it cool and quiet
 
-Comfort you can feel matters as much as what you see. Aim for about **16–19°C (60–67°F)**, and open a window for ten minutes before bed. Small bedrooms often face a street or share a wall: the rug, the curtains, an upholstered headboard and a full bookcase on a shared wall all absorb sound.
+Comfort you can feel matters as much as what you see. Aim for about **15–19°C (60–67°F)**, the range the [Cleveland Clinic](https://health.clevelandclinic.org/what-is-the-ideal-sleeping-temperature-for-my-bedroom/) gives for sleep, and open a window for ten minutes before bed. Small bedrooms often face a street or share a wall: the rug, the curtains, an upholstered headboard and a full bookcase on a shared wall all absorb sound.
 
 ### 14. Leave some space empty
 

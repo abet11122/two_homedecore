@@ -1,0 +1,87 @@
+---
+/* The frame around every planner: title, the planner, how it works, sources, what to read next. */
+import { getCollection } from 'astro:content';
+import Layout from './Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PostCard from '../components/PostCard.astro';
+import { allPlanners, type ToolPage } from '../data/plannerPages';
+import { tie } from '../planners/markup';
+import { SITE, isVisiblePost } from '../site';
+import '../styles/tools.css';
+
+interface Props {
+  id: string;
+  page: ToolPage;
+}
+
+const { id, page } = Astro.props;
+const me = allPlanners.find((planner) => planner.id === id)!;
+const visible = (await getCollection('posts')).filter(isVisiblePost);
+const guides = page.guides.map((slug) => visible.find((post) => post.id === slug)).filter((post) => post !== undefined).slice(0, 3);
+const others = allPlanners.filter((planner) => planner.id !== id && planner.group === page.group).slice(0, 3);
+
+const url = new URL(Astro.url.pathname, Astro.site ?? SITE.url).href;
+const schema = {
+  '@type': 'WebApplication',
+  '@id': `${url}#planner`,
+  name: page.title,
+  description: page.description,
+  url,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+  inLanguage: SITE.lang,
+  publisher: { '@id': `${new URL(url).origin}/#organization` },
+};
+---
+
+<Layout title={page.title} description={page.description} schemas={[schema]} allowAds>
+  <div class="wrap tool-page">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Planners', href: '/tools/' }, { label: me.name }]} />
+    <header class="tool-head">
+      <h1>{page.title}</h1>
+      <p>{page.lede}</p>
+    </header>
+
+    <slot />
+
+    <div class="tool-notes">
+      <div>
+        <section aria-labelledby="measure">
+          <h2 id="measure">How to measure</h2>
+          <ol>{page.measure.map((step) => <li>{tie(step)}</li>)}</ol>
+        </section>
+        <slot name="answers" />
+      </div>
+      <div>
+        <section aria-labelledby="method">
+          <h2 id="method">How the answer is worked out</h2>
+          <dl class="tool-method">{page.method.map(([rule, why]) => <div><dt>{tie(rule)}</dt><dd>{tie(why)}</dd></div>)}</dl>
+        </section>
+        {page.sources.length > 0 && (
+          <section aria-labelledby="sources">
+            <h2 id="sources">Sources</h2>
+            <ul class="tool-sources">
+              {page.sources.map((source) => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>: {tie(source.says)}.</li>)}
+            </ul>
+          </section>
+        )}
+      </div>
+    </div>
+
+    <slot name="examples" />
+
+    {guides.length > 0 && (
+      <section class="tool-guides" aria-labelledby="guides">
+        <h2 id="guides">Read this next</h2>
+        <div class="tool-cards">{guides.map((post) => <PostCard post={post} />)}</div>
+      </section>
+    )}
+
+    <nav class="tool-more" aria-label="More planners">
+      <span>More planners</span>
+      {others.map((planner) => <a href={`/tools/${planner.id}/`}>{planner.name}</a>)}
+      <a href="/tools/">See all of them</a>
+    </nav>
+  </div>
+</Layout>

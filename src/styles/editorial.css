@@ -62,6 +62,7 @@
 .home-section-head h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.25; font-weight: 500; letter-spacing: -.033em; margin-top: 13px; }
 .home-section-head .eyebrow { font-size: 11px; letter-spacing: .13em; }
 .section-intro { max-width: 300px; font-size: 15px; line-height: 1.8; color: #686052; }
+.home-planners { padding-top: 67px; }
 .room-section { padding-block: 67px 73px; }
 .room-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 19px; }
 .room-card .frame { aspect-ratio: 4/5; border-radius: 3px; }

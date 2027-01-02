@@ -6,6 +6,7 @@ import Img from '../../components/Img.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import Newsletter from '../../components/Newsletter.astro';
+import { allPlanners, roomPlanners } from '../../data/plannerPages';
 import { SITE, CATEGORIES, MIN_INDEXABLE_ARCHIVE_POSTS, byListingOrder, categoryBySlug, collectTags, isVisiblePost } from '../../site';
 
 export const prerender = true;
@@ -40,6 +41,8 @@ const hubs = new Set(collectTags(allPosts).map((t) => t.slug));
 const topics = collectTags(posts, 1)
   .filter((t) => hubs.has(t.slug) && t.slug !== slug)
   .slice(0, 10);
+
+const planners = (roomPlanners[slug!] ?? []).map((id) => allPlanners.find((p) => p.id === id)!);
 
 const origin = (Astro.site ?? new URL(SITE.url)).origin;
 
@@ -139,7 +142,12 @@ const listSchema = {
             <p class="room-kicker">Ideas for a home you love</p>
             <h2 id="room-guide-heading" class="font-display">{posts.length === 1 ? 'Start with this guide' : 'Ideas to make your own'}</h2>
           </div>
-          <p>Thoughtful details. Real-life inspiration.</p>
+          {planners.length > 0 && (
+            <p class="room-planners">
+              <span>Check the size first:</span>
+              {planners.map(({ id, name }) => <a href={`/tools/${id}/`}>{name}</a>)}
+            </p>
+          )}
         </div>
         <PostCard post={lead} variant="wide" eager sizes="(min-width: 640px) 45vw, 90vw" />
 
@@ -210,7 +218,7 @@ const listSchema = {
   .room-explore { display: inline-flex; align-items: center; gap: 1.5rem; min-height: 3rem; padding: .8rem 1.2rem; background: #344b3c; color: #fbf8f4; font-size: .75rem; font-weight: 600; transition: background-color .2s; }
   .room-explore:hover { background: #243a2c; }
   .room-explore svg { width: 1rem; height: 1rem; }
-  .room-story-count { font-size: .72rem; color: #716e65; }
+  .room-story-count { font-size: .72rem; color: #625d52; }
   .room-image { min-width: 0; }
   .room-image-frame { aspect-ratio: 4 / 3; border: 7px solid #fbf8f4; border-radius: 1px; box-shadow: 0 10px 30px #342e2510; }
   .room-image figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; padding-top: .85rem; color: #706b61; font-size: .625rem; letter-spacing: .015em; }
@@ -224,7 +232,9 @@ const listSchema = {
   .room-guides { padding-top: 3.5rem; padding-bottom: 3.5rem; scroll-margin-top: 8rem; }
   .room-section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 2.1rem; }
   .room-section-heading h2 { margin-top: .65rem; color: #344b3c; font-size: clamp(1.8rem, 3vw, 2.65rem); letter-spacing: -.025em; line-height: 1.15; }
-  .room-section-heading > p { padding-bottom: .2rem; color: #716b60; font-size: .75rem; }
+  .room-planners { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem; max-width: 34rem; color: #625d52; font-size: .875rem; }
+  .room-planners a { display: inline-flex; align-items: center; min-height: 2.75rem; color: #344b3c; font-weight: 500; text-decoration: underline; text-decoration-color: #9aa386; text-underline-offset: 4px; }
+  .room-planners a:hover { color: #8f4728; }
   .room-next { border-top: 1px solid #dfd9ce; padding-top: 2.7rem; }
   .room-all-link { display: inline-flex; align-items: center; gap: .65rem; padding: .5rem 0; color: #344b3c; font-size: .75rem; border-bottom: 1px solid #abb1a6; }
   .room-next-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.25rem; }

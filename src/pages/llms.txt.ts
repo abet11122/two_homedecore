@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { SITE, CATEGORIES, categoryName, collectTags, isVisiblePost } from '../site';
+import { allPlanners } from '../data/plannerPages';
 import type { APIContext } from 'astro';
 
 /**
@@ -27,6 +28,12 @@ export async function GET(context: APIContext) {
     `Written by ${SITE.person.name}. ${SITE.person.bio}`,
     '',
     `${posts.length} free articles across ${CATEGORIES.length} rooms. Each article shows a publication date and an update date when one is provided.`,
+    '',
+    '## Planners',
+    '',
+    'Free calculators that take room and furniture sizes, in centimeters or inches, and draw the result to scale:',
+    '',
+    ...allPlanners.map(({ id, name, blurb }) => `- [${name}](${url(`/tools/${id}/`)}): ${blurb}`),
     '',
   ];
 

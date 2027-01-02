@@ -1,6 +1,6 @@
 ---
 title: "Small Apartment Living Room Ideas: Layouts That Fit"
-description: "Small apartment living room ideas with furniture sizes, four tested layouts, rug and TV sizing, walkway clearances, storage and lighting for rooms under 15 m²."
+description: "Small apartment living room ideas with furniture sizes, four layouts, rug and TV sizing, walkway clearances, storage and lighting for rooms under 15 m²."
 category: small-spaces
 hideFromSearch: true
 tags: ["small apartment", "living room", "small spaces", "apartment living", "living room decor"]
@@ -10,7 +10,7 @@ heroImage: "photo-1555041469-a586c61ea9bc"
 pinImage: "photo-1555041469-a586c61ea9bc"
 featured: false
 keyTakeaways:
-  - "Measure the room and mark doors, windows, radiators and sockets before choosing a layout."
+  - "Measure the room and mark doors, windows, radiators and outlets before choosing a layout."
   - "Choose a sofa that leaves 75–90 cm walkways — usually a 2- or 2.5-seater of 150–200 cm."
   - "Size the rug so at least the front legs of every seat sit on it."
   - "Use lamps at three heights and closed storage at the TV wall."

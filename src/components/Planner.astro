@@ -1,0 +1,124 @@
+---
+/*
+  One planner: a few sizes in, a drawing to scale and an answer out.
+
+  Everything here is finished HTML at the planner's usual sizes, so it reads
+  without JavaScript and in a search result. The script below fetches the sums
+  for the planner on the page once it is nearly on screen.
+*/
+import '../styles/planner.css';
+import { planners } from '../planners';
+import { isLong, limits, shown, step, suffix, unitWord, type NumberField } from '../planners/fields';
+import { facts, mark, tie } from '../planners/markup';
+import { defaults, type Preset } from '../planners/types';
+
+interface Props {
+  planner: string;
+  /** The guide's own sizes, used as the starting values. */
+  preset?: Preset;
+  /** Heading level. On its own page the page title is the heading. */
+  heading?: 'h2' | 'h3';
+  /** Replaces the planner's own question. */
+  title?: string;
+  kicker?: string;
+  /** Link to the page that explains the sums. */
+  explain?: boolean;
+  anchor?: string;
+}
+
+const { planner: id, preset = {}, heading: Heading = 'h3', title, kicker = 'Free planner', explain = true, anchor = 'planner' } = Astro.props;
+const planner = planners[id];
+if (!planner) throw new Error(`There is no planner called "${id}"`);
+
+const unit = 'cm';
+const values = defaults(planner, unit, preset);
+const result = planner.calc(values, unit);
+const name = `${anchor}-${id}`;
+const numbers = (field: NumberField) => {
+  const [min, max] = limits(field, unit);
+  return { min, max, value: shown(field, Number(values[field.id]), unit), step: step(field, unit) };
+};
+---
+
+<section id={anchor} class="planner" data-planner={id} data-preset={JSON.stringify(preset)} data-tone={result.tone} aria-labelledby={`${name}-title`} tabindex="-1">
+  <div class="planner-head">
+    <div class="planner-heading">
+      <p class="planner-kicker">{kicker}</p>
+      <Heading id={`${name}-title`} class="planner-title">{title ?? planner.title}</Heading>
+    </div>
+    <fieldset class="planner-units planner-options">
+      <legend class="sr-only">Units</legend>
+      <label class="planner-option"><input type="radio" name={`${name}-unit`} value="cm" checked autocomplete="off" /><span>cm</span></label>
+      <label class="planner-option"><input type="radio" name={`${name}-unit`} value="in" autocomplete="off" /><span>in</span></label>
+    </fieldset>
+  </div>
+
+  <div class="planner-grid">
+    <div class="planner-sheet planner-art" set:html={planner.draw(values, result, unit)} />
+
+    <div class="planner-verdict">
+      <span class="planner-mark" set:html={mark(result.tone)} />
+      <p class="planner-headline">{tie(result.headline)}</p>
+    </div>
+
+    <form class="planner-form" autocomplete="off" novalidate>
+      {planner.fields.map((field) => {
+        const key = `${name}-${field.id}`;
+        const hidden = field.show ? !field.show(values) : false;
+        if (field.kind === 'choice') {
+          return (
+            <fieldset class="planner-field" data-field={field.id} hidden={hidden}>
+              <legend class="planner-label">{field.label}</legend>
+              <div class="planner-options">
+                {field.options.map((option) => (
+                  <label class="planner-option">
+                    <input type="radio" name={key} value={option.value} checked={values[field.id] === option.value} autocomplete="off" />
+                    <span>{option.label}</span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          );
+        }
+        const n = numbers(field);
+        return (
+          <div class="planner-field" data-field={field.id} hidden={hidden}>
+            <div class="planner-row">
+              <label class="planner-label" for={key}>
+                {field.label}
+                {field.kind !== 'count' && <span class="sr-only">, in <span data-word>{unitWord(field, unit)}</span></span>}
+              </label>
+              <span class="planner-box">
+                <input id={key} type="number" inputmode="decimal" min={n.min} max={n.max} step="any" value={n.value} aria-describedby={isLong(field) ? `${key}-feet ${key}-help` : `${key}-help`} autocomplete="off" />
+                {field.kind !== 'count' && <span aria-hidden="true" data-suffix>{suffix(field, unit)}</span>}
+              </span>
+            </div>
+            {/* The box is the keyboard's way in, so the slider is not a second stop. */}
+            <div class="planner-slide">
+              <input class="planner-range" type="range" min={n.min} max={n.max} step={n.step} value={n.value} style={`--fill:${((n.value - n.min) / (n.max - n.min)) * 100}%`} tabindex="-1" aria-hidden="true" autocomplete="off" />
+              {isLong(field) && <span class="planner-feet" id={`${key}-feet`} data-feet></span>}
+            </div>
+            <div id={`${key}-help`}>
+              {field.help && <p class="planner-help">{field.help}</p>}
+              <p class="planner-limit" data-limit></p>
+            </div>
+          </div>
+        );
+      })}
+    </form>
+
+    <div class="planner-facts" set:html={facts(result.stats, result.notes)} />
+  </div>
+
+  <p class="sr-only" role="status" data-say></p>
+  <p class="planner-foot">
+    <span>Drawn to scale. What you type stays on your device.</span>
+    {explain && <a href={`/tools/${id}/`}>How this is worked out</a>}
+  </p>
+  <noscript><p class="planner-foot">Turn on JavaScript to use your own sizes. This is the answer for the sizes shown.</p></noscript>
+</section>
+
+<script>
+  import { watch } from '../planners/client';
+  watch();
+</script>

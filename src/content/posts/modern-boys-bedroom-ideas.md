@@ -4,7 +4,7 @@ description: "Modern boys bedroom ideas: palettes, clean-lined furniture, graphi
 category: bedroom
 tags: ["boys bedrooms", "modern bedroom", "bedroom decor", "kids rooms", "bedroom styling"]
 publishDate: 2026-10-04
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "/images/posts/small-boys-bedroom-ideas/hero.webp"
 heroImageAlt: "Pale blue bunk bed with under-bed drawers, open shelves, and a desk beside a bright window."
 pinImage: "/images/posts/small-boys-bedroom-ideas/pin.webp"
@@ -52,10 +52,10 @@ Four combinations that work well for boys' rooms:
 | --- | --- | --- | --- |
 | Classic modern | Warm white | Navy | Mustard or tan leather |
 | Calm and earthy | Soft sage | Oatmeal | Terracotta |
-| Bold but grown-up | Light grey | Charcoal | Burnt orange |
+| Bold but grown-up | Light gray | Charcoal | Burnt orange |
 | Scandinavian | White | Natural oak | Black |
 
-Test paint with sample pots on two walls, and look at them in morning and evening light. North-facing rooms make cool greys look flat; a warm white or warm grey is safer there.
+Test paint with sample pots on two walls, and look at them in morning and evening light. North-facing rooms make cool grays look flat; a warm white or warm gray is safer there.
 
 ## 2. Try One Feature Wall — or a Half Wall
 
@@ -121,7 +121,7 @@ A minimal room can feel stark. Add warmth with:
 
 ## 11. Bring In One Plant
 
-A trailing pothos on a high shelf or a snake plant in a matte pot adds life. Both tolerate low light and forgetful watering. Keep plants out of reach of young children and pets if they're toxic — pothos is, for cats and dogs.
+A trailing pothos on a high shelf or a snake plant in a matte pot adds life. Both tolerate low light and forgetful watering. Both are toxic to cats and dogs (ASPCA on [pothos](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/golden-pothos) and [snake plant](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant)), so in a home with pets choose a [spider plant](https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/spider-plant) instead, and keep any plant away from a toddler.
 
 ## 12. Plan a Desk That Grows
 
@@ -136,7 +136,7 @@ In a tight room, a narrower desk of 80–100 cm by 40–50 cm deep still works f
 
 ## 13. Keep Cables Tidy
 
-A cable tray under the desk and a small charging box on the nightstand keep the clean look intact. Older kids will have more devices every year, so plan sockets now.
+A cable tray under the desk and a small charging box on the nightstand keep the clean look intact. Older kids will have more devices every year, so plan outlets now.
 
 ## 14. Make Room for His Own Choices
 
@@ -152,15 +152,15 @@ In a box room of around 2.5 × 3 m, pushing the long side of a single bed agains
 
 ## 17. Choose a Bed That Stores Something
 
-A single bed is about 90 × 190 cm, and that footprint can hide a lot. A drawer bed takes clothes or toys in two or three deep drawers. A cabin bed, raised 60–90 cm, has drawers, shelves or a cupboard below. A trundle gives a second mattress for sleepovers. In the modern palette above, a plain white or oak cabin bed with flat-fronted drawers keeps the clean lines.
+A single bed is about 90 × 190 cm, and that footprint can hide a lot. A drawer bed takes clothes or toys in two or three deep drawers. A cabin bed, raised 60–90 cm, has drawers, shelves or a cabinet below. A trundle gives a second mattress for sleepovers. In the modern palette above, a plain white or oak cabin bed with flat-fronted drawers keeps the clean lines.
 
 ## 18. Bunk and Loft Beds: The Safety Numbers
 
 A bunk bed doubles sleeping space for siblings; a loft bed frees the whole footprint below for a desk or a reading den.
 
-- No top bunk or loft for children **under 6**, which is the US Consumer Product Safety Commission's advice.
-- **Guardrails on both sides** of the top bunk, even the side against a wall.
-- **75–90 cm** between the top of the mattress and the ceiling, so he can sit up. Under a 240 cm ceiling that usually means a mid-height loft rather than a full-height one.
+- No top bunk or loft for children **under 6**. That is the advice of the [American Academy of Pediatrics](https://www.healthychildren.org/English/healthy-living/sleep/Pages/Bunk-Beds-Safety-Information-for-Parents.aspx).
+- **Guardrails on both sides** of the top bunk, even the side against a wall, ending at least 13 cm (5 in) above the mattress. That is the [US requirement](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Bunk-Beds).
+- **75–90 cm** between the top of the mattress and the ceiling, so he can sit up. Under a 240 cm ceiling that puts the top of the mattress at 150 cm, or 165 cm at the very most, which usually means a mid-height loft rather than a full-height one.
 - Use the mattress thickness the manufacturer specifies. A thicker one lowers the guardrail's effective height.
 
 <figure class="article-figure">
@@ -179,7 +179,7 @@ If he can't reach it, he can't put it away. For a five-year-old, everyday clothe
 
 ## 20. Anchor Everything Tall
 
-Bookcases, wardrobes and chests of drawers must be screwed to the wall with their anti-tip kits. Children climb furniture, and open drawers make a chest top-heavy. In a child's room this matters more than anything else in this guide. The same goes for the school-bag hook: a full bag weighs several kilos, so use a screwed-in hook at 90–110 cm, not an adhesive one.
+Bookcases, wardrobes and dressers must be screwed to the wall with their anti-tip kits, which is what the US [Anchor It!](https://www.anchorit.gov/) campaign asks for too. Children climb furniture, and open drawers make a dresser top-heavy. In a child's room this matters more than anything else in this guide. The same goes for the school-bag hook: a full bag is heavy, so use a screwed-in hook at 90–110 cm, not an adhesive one.
 
 ## Style Traps
 - **Too many strong colors.** Stick to 60-30-10.

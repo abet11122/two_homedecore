@@ -5,6 +5,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { SITE } from '../site';
 import { navCategories } from '../lib/navCategories';
+import { allPlanners } from '../data/plannerPages';
 
 export const prerender = true;
 
@@ -96,12 +97,17 @@ const values = [
             an idea — what to measure, what may not fit, and what a solution gives up in return —
             rather than just what it looks like.
           </p>
+          <p>
+            There are also {allPlanners.length} <a href="/tools/">free planners</a>. You type in your sizes and they draw the
+            result to scale: whether a desk fits, how high a picture goes, or where you can still walk
+            in a whole room. Each one lists the rules it uses, and links to the source where there is one.
+          </p>
 
           <h2>How I work</h2>
           <p>
             Most photographs here are licensed stock images chosen to show a style rather than a
             specific product, and each one is credited to its photographer where the source is
-            recorded. Anything shot in my own home is labelled as such in the caption.
+            recorded. Drawings made with AI say so in the caption.
           </p>
           <p>
             Guides are updated when I learn something new or a reader points out a mistake — the

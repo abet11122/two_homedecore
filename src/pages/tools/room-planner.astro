@@ -1,0 +1,29 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+import RoomPlan from '../../components/RoomPlan.astro';
+import RoomPlanner from '../../components/RoomPlanner.astro';
+import { ROOM, SAMPLE_ROOMS, roomPage } from '../../data/plannerPages';
+import { tie } from '../../planners/markup';
+
+export const prerender = true;
+---
+
+<ToolLayout id={ROOM} page={roomPage}>
+  <RoomPlanner />
+
+  <section slot="examples" class="tool-examples" aria-labelledby="examples">
+    <h2 id="examples">Three rooms that work, and why</h2>
+    <div class="tool-rooms">
+      {SAMPLE_ROOMS.map(({ id, title, why }) => (
+        <figure>
+          <RoomPlan room={id} />
+          <figcaption>
+            <strong>{tie(title)}</strong>
+            <span>{tie(why)}</span>
+            <a href={`#plan=${id}`}>Open this room in the planner</a>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+</ToolLayout>

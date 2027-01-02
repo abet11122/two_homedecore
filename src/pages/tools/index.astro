@@ -1,0 +1,46 @@
+---
+/* Every planner, each shown by its own drawing. */
+import Layout from '../../layouts/Layout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PlannerCard from '../../components/PlannerCard.astro';
+import RoomPlan from '../../components/RoomPlan.astro';
+import { ROOM, allPlanners, roomPage } from '../../data/plannerPages';
+import { SITE } from '../../site';
+import '../../styles/tools.css';
+
+export const prerender = true;
+
+const title = 'Free Planners for Small Rooms';
+const description = 'Type in your sizes and see what fits, drawn to scale: desks, rugs, curtains, shelves, bunk beds, storage boxes and whole rooms. Free, with no sign-up.';
+const origin = new URL(Astro.site ?? SITE.url).origin;
+const schema = {
+  '@type': 'ItemList',
+  name: title,
+  itemListElement: allPlanners.map(({ id, name }, i) => ({ '@type': 'ListItem', position: i + 1, name, url: `${origin}/tools/${id}/` })),
+};
+---
+
+<Layout title={title} description={description} schemas={[schema]}>
+  <div class="wrap tool-page">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Planners' }]} />
+    <header class="tool-head">
+      <h1>{title}</h1>
+      <p>Type in your own sizes and see what fits, drawn to scale. Each planner shows its rules and where the numbers come from. They work in centimeters or inches, and nothing you type leaves your device.</p>
+    </header>
+
+    <section class="tool-feature" aria-labelledby="tool-feature-title">
+      <RoomPlan room="living" />
+      <div>
+        <h2 id="tool-feature-title">Room planner</h2>
+        <p>{roomPage.lede}</p>
+        <p>Start from a bedroom, a kid’s room, a living room or a studio that already works, then make it yours.</p>
+        <a href={`/tools/${ROOM}/`} class="tool-button">Open the room planner</a>
+      </div>
+    </section>
+
+    <section class="tool-group" aria-labelledby="quick-planners">
+      <h2 id="quick-planners">One question each</h2>
+      <div class="tool-grid">{allPlanners.filter(({ id }) => id !== ROOM).map(({ id, name, blurb }) => <PlannerCard id={id} name={name} blurb={blurb} />)}</div>
+    </section>
+  </div>
+</Layout>

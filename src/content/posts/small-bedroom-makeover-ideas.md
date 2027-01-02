@@ -4,9 +4,9 @@ description: "A step-by-step small bedroom makeover on a budget: layout, paint, 
 category: bedroom
 tags: ["small bedrooms", "bedroom makeover", "bedroom decor", "budget decor", "bedroom styling"]
 publishDate: 2026-10-18
-updatedDate: 2026-10-24
+updatedDate: 2027-01-02
 heroImage: "photo-1631048501851-4aa85ffc3be8"
-heroImageAlt: "A small bedroom with a grey landscape mural behind the bed, a rattan pendant and an open closet fitted with shelves."
+heroImageAlt: "A small bedroom with a gray landscape mural behind the bed, a rattan pendant and an open closet fitted with shelves."
 pinImage: "photo-1631048501851-4aa85ffc3be8"
 featured: false
 keyTakeaways:
@@ -65,7 +65,7 @@ Decide what the room actually lacks: light, storage, softness, or color. Buy for
 - **Light warm neutrals** — warm white, greige, pale sage — bounce light around a small room.
 - **Deeper colors** — clay, deep green, navy — make a small room feel cozy rather than small, especially with warm lamps.
 - **Finish:** matte or eggshell on walls. Gloss shows every lump.
-- **Color drenching:** painting walls, skirting and door in one color makes edges disappear and can make a small room feel larger.
+- **Color drenching:** painting walls, trim and door in one color makes edges disappear and can make a small room feel larger.
 
 ### Step 6: Prep and paint
 
@@ -87,7 +87,7 @@ Coordinate with the wall color: a tone lighter or darker, or one accent color re
 
 ### Step 8: Hang curtains high and wide
 
-Mount the rod 10–15 cm above the window frame and extend it 15–25 cm past each side. Curtains should just touch the floor. The window looks bigger and the ceiling higher. Ready-made curtains in standard lengths (for example, 228 cm or 90 in) are inexpensive.
+Mount the rod 10–15 cm above the window frame and extend it 15–25 cm past each side. Curtains should just touch the floor. The window looks bigger and the ceiling higher. Ready-made curtains come in standard lengths, such as 84 and 95 in in the US or 228 and 245 cm in Europe. Move the rod a little to suit one of them and there is nothing to hem.
 
 <figure class="article-figure">
   <img src="/images/posts/small-bedroom-makeover-ideas/illustration-1.webp" srcset="/images/posts/small-bedroom-makeover-ideas/illustration-1-480.webp 480w, /images/posts/small-bedroom-makeover-ideas/illustration-1-960.webp 960w, /images/posts/small-bedroom-makeover-ideas/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="A green arrow in the gap above a window shows how high to hang a curtain rod above the top of the window trim." />
@@ -106,19 +106,19 @@ A runner on the side you get up from, or a 120 × 170 cm rug under the lower par
 
 ### Step 11: Use the wall above the bed
 
-A picture ledge or one large print centered above the headboard gives the room a focal point. Hang art so its bottom edge is 20–30 cm above the headboard.
+A picture ledge or one large print centered above the headboard gives the room a focal point. Hang art so its bottom edge is 15–25 cm above the headboard.
 
 ### Step 12: Add storage where clutter lands
 
 - Hooks behind the door for robes and tomorrow's outfit.
 - Under-bed drawers for bedding and off-season clothes (measure the gap first).
-- A floating shelf instead of a bedside table in a tight room.
+- A floating shelf instead of a nightstand in a tight room.
 
 See [small bedroom storage](/post/small-bedroom-storage-ideas/) for clearances and under-bed measurements.
 
 ### Step 13: Swap one bulky piece
 
-If a big piece of furniture blocks the room, replace it with something slimmer or with legs — legs show more floor and make a room feel bigger. A tall, narrow chest of drawers stores as much as a wide low one in half the floor space.
+If a big piece of furniture blocks the room, replace it with something slimmer or with legs — legs show more floor and make a room feel bigger. A tall, narrow dresser stores as much as a wide low one in half the floor space.
 
 ### Step 14: Update hardware
 
@@ -144,6 +144,6 @@ A large mirror opposite or beside the window doubles the daylight. Lean a full-l
 | Textiles and light | Bedding, curtains, bulbs, one lamp | $150–$300 |
 | Storage and finishing | Hooks, under-bed drawers, a shelf, handles, a mirror | $100–$300 |
 
-These are typical ranges from mainstream stores. Second-hand lamps and curtains can easily halve the textiles stage.
+These are typical ranges from mainstream stores. Secondhand lamps and curtains can easily halve the textiles stage.
 
 The finishing layers — warm light, bedding, and art at the right scale — are in [small bedroom ideas that look expensive](/post/small-bedroom-ideas-that-look-expensive/). If you're renting and can't paint, [apartment decor ideas on a budget](/post/apartment-decor-ideas-budget/) covers removable alternatives.

@@ -8,7 +8,7 @@ export const SITE = {
   name: 'Small Cozy Home',
   tagline: 'Big ideas for small, cozy spaces',
   description:
-    'Small Cozy Home is your guide to making every square foot count — room styling, storage ideas, DIY projects and cozy decor for real homes of every size.',
+    'Small Cozy Home helps you fit a small home together: guides that start with a tape measure, and free planners that draw your room to scale.',
   url: 'https://www.smallcozyhome.store',
   author: 'Small Cozy Home',
   authorRole: 'Publisher',
@@ -147,7 +147,7 @@ export const CATEGORIES: Category[] = [
     slug: 'bedroom',
     name: 'Bedroom',
     blurb:
-      'Rooms built for rest. Layered bedding, quiet colour, low light and the small decisions that make a bedroom feel like a retreat.',
+      'Rooms built for rest. Layered bedding, quiet color, low light and the small decisions that make a bedroom feel like a retreat.',
     image: 'photo-1595526114035-0d45ed16cfbf',
     primary: true,
   },

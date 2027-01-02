@@ -1,186 +1,115 @@
 ---
-title: "Open Shelving in the Kitchen: Practical Styling Without the Chaos"
-description: "Open kitchen shelves can be beautiful and functional. The styling formula, what belongs on them, and the upkeep nobody mentions first."
+title: "Open Kitchen Shelves: Heights, Depths and What to Put on Them"
+description: "How deep open kitchen shelves should be, how far apart, what belongs on them and how much cleaning they take, with a planner for your own wall."
 category: "kitchen"
 tags: ["kitchen", "open-shelving", "organization", "design", "styling"]
 publishDate: 2026-08-05
+updatedDate: 2027-01-02
 heroImage: "photo-1556910602-38f53e68e15d"
 heroImageAlt: "Three open wooden shelves on black brackets holding pans, blue bowls and small plants above a kitchen counter."
 pinImage: "photo-1556910602-38f53e68e15d"
 featured: false
 affiliateDisclosure: false
 faqs:
-  - q: "Is open shelving practical in a kitchen?"
-    a: "It is practical for the things you use daily and reach for without thinking — plates, mugs, glasses, bowls. It is impractical for everything else, because anything stored on an open shelf is on permanent display and collects airborne grease. It suits cooks who keep a modest, coordinated set of everyday crockery."
-  - q: "What should you put on kitchen open shelves?"
-    a: "Things used daily, so they get washed through use rather than sitting under a film. Plates and bowls stacked, mugs and glasses in rows, one or two objects with height. Keep the rarely used equipment behind a door where it belongs."
+  - q: "Are open shelves practical in a kitchen?"
+    a: "For the dishes you wash every day or two, yes. They are quick to reach and never sit long enough to get dusty. For everything else, no: what stands still on an open shelf collects dust and a film of cooking grease, and needs a wash before you use it."
+  - q: "How deep should open kitchen shelves be?"
+    a: "For dinner plates, 28–30 cm (11–12 in). Most dinner plates are 26–28 cm across and hang over the edge of a 20 cm shelf. Mugs and glasses need only 15–20 cm (6–8 in)."
+  - q: "How far apart should open kitchen shelves be?"
+    a: "The height of the tallest thing on the shelf plus 5 cm (2 in), which for most kitchens means a gap of 25–30 cm (10–12 in). Start the first shelf about 45 cm (18 in) above the counter."
+  - q: "Do open shelves near a stove get greasy?"
+    a: "Yes. Frying sends up a fine mist of fat that settles on whatever is close, and dust sticks to it. Put the shelves on the wall furthest from the stove, or next to the sink, and keep only things there that you wash every few days."
   - q: "How do you stop open shelves looking cluttered?"
-    a: "Limit the number of materials and colours, leave visible gaps rather than filling the full span, stack in groups rather than lining items up individually, and keep packaging off the shelf. The restraint has to be ongoing, not a one-off tidy."
-  - q: "Do open shelves near a cooker get greasy?"
-    a: "Yes. Cooking releases an airborne film that settles on everything not behind a door. Items used daily are effectively cleaned by use; anything used rarely needs washing before use. Keep open storage away from the hob where the layout allows."
+    a: "Keep each kind of thing together in one stack or row, stay with two or three materials, and leave about a third of every shelf empty. If a shelf still looks busy, take something off it."
 keyTakeaways:
-  - "Open shelves suit daily crockery; everything used rarely belongs behind a door."
-  - "Limit materials and colours, and leave visible gaps rather than filling the span."
-  - "Anything near the hob collects an airborne film of cooking grease."
-  - "The restraint has to be ongoing — there is no door to close on a bad day."
+  - "Open shelves suit dishes you wash every day or two. Everything else on them collects grease and dust."
+  - "Dinner plates need a shelf 28–30 cm (11–12 in) deep. The gap above it is the tallest thing plus 5 cm (2 in)."
+  - "Start about 45 cm (18 in) above the counter, and stay away from the stove."
+  - "Test it first: take the doors off one cabinet and live with it for two weeks."
 ---
 
-## The Open Shelving Question: Beautiful or Chaotic?
+Open shelves work for the dishes you wash every day or two, and badly for everything else. Things that stand still on an open shelf collect dust and a thin film of cooking grease. A mug that gets washed every other day never has the chance. So decide first what goes on the shelves, and then take the heights and depths from the size of those things.
 
-Open shelving has been a divisive trend for five years now. The Scandinavian minimalist crowd loves it. The "I actually cook" crowd? Less sure.
+## Do they suit your kitchen?
 
-The truth: open shelving works brilliantly when you commit to the styling and accept that it requires maintenance. It's not for everyone, but when it's done right, it looks like you have your life together (even if your chaos is just behind closed doors below).
+Test it before you drill. Pick the cabinet that holds your everyday dishes and take its doors off. Put the screws in a labeled bag, and cook the way you normally do for two weeks. Then ask three questions:
 
-## The No-Stress Open Shelving Formula
+- **What did you have to wash before using it?** Those things belong behind a door.
+- **How often did you straighten it up?** An open shelf has no door to close on a bad day.
+- **Where did the rest go?** An open shelf holds less than the cabinet it replaces, because you can't pack it to the top. If the leftovers ended up on the counter, you need the cabinet more than the look.
 
-### Step 1: Choose Your Material Vocabulary
+If all three answers were fine, go ahead. If only some of the dishes passed, hang one shelf and keep the other cabinets. If none did, put the doors back on. Taking down all the wall cabinets is a bigger step: [a kitchen with no upper cabinets](/post/kitchen-with-no-upper-cabinets/) shows how to count what you would lose.
 
-Everything on your open shelves should speak the same visual language. Pick two material families:
+## How high, how deep and how far apart
 
-**Option A (Warm & Natural):**
-- Ceramic in warm whites and creams
-- Wood items (wooden spoons, cutting boards)
-- Linen towels
-- Glass
-- Brass or warm metal accents
+Measure the dishes before you choose the shelf.
 
-**Option B (Cool & Minimal):**
-- White or pale gray ceramics
-- Stainless steel
-- Clear glass
-- Soft gray linen
-- Minimal metal (black or brushed chrome)
+| What goes on it | Shelf depth | Clear space above it |
+| --- | --- | --- |
+| Mugs and glasses | 15–20 cm (6–8 in) | 15–20 cm (6–8 in) |
+| Bowls and side plates, stacked | 20–25 cm (8–10 in) | 20–25 cm (8–10 in) |
+| Dinner plates, stacked | 28–30 cm (11–12 in) | 20–25 cm (8–10 in) |
+| Pitchers, oil bottles, cereal | 20–30 cm (8–12 in) | 35–40 cm (14–16 in) |
 
-**Option C (Eclectic Maximalist):**
-- One accent color (sage, terracotta, or blue)
-- Mix of materials but unified by color
-- Patterned bowls and mugs in the same palette
-- Texture variation (matte, glossy, ceramic, wood)
+- **Depth:** measure your widest plate. Most dinner plates are 26–28 cm (10–11 in) across, and a plate that hangs over the edge gets knocked when you lean over the counter.
+- **Gap between shelves:** the tallest thing plus 5 cm (2 in), so you can lift it out without tilting it.
+- **First shelf:** about 45 cm (18 in) above the counter. That leaves room for a coffee maker, and for your head when you lean in.
+- **Top shelf:** stand with both feet flat and reach up with a plate in both hands. The highest point where you can set it down safely is the limit for anything you use daily.
 
-Do not mix material families. A shelf with both brass and stainless steel and warm wood and cool ceramics reads as unmotivated.
+**Example:** the tallest thing is a 25 cm (10 in) pitcher, so the gap is 30 cm (12 in). Above a 90 cm (36 in) counter, with shelves 3 cm (1 in) thick, the first shelf goes 138 cm (55 in) from the floor and the second 171 cm (68 in).
 
-## The Math of Open Shelf Styling
+## Keep them away from the stove
 
-Designers use a formula, and once you understand it, styling becomes system-based instead of chaotic.
+Frying sends up a fine mist of fat. It settles on whatever is close, dust sticks to it, and after a few weeks it takes dish soap to get it off.
 
-### The 70-30 Rule
+- **Choose the wall furthest from the stove**, or the one beside the sink, where clean dishes go straight up onto the shelf.
+- **Run the range hood** whenever you fry, and leave it on for a few minutes afterward.
+- **Never hang a wooden shelf over the cooktop.** The manual for your stove says how far it has to be from anything that burns.
 
-- **70%**: Functional items (bowls, plates, glasses, cooking tools)
-- **30%**: Decorative items (small plants, books standing up, a framed recipe, a pretty pitcher)
+## What goes on them
 
-This keeps your shelves looking collected rather than cluttered. If you go over 30% decorative, it starts feeling like a shelf in a gift shop. Below 30%, it feels cold and under-styled.
+One question sorts it: did you wash it this week? If not, it goes behind a door.
 
-### The Height + Weight Distribution
+| On the shelf | Behind a door |
+| --- | --- |
+| The plates, bowls and mugs you use every day | The second dinner set |
+| Everyday drinking glasses | Wine glasses that come out once a month |
+| A pitcher or salad bowl in weekly use | Baking pans and roasting pans |
+| Coffee and tea in jars, if you open them daily | Cans, packets and anything in its own box |
 
-**Top shelf:** Keep it light visually. Stack 2-3 lightweight items (bowls stacked, a small plant, a single cookbook standing up). Leave 60% of the shelf empty.
+**Weigh the plates before you trust a bracket with them.** Stand on a bathroom scale holding the whole stack, then without it. The difference is the load. Add the bowls, the mugs and the shelf itself, and compare the total with the rating for the brackets in your kind of wall. The [floating shelf checklist](/post/diy-floating-shelves/) explains how to find the studs and which rating counts.
 
-**Middle shelf(s):** This is your feature shelf. This is where heavier visual weight lives. A large serving bowl, stacked plates, a small pitcher, a few mugs hung on a rail.
+## How to arrange them
 
-**Bottom shelf:** Repeat the top shelf's lightness. Heavy items (cast iron, canned goods) belong below eye level in a cabinet.
+**Repeat the same materials.** Two or three are enough: white stoneware, clear glass and one wood, for example, plus one color. Dishes that don't match look calmer when each kind stays together.
 
-### The Grouping Rule
+**Stack, then stop.** On a 90 cm (36 in) shelf, a stack of dinner plates takes 27 cm, a stack of bowls 15 cm, and four mugs in two rows 20 cm. That is 62 cm. The 28 cm (11 in) left over is what keeps the shelf from looking crammed, so leave it empty.
 
-Never dot items across the entire shelf. Group things in clusters of 3-5, leaving gaps. This looks intentional. Spreading items across the full shelf reads as "I had nothing to put here."
-
-**Example arrangement for a 36-inch shelf:**
-- Left cluster: 3 stacked bowls, one small plant
-- Center gap: 12 inches of empty shelf
-- Right cluster: 4 coffee mugs on hooks, one glass pitcher
+**Put the heavy, daily things lowest.** The bottom shelf is the easiest to reach, so plates and bowls go there. Glasses and lighter things go above.
 
 <figure class="article-figure">
   <img src="/images/posts/kitchen-open-shelving-styling/illustration-1.webp" srcset="/images/posts/kitchen-open-shelving-styling/illustration-1-480.webp 480w, /images/posts/kitchen-open-shelving-styling/illustration-1-960.webp 960w, /images/posts/kitchen-open-shelving-styling/illustration-1.webp 1440w" sizes="(max-width: 600px) calc(100vw - 44px), (max-width: 900px) calc(100vw - 64px), 688px" width="1440" height="960" loading="lazy" decoding="async" alt="Two groups of everyday dishes sit on an oak kitchen shelf with a wide empty stretch between them." />
-  <figcaption><span>Cluster everyday dishes at the ends of the shelf and leave the middle open.</span><small>Illustration made with AI</small></figcaption>
+  <figcaption><span>Group everyday dishes at the ends of the shelf and leave the middle open.</span><small>Illustration made with AI</small></figcaption>
 </figure>
 
-<!-- [ADD YOUR PHOTO: your open shelves, straight on, styled with the 70-30 rule] {file: photo-1} -->
+<!-- [ADD YOUR PHOTO: your open shelves, straight on, with your everyday dishes on them] {file: photo-1} -->
 
-## Styling by Category
+## What they cost you in cleaning
 
-### Ceramics & Dishware
-Stack plates to save space and add height variation. Group bowls by color if you have them, or by size if you're working with white-on-white.
+Once a week, lift one group, wipe under it and put it back, then do the next. With three groups on a shelf that is quick. With fifteen separate things it isn't, and that is the best reason to leave things off.
 
-Hang mugs on small brass hooks for visual interest. Pro move: hang 3-5 mugs, not 12. Shows intentionality.
+Anything that hasn't moved since last week goes in the sink before it goes back up. If the same thing ends up in the sink twice, give it a place in a cabinet.
 
-### Glassware
-Group drinking glasses together in one area. Let them breathe—no need to cram them in. The negative space around glass actually makes it look more luxe.
-
-Drink-ware should be your most neutral zone. No patterned drinking glasses on view shelves; save those for the cabinet.
-
-### Cookbooks
-Display 2-4 books standing upright (spines out if they're beautiful, or facing out if the cover is the best part). Lay one flat if it's oversized. This adds visual depth.
-
-### Small Appliances
-A sleek coffee maker or stand mixer is fine on open shelves *if* it's an appliance you actually use and love the look of. A cluttered toaster oven? Cabinet time.
-
-### Textiles (Linen, Tea Towels)
-Fold neatly (thirds or quarters) and stack 2-3 cloths in the corner of a shelf. This adds color and softness without mess.
-
-### Plants
-A single small potted plant per shelf, never more. Trailing plants (pothos, string of pearls) add lovely visual movement. Tall plants steal height real estate.
+If this sounds like one job too many, hang one shelf instead of three. You still get the open wall, with a third of the wiping.
 
 <!-- [ADD YOUR PHOTO: a close-up of one shelf showing grouped ceramics or glassware] {file: photo-2} -->
 
-## The Maintenance Reality
+## Mistakes that are hard to undo
 
-Open shelving needs tidying once a week minimum, more if you cook heavily. Dust settles on everything. Grease builds up if you cook with high heat.
+- **A shelf that is too shallow.** Measure the plate before you order the shelf.
+- **A shelf beside the stove.** It will be the one you clean most.
+- **Only one stud behind a long shelf.** Plates are heavy. Place the shelf so its brackets reach two studs.
+- **Every mug you own.** Four to six come out. The rest stay in a cabinet.
+- **Taking down every cabinet at once.** The wall behind them is often unpainted or untiled, so a small job turns into a big one. Start with one cabinet.
 
-**The honest maintenance schedule:**
-- Weekly wipe-down: Takes 10 minutes with a microfiber cloth
-- Monthly deep clean: Remove everything, wipe shelves, replace items
-- Seasonal styling refresh: Swap seasonal items (winter whites for spring pastels, etc.)
-
-If you're not willing to do this, open shelving will drive you crazy.
-
-## Common Open Shelving Mistakes (And How to Fix Them)
-
-**Mistake #1: Too Many Mugs**
-Fix: Keep 4-6 mugs on display. Everything else lives in a cabinet.
-
-**Mistake #2: Dusty, Cluttered Look**
-Fix: Reduce items by 30%, increase spacing, commit to weekly dusting.
-
-**Mistake #3: Looks Like A Gift Shop**
-Fix: Remove decorative items. Keep to 20% instead of 30%, and make sure they have function (a pretty bowl you use, a cookbook you actually cook from).
-
-**Mistake #4: Too Matchy-Matchy**
-Fix: All-white shelves are pure minimalist, but they can read sterile. Add one accent color (one terracotta bowl, one sage bowl) to warm it up.
-
-**Mistake #5: Uneven Shelves Visually**
-Fix: If your shelves are physically uneven, this is on your contractor. If they're even but *look* uneven, you're clustering too much on one side. Mirror your arrangement: if you have heavy weight on the left, balance it with something on the right.
-
-## The Hybrid Approach (Best For Real Humans)
-
-Open shelves look great, but not everyone has 30 minutes a week for styling maintenance. Consider this:
-
-- **Top shelf**: Open, fully styled (decorative items + one functional thing)
-- **Middle shelf**: Open, 50-50 functional/decorative
-- **Bottom shelf**: Closed cabinet doors (or the shelf below is cabinets)
-
-This gives you the look of open shelving without the full commitment.
-
-## When Open Shelving Actually Saves Time
-
-Yes, really. If you use your kitchen actively, open shelving accelerates your workflow:
-
-- Grab mugs, bowls, plates without opening doors (faster in the morning)
-- You see what you have (less forgotten condiments)
-- Kids can reach (if shelves are low enough)
-- No cabinet door slams in the morning
-
-The styling maintenance is a trade-off for functional efficiency.
-
-## Final Checklist: Is Your Open Shelving Winning?
-
-- Can you touch every item on your shelves without moving something else? ✓
-- Does the shelf have at least 2-3 inches of breathing room? ✓
-- Are items grouped in clusters (not spread out)? ✓
-- Is your material story consistent? ✓
-- Would you leave your kitchen like this if a friend stopped by? ✓
-
-If you hit all five, your open shelving is functional *and* beautiful.
-
----
-
-Shelves put a second timber into a room that already has a floor and probably a worktop; [how to mix wood tones](/post/how-to-mix-wood-tones/) covers keeping those three in agreement.
-
-**Before choosing open shelves, compare the display space with your everyday storage needs and cleaning routine.**
+Shelves add another wood to a room that may already have a wooden floor and countertop, and [how to mix wood tones](/post/how-to-mix-wood-tones/) shows how to make them agree. For everything that stays behind doors, go on to [small kitchen organization ideas](/post/small-kitchen-organization-ideas/).

@@ -1,0 +1,42 @@
+---
+/* One page for each single-question planner. */
+import ToolLayout from '../../layouts/ToolLayout.astro';
+import Planner from '../../components/Planner.astro';
+import { plannerPages, quickRows } from '../../data/plannerPages';
+import { planners } from '../../planners';
+import { tie } from '../../planners/markup';
+import { defaults } from '../../planners/types';
+
+export const prerender = true;
+
+export function getStaticPaths() {
+  return Object.keys(plannerPages).map((slug) => ({ params: { slug } }));
+}
+
+const slug = Astro.params.slug!;
+const page = plannerPages[slug];
+const planner = planners[slug];
+---
+
+<ToolLayout id={slug} page={page}>
+  <Planner planner={slug} heading="h2" kicker="Your sizes" explain={false} />
+
+  <section slot="answers" aria-labelledby="quick">
+    <h2 id="quick">Quick answers</h2>
+    {page.tables.map((table) => (
+      <figure class="tool-table">
+        <figcaption><strong>{table.caption}</strong>{table.note && <span>{table.note}</span>}</figcaption>
+        <div class="tool-scroll" tabindex="0" role="region" aria-label={table.caption}>
+          <table>
+            <thead><tr>{table.head.map((cell) => <th scope="col">{cell}</th>)}</tr></thead>
+            <tbody>
+              {quickRows(planner, table, (unit, preset) => defaults(planner, unit, preset)).map(([first, ...rest]) => (
+                <tr><th scope="row">{tie(first)}</th>{rest.map((cell) => <td>{tie(cell)}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </figure>
+    ))}
+  </section>
+</ToolLayout>

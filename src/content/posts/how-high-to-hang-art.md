@@ -5,19 +5,19 @@ category: diy-decor
 hideFromSearch: true
 tags: ["wall decor", "measuring", "styling", "living room", "renter-friendly"]
 publishDate: 2026-10-27
-updatedDate: 2026-10-27
+updatedDate: 2027-01-02
 heroImage: "photo-1631510083755-11ecb5172d81"
 heroImageAlt: "Two framed abstract prints hung side by side above a green velvet sofa."
 pinImage: "photo-1631510083755-11ecb5172d81"
 featured: false
 keyTakeaways:
-  - "Hang art so its centre sits about 145 cm (57 in) from the floor — gallery eye level."
+  - "Hang art so its center sits about 145 cm (57 in) from the floor — gallery eye level."
   - "Above furniture, the gap matters more than the rule: leave 15–25 cm between the frame and the sofa back."
   - "A picture should be roughly two-thirds the width of the furniture under it."
   - "In a gallery wall, keep 5–8 cm between frames and treat the whole group as one shape."
 faqs:
   - q: "How high should I hang a picture?"
-    a: "Put the centre of the picture at about 145 cm (57 in) from the floor. That is the height galleries and museums use, because it matches average standing eye level. Measure to the centre of the piece, not the top or the hook — that is the step most people get wrong."
+    a: "Put the center of the picture at about 145 cm (57 in) from the floor. That is the height galleries and museums use, because it matches average standing eye level. Measure to the center of the piece, not the top or the hook — that is the step most people get wrong."
   - q: "How high should art hang above a sofa?"
     a: "Forget the floor measurement here and use the gap instead: 15–25 cm (6–10 in) between the top of the sofa back and the bottom of the frame. Any more and the picture floats away from the furniture; any less and it looks like it is resting on the cushions."
   - q: "How big should a picture above a sofa be?"
@@ -28,11 +28,11 @@ faqs:
     a: "Adhesive picture strips hold light frames, but check the weight rating and the wall finish — they can pull paint off textured or freshly painted walls, and they fail in a steamy bathroom. Weigh the frame first rather than guessing, and test one strip in an inconspicuous spot."
 ---
 
-There is a number for this, and it is 145 cm. Hang the centre of a picture that far off the floor and it will look right in almost any room, because it is where your eyes already are when you are standing up. Galleries use it. Museums use it. Most people, left to themselves, hang art about 20 cm higher than that.
+There is a number for this, and it is 145 cm. Hang the center of a picture that far off the floor and it will look right in almost any room, because it is where your eyes already are when you are standing up. Galleries use it. Museums use it. Most people, left to themselves, hang art about 20 cm higher than that.
 
 ## Measure to the middle
 
-The rule governs the **centre** of the piece, not the top edge and not the hook. That sounds obvious and it is where nearly every mistake comes from.
+The rule governs the **center** of the piece, not the top edge and not the hook. That sounds obvious and it is where nearly every mistake comes from.
 
 The arithmetic:
 
@@ -55,7 +55,7 @@ Leave **15–25 cm (6–10 in)** between the top of the furniture and the bottom
 - Below about 15 cm, the picture looks like it is sitting on the furniture.
 - Above about 25 cm, it floats off on its own and the two stop looking related.
 
-With a standard sofa back at roughly 80–85 cm, this usually lands the picture's centre somewhere near 145 cm anyway. The two rules agree more often than not. When they disagree — a high-backed sofa, a tall headboard — the gap wins.
+With a standard sofa back at roughly 80–85 cm, this usually lands the picture's center somewhere near 145 cm anyway. The two rules agree more often than not. When they disagree — a high-backed sofa, a tall headboard — the gap wins.
 
 Above a bed, the same gap applies, measured from the top of the headboard. [What to put on an empty wall](/post/what-to-put-on-an-empty-wall/) covers what actually belongs there.
 
@@ -63,7 +63,7 @@ Above a bed, the same gap applies, measured from the top of the headboard. [What
 
 A picture under a sofa should be about **two-thirds the width of the sofa**. A 200 cm sofa wants 130–150 cm of art.
 
-That can be one piece, a pair, or nine small frames — what matters is the width of the whole group, not of any one frame. A single A3 print over a three-seater is the single most recognisable sign that nobody measured anything.
+That can be one piece, a pair, or nine small frames — what matters is the width of the whole group, not of any one frame. A single A3 print over a three-seater is the single most recognizable sign that nobody measured anything.
 
 The same ratio works over a console, a bed, a fireplace and a sideboard.
 
@@ -75,7 +75,7 @@ A gallery wall is one object. Design it as a shape first and a set of pictures s
 
 **Keep the gaps even.** 5–8 cm between frames, the same everywhere. Consistent spacing is what lets mismatched frames hang together; uneven spacing makes matching frames look accidental.
 
-**Hang the anchor first.** Pick the largest piece, put its centre at 145 cm, and build outward from it.
+**Hang the anchor first.** Pick the largest piece, put its center at 145 cm, and build outward from it.
 
 **Use paper.** Cut a newspaper rectangle for each frame, mark where its hook falls, and tape them up. Adjust the paper, not the wall. Then nail straight through the mark and tear the paper away.
 
@@ -85,16 +85,16 @@ For a group over a sofa, treat the gallery's overall rectangle as the picture: t
 
 ## Hanging it so it stays up
 
-Weigh the frame. A large framed piece with glass is heavier than it looks, and the difference between a 2 kg and a 7 kg picture is the difference between a pin and a proper wall fixing.
+Weigh the frame. A large framed piece with glass is heavier than it looks, and the difference between a 2 kg and a 7 kg picture is the difference between a pin and a proper wall anchor.
 
-Find out what the wall is: masonry, plasterboard, or plasterboard with a stud behind it. Into a stud is always best. Into plasterboard alone, use an anchor rated above the frame's weight — the [floating shelf checklist](/post/diy-floating-shelves/) explains how to tell the wall types apart and what each one takes.
+Find out what the wall is: masonry, drywall, or drywall with a stud behind it. Into a stud is always best. Into drywall alone, use an anchor rated above the frame's weight — the [floating shelf checklist](/post/diy-floating-shelves/) explains how to tell the wall types apart and what each one takes.
 
 Two hooks spaced apart, rather than one in the middle, keeps a picture level and stops it drifting every time a door slams.
 
 ## Where it goes wrong
 
-- **Measuring to the top of the frame.** It is the centre that sits at 145 cm.
-- **Forgetting the wire drop.** A slack wire lifts the hook position by several centimetres.
+- **Measuring to the top of the frame.** It is the center that sits at 145 cm.
+- **Forgetting the wire drop.** A slack wire lifts the hook position by several centimeters.
 - **Hanging too high.** If in doubt, lower. Almost no picture in a home is hung too low.
 - **One small frame on a big wall.** Scale is two-thirds of the furniture.
 - **Uneven gallery spacing.** Pick a gap and hold it.

@@ -5,9 +5,9 @@ category: diy-decor
 hideFromSearch: true
 tags: ["curtains", "measuring", "styling", "living room", "renter-friendly"]
 publishDate: 2026-10-27
-updatedDate: 2026-10-27
+updatedDate: 2027-01-02
 heroImage: "photo-1754611362309-71297e9f42fd"
-heroImageAlt: "A white living room with grey floor-length curtains hung from a rod close to the ceiling, well above the tall window."
+heroImageAlt: "A white living room with gray floor-length curtains hung from a rod close to the ceiling, well above the tall window."
 pinImage: "photo-1754611362309-71297e9f42fd"
 featured: false
 keyTakeaways:
@@ -48,7 +48,7 @@ An open curtain has to sit somewhere. If the rod stops at the frame, it sits on 
 
 Run the rod **15–25 cm (6–10 in) past the frame on each side**. The open panels stack onto wall instead of window. In a dark room this is the single cheapest way to get more light — see [how to make a dark room brighter](/post/how-to-make-a-dark-room-brighter/) for the rest of it.
 
-Two constraints override the rule. A window close to a corner takes whatever wall is there. And a rod longer than about 150 cm needs a centre support bracket, which means the curtains cannot draw all the way across in one pass unless you use a track or a bracket the rings pass over.
+Two constraints override the rule. A window close to a corner takes whatever wall is there. And a rod longer than about 150 cm needs a center support bracket, which means the curtains cannot draw all the way across in one pass unless you use a track or a bracket the rings pass over.
 
 ## Width again: how much fabric
 
@@ -71,15 +71,15 @@ Then decide the finish before you order:
 | Breaking | 2–5 cm of fabric resting on the floor | Heavy linen, velvet, a softer room |
 | Puddling | 10 cm or more | Bedrooms and formal rooms; not where a door, pet or walkway crosses |
 
-Ready-made curtains come in fixed drops — commonly 137, 183, 229 and 274 cm (54, 72, 90 and 108 in). Measure first, then buy the next length up and hem, rather than the length down and hope.
+Ready-made curtains come in fixed lengths: commonly 63, 72, 84, 95 and 108 in in the US, and 137, 183, 228, 245 and 274 cm elsewhere. See whether moving the rod a little makes one of them fit. If not, buy the next length up and hem it, rather than the length down and hope.
 
 <!-- [ADD YOUR PHOTO: the finished curtains, drawn open, showing the stack on the wall] {file: photo-2} -->
 
 ## Fitting the brackets
 
-Mark the rod height first, then use a spirit level across to the second bracket — windows and ceilings are often not level, and a curtain follows the rod, which makes any error obvious.
+Mark the rod height first, then use a level across to the second bracket — windows and ceilings are often not level, and a curtain follows the rod, which makes any error obvious.
 
-Check what the wall is made of before you drill. Plasterboard needs the right anchor for the load; a curtain plus a lined panel on a long rod is heavier than people expect, and a bracket pulling out takes a chunk of wall with it. The [floating shelf checklist](/post/diy-floating-shelves/) covers how to identify a wall type and choose a fixing, and the same checks apply here.
+Check what the wall is made of before you drill. Drywall needs the right anchor for the load; a curtain plus a lined panel on a long rod is heavier than people expect, and a bracket pulling out takes a chunk of wall with it. The [floating shelf checklist](/post/diy-floating-shelves/) covers how to identify a wall type and choose an anchor, and the same checks apply here.
 
 ## Where it usually goes wrong
 

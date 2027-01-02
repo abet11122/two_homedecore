@@ -4,7 +4,7 @@ description: "Small kitchen organization by zone: cabinet risers, vertical pan s
 category: kitchen
 tags: ["kitchen organization", "small kitchen", "kitchen storage", "organization", "small spaces"]
 publishDate: 2026-10-11
-updatedDate: 2026-10-24
+updatedDate: 2027-01-02
 heroImage: "pexels-8580742"
 heroImageAlt: "An open white kitchen cabinet with jars of grains and peas above clear containers of pasta and dry food"
 pinImage: "pexels-8580742"
@@ -78,9 +78,9 @@ Adjustable drawer dividers keep spatulas, whisks and peelers separate. Measure t
 
 A pan organizer rack holds frying pans on their sides like files, so you can pull one out without lifting the rest. It works in a base cabinet 30 cm or wider. Lids go on a lid rack or a rail inside the cabinet door.
 
-### 7. Put oils and spices beside the hob
+### 7. Put oils and spices beside the stove
 
-Keep everyday oils, salt and pepper on a small tray next to the stove, and spices in a drawer insert or a tiered riser in the nearest cabinet. Heat and light shorten the life of spices, so avoid storing them directly above the hob.
+Keep everyday oils, salt and pepper on a small tray next to the stove, and spices in a drawer insert or a tiered riser in the nearest cabinet. Heat and light shorten the life of spices, so avoid storing them directly above the stove.
 
 ### 8. Add a turntable for bottles
 
@@ -94,7 +94,7 @@ Under-sink space is split by the trap. Use two narrow bins or a U-shaped organiz
 
 Store cleaning products in a cabinet with a child lock if there are young children in the house.
 
-### 10. Hang tea towels and gloves inside a door
+### 10. Hang dish towels and gloves inside a door
 
 Small adhesive or over-door hooks inside the sink cabinet hold rubber gloves and a drying cloth. Check the door still closes.
 
@@ -118,11 +118,11 @@ If your dry goods live on open shelves, the same grouping rules apply — see [o
 
 ### 14. Use the inside of cabinet doors
 
-Door-mounted racks hold lids, foil, cling film, measuring spoons and a small chopping board. Measure the depth between the door and the shelf edge — usually only 5–8 cm — and the clearance around the hinges.
+Door-mounted racks hold lids, foil, plastic wrap, measuring spoons and a small cutting board. Measure the depth between the door and the shelf edge — usually only 5–8 cm — and the clearance around the hinges.
 
 ### 15. Hang mugs and tools on a rail
 
-A wall rail with S-hooks under a wall cabinet or along the splashback holds mugs, ladles, a sieve and a tea towel. It frees a whole cabinet shelf. Screw it into studs or use fixings rated for the load.
+A wall rail with S-hooks under a wall cabinet or along the backsplash holds mugs, ladles, a sieve and a dish towel. It frees a whole cabinet shelf. Screw it into studs or use fasteners rated for the load.
 
 ### 16. Consider a toe-kick drawer (owners)
 
@@ -130,7 +130,7 @@ The space under base cabinets, behind the kick plate, is usually 8–10 cm tall.
 
 ### 17. Slide a rolling cart into a narrow gap
 
-A 12–20 cm wide rolling cart fits between the fridge and the wall or beside the cooker. It holds oils, spices, cans or cleaning supplies. Measure the gap at its narrowest point, including skirting and any hose or cable. Inside the fridge, [small fridge organization](/post/small-fridge-organization/) sorts food by the coldest and warmest shelves.
+A 12–20 cm wide rolling cart fits between the fridge and the wall or beside the stove. It holds oils, spices, cans or cleaning supplies. Measure the gap at its narrowest point, including the baseboard and any hose or cable. Inside the fridge, [small fridge organization](/post/small-fridge-organization/) sorts food by the coldest and warmest shelves.
 
 ## Set a Counter Limit
 
@@ -140,7 +140,7 @@ Decide how many things can stay on the counter — two or three is a good target
 - **Buying organizers before decluttering.** You'll organize things you don't use.
 - **Measuring the interior but not the opening.**
 - **Deep bins at the back of deep cabinets.** Use pull-outs or turntables instead.
-- **Storing spices above the hob.** Heat dulls them.
+- **Storing spices above the stove.** Heat dulls them.
 - **Every appliance on the counter.** Set a limit.
 
 ## Give It a Week
@@ -149,4 +149,4 @@ Notice what you keep leaving out. If it's used daily, give it a home within a st
 
 <!-- [ADD YOUR PHOTO: your kitchen after organizing, from the same angle as the before photo] {file: photo-3} -->
 
-Have open shelves? [Open shelving styling](/post/kitchen-open-shelving-styling/) covers what to keep on them. To mount shelves or rails, use the [floating shelf checklist](/post/diy-floating-shelves/), and for the rest of the flat, [small apartment organization ideas](/post/small-apartment-organization-ideas/).
+Have open shelves? [Open shelving styling](/post/kitchen-open-shelving-styling/) covers what to keep on them. To mount shelves or rails, use the [floating shelf checklist](/post/diy-floating-shelves/), and for the rest of the home, [small apartment organization ideas](/post/small-apartment-organization-ideas/).

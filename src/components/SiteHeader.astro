@@ -6,6 +6,7 @@ const PRIMARY_CATEGORIES = CATEGORIES.filter((c) => c.primary);
 const SECONDARY_CATEGORIES = CATEGORIES.filter((c) => !c.primary);
 const { currentCategory } = Astro.props;
 const isArticle = Astro.url.pathname.startsWith('/post/');
+const inPlanners = Astro.url.pathname.startsWith('/tools/');
 ---
 
 <header class:list={['masthead site-masthead', { 'reading-masthead': isArticle }]}>
@@ -26,6 +27,7 @@ const isArticle = Astro.url.pathname.startsWith('/post/');
             <p class="mobile-menu-title">A room for every idea.</p>
           </div>
           <a href="/" class="mobile-home-link" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>The home edit <span aria-hidden="true">&nearr;</span></a>
+          <a href="/tools/" class="mobile-home-link" aria-current={inPlanners ? 'page' : undefined}>Free room planners <span aria-hidden="true">&nearr;</span></a>
           <div class="mobile-category-links">
             {CATEGORIES.map(c => (
               <a href={'/category/' + c.slug + '/'} aria-current={currentCategory === c.slug ? 'page' : undefined}>
@@ -65,6 +67,7 @@ const isArticle = Astro.url.pathname.startsWith('/post/');
   <nav class="room-navigation" aria-label="Primary">
     <a href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>The home edit</a>
     {PRIMARY_CATEGORIES.map(c => <a href={'/category/' + c.slug + '/'} aria-current={currentCategory === c.slug ? 'page' : undefined}>{c.name}</a>)}
+    <a href="/tools/" aria-current={inPlanners ? 'page' : undefined}>Planners</a>
     <details data-menu>
       <summary>More inspiration <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" aria-hidden="true"><path d="m2 4 4 4 4-4"/></svg></summary>
       <div class="more-room-panel">

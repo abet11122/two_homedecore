@@ -1,0 +1,86 @@
+/* The /tools/ pages: one planner each, and the page that lists them. */
+.tool-page { padding-block: 23px 40px; }
+.tool-head { max-width: 46rem; margin-top: 30px; }
+.tool-head h1 { color: #303729; font-size: clamp(2rem, 3.6vw, 3.1rem); font-weight: 500; line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+.tool-head p { margin-top: 18px; color: #4f5146; font-size: 18px; line-height: 1.7; }
+.tool-page > .planner { margin-block: 34px 56px; }
+
+.tool-notes { display: grid; gap: 46px; max-width: 46rem; color: #393b31; font-size: 17px; line-height: 1.75; }
+.tool-notes > div { min-width: 0; }
+.tool-notes section + section { margin-top: 46px; }
+@media (min-width: 1000px) { .tool-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 64px; max-width: none; } }
+.tool-notes h2, .tool-guides h2, .tool-examples h2 { color: #303729; font-size: clamp(1.55rem, 2.3vw, 1.95rem); font-weight: 500; line-height: 1.25; letter-spacing: -.025em; }
+.tool-notes ol { display: grid; gap: 12px; margin-top: 18px; padding-left: 1.5em; list-style: decimal; }
+.tool-notes ol li { padding-left: .35em; }
+.tool-notes ol li::marker { color: #626b4a; font-weight: 600; }
+.tool-method { margin-top: 18px; border-top: 1px solid #dedbd0; }
+.tool-method > div { padding: 16px 0; border-bottom: 1px solid #dedbd0; }
+.tool-method dt { color: #303729; font-weight: 600; line-height: 1.5; }
+.tool-method dd { margin-top: 4px; color: #4f5146; font-size: 16px; line-height: 1.7; }
+.tool-sources { display: grid; gap: 10px; margin-top: 16px; font-size: 16px; }
+.tool-sources a { color: #344b3c; font-weight: 500; text-decoration: underline; text-decoration-color: #9aa386; text-underline-offset: 4px; }
+
+.tool-table { margin-top: 20px; }
+.tool-table + .tool-table { margin-top: 32px; }
+.tool-table figcaption strong { display: block; color: #303729; font-weight: 600; }
+.tool-table figcaption span { display: block; color: #625e52; font-size: 15px; line-height: 1.6; }
+.tool-scroll { margin-top: 12px; overflow-x: auto; }
+.tool-table table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; text-align: left; }
+.tool-table :is(th, td) { min-width: 104px; padding: 11px 12px; border-bottom: 1px solid #dedfd3; vertical-align: top; }
+.tool-table thead th { background: #eceee3; border-bottom-color: #bdc3ad; color: #4b5339; font-size: 13px; font-weight: 600; }
+.tool-table tbody th { color: #303729; font-weight: 600; }
+
+.tool-guides { margin-top: 64px; padding-top: 40px; border-top: 1px solid #dedbd0; }
+.tool-cards { display: grid; gap: 34px 30px; margin-top: 26px; }
+@media (min-width: 700px) { .tool-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tool-more { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 48px; padding-top: 18px; border-top: 1px solid #dedbd0; font-size: 15px; }
+.tool-more span { color: #625e52; }
+.tool-more a { display: inline-flex; align-items: center; min-height: 44px; color: #344b3c; font-weight: 500; text-decoration: underline; text-decoration-color: #9aa386; text-underline-offset: 4px; }
+
+/* A card for each planner, with its own drawing as the picture. */
+.tool-group { margin-top: 46px; }
+.tool-group h2 { padding-bottom: 12px; border-bottom: 1px solid #dedbd0; color: #303729; font-size: clamp(1.4rem, 2vw, 1.7rem); font-weight: 500; letter-spacing: -.02em; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 30px 26px; margin-top: 22px; }
+.tool-card { position: relative; display: flex; flex-direction: column; min-width: 0; }
+.tool-card .planner-art {
+  display: grid; place-items: center; height: 232px; padding: 12px; overflow: hidden;
+  background: #fbf8f4; background-image: linear-gradient(#eeebe1 1px, transparent 1px), linear-gradient(90deg, #eeebe1 1px, transparent 1px); background-size: 20px 20px;
+  border: 1px solid #dedbd0; border-top: 3px solid #555c43; border-radius: 3px;
+}
+.tool-card .planner-art svg { display: block; width: 100%; height: 100%; }
+.tool-card h3 { margin-top: 15px; color: #303729; font: 600 18px/1.35 Inter, 'Inter Fallback', sans-serif; letter-spacing: -.015em; }
+.tool-card h3 a::after { content: ''; position: absolute; inset: 0; }
+.tool-card h3 a:focus-visible { outline: 0; box-shadow: none; }
+.tool-card:focus-within:has(a:focus-visible) { outline: 2px solid #b05b38; outline-offset: 5px; }
+.tool-card:hover h3 { text-decoration: underline; text-decoration-color: #9aa386; text-underline-offset: 4px; }
+.tool-card p { margin-top: 5px; color: #55584c; font-size: 15px; line-height: 1.6; }
+
+/* The room planner comes first on the list, at twice the size. */
+.tool-feature { display: grid; gap: 26px 44px; align-items: center; margin-top: 38px; padding: 20px; background: #f3f0e6; border-radius: 3px; }
+.tool-feature .room-plan, .tool-rooms .room-plan { padding: 12px; background: #fbf8f4; border: 1px solid #dedbd0; border-radius: 3px; }
+.tool-feature .room-plan svg { max-width: 430px; margin: 0 auto; }
+.tool-feature h2 { color: #303729; font-size: clamp(1.7rem, 2.6vw, 2.2rem); font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
+.tool-feature p { margin-top: 14px; color: #4f5146; font-size: 17px; line-height: 1.7; }
+.tool-button { display: inline-flex; align-items: center; min-height: 48px; margin-top: 22px; padding: 12px 22px; background: #344b3c; border-radius: 3px; color: #fff; font-size: 16px; font-weight: 600; }
+.tool-button:hover { background: #243b2d; color: #fff; }
+@media (min-width: 820px) { .tool-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 34px; } }
+
+.tool-rooms { display: grid; gap: 34px 26px; margin-top: 22px; }
+.tool-rooms figure { min-width: 0; }
+.tool-rooms figcaption { margin-top: 13px; font-size: 16px; line-height: 1.65; }
+.tool-rooms strong { display: block; color: #303729; font-weight: 600; }
+.tool-rooms span { display: block; margin-top: 3px; color: #4f5146; }
+.tool-rooms a { display: inline-flex; align-items: center; min-height: 32px; margin-top: 6px; color: #344b3c; font-weight: 500; text-decoration: underline; text-decoration-color: #9aa386; text-underline-offset: 4px; }
+.tool-examples { margin-top: 56px; }
+@media (min-width: 760px) { .tool-rooms { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.tool-card-room .room-plan { display: grid; place-items: center; height: 232px; padding: 12px; background: #fbf8f4; border: 1px solid #dedbd0; border-top: 3px solid #555c43; border-radius: 3px; }
+.tool-card-room svg { width: 100%; height: 100%; }
+
+@media (max-width: 600px) {
+  .tool-head { margin-top: 22px; }
+  .tool-head p { font-size: 17px; }
+  .tool-page > .planner { margin-block: 26px 44px; }
+  .tool-notes { font-size: 16px; }
+  .tool-card .planner-art { height: 205px; }
+}

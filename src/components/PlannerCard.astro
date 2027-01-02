@@ -1,0 +1,26 @@
+---
+/* A planner as a card: its drawing at the usual sizes, its name and one line. */
+import '../styles/planner.css';
+import '../styles/tools.css';
+import RoomPlan from './RoomPlan.astro';
+import { planners } from '../planners';
+import { defaults } from '../planners/types';
+
+interface Props {
+  id: string;
+  name: string;
+  blurb: string;
+}
+
+const { id, name, blurb } = Astro.props;
+const planner = planners[id];
+const values = planner && defaults(planner, 'cm');
+---
+
+<article class="tool-card">
+  {planner
+    ? <div class="planner-art" aria-hidden="true" set:html={planner.draw(values, planner.calc(values, 'cm'), 'cm')} />
+    : <div class="tool-card-room" aria-hidden="true"><RoomPlan room="bedroom" /></div>}
+  <h3><a href={`/tools/${id}/`}>{name}</a></h3>
+  <p>{blurb}</p>
+</article>

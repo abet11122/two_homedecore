@@ -4,7 +4,7 @@ description: "A minimalist small living room: what to keep, layout measurements,
 category: "living-room"
 tags: ["minimalism", "living rooms", "declutter", "small spaces", "living room styling"]
 publishDate: 2026-08-20
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "pexels-7561276"
 heroImageAlt: "A white sofa with one patterned cushion, a round mirror, a framed print and a large potted plant against a white wall"
 pinImage: "pexels-7561276"
@@ -19,7 +19,7 @@ faqs:
   - q: "What is a minimalist living room?"
     a: "A living room with only the furniture and objects you use or love, arranged with plenty of open space around them. It usually has a neutral palette, clean-lined furniture, closed storage for everyday clutter, and one or two decorative pieces rather than many."
   - q: "How do I make a minimalist living room feel warm, not cold?"
-    a: "Add texture (linen, wool, bouclé), natural wood, one or two plants, and warm 2700K lamps at different heights. A rug that covers most of the seating area softens hard floors. Cold minimalism usually comes from grey-white palettes, shiny surfaces and only an overhead light."
+    a: "Add texture (linen, wool, bouclé), natural wood, one or two plants, and warm 2700K lamps at different heights. A rug that covers most of the seating area softens hard floors. Cold minimalism usually comes from gray-white palettes, shiny surfaces and only an overhead light."
   - q: "How far should a coffee table be from the sofa?"
     a: "About 40–45 cm (16–18 in) — close enough to reach a drink, far enough to walk past your knees. Choose a coffee table about two-thirds the length of the sofa."
   - q: "How do I start decluttering a living room?"
@@ -84,7 +84,7 @@ Pull the sofa a little off the wall if you can — even 10 cm makes a room feel 
 **A 70-25-5 split:**
 
 - **70% base:** off-white, warm white, soft greige or pale stone on walls and large surfaces.
-- **25% secondary:** a darker neutral from the same family — oatmeal, taupe, warm grey, or natural wood.
+- **25% secondary:** a darker neutral from the same family — oatmeal, taupe, warm gray, or natural wood.
 - **5% accent:** one color, used once or twice — in a cushion, a vase, a piece of art.
 
 Warm whites feel softer than bright cool whites, especially in north-facing rooms. Test sample pots on two walls before committing.
@@ -143,7 +143,7 @@ Minimalism is a habit, not a one-time makeover:
 ## Why Minimal Rooms Feel Cold (and Other Traps)
 - **Too few lamps.** One ceiling light makes minimal rooms feel cold.
 - **No closed storage.** Clutter has to go somewhere.
-- **All-grey everything.** Warm neutrals and wood feel more inviting.
+- **All-gray everything.** Warm neutrals and wood feel more inviting.
 - **A rug that's too small.** It makes the room look sparse rather than calm.
 - **Getting rid of things you use.** Minimalism should make life easier, not harder.
 

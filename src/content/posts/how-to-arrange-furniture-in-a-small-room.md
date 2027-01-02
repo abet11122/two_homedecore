@@ -5,14 +5,14 @@ category: small-spaces
 hideFromSearch: true
 tags: ["furniture layout", "small spaces", "living room", "measuring", "small apartments"]
 publishDate: 2026-10-27
-updatedDate: 2026-10-27
+updatedDate: 2027-01-02
 heroImage: "photo-1502672023488-70e25813eb80"
 pinImage: "photo-1502672023488-70e25813eb80"
 featured: false
 keyTakeaways:
   - "Keep main walkways 75–90 cm wide and secondary routes at least 60 cm."
   - "Leave 40–45 cm between the sofa and the coffee table — close enough to reach, far enough to pass."
-  - "Pulling furniture a few centimetres off the wall makes a small room feel larger, not smaller."
+  - "Pulling furniture a few centimeters off the wall makes a small room feel larger, not smaller."
   - "One large piece beats three small ones; visible legs make a room read as more open."
 faqs:
   - q: "How much space do you need to walk between furniture?"
@@ -20,14 +20,14 @@ faqs:
   - q: "How far should a coffee table be from the sofa?"
     a: "40–45 cm (16–18 in). That is close enough to put a cup down without standing up, and wide enough to walk through. Much closer and people knock their shins; much further and the table stops being useful from the seat."
   - q: "Should furniture be against the wall in a small room?"
-    a: "Not flat against it. Pulling a sofa 5–10 cm off the wall makes a room look considered rather than lined up, and the gain in perceived space is bigger than the few centimetres you lose. Genuinely tiny rooms are the exception — there, use the wall and save the floor."
+    a: "Not flat against it. Pulling a sofa 5–10 cm off the wall makes a room look considered rather than lined up, and the gain in perceived space is bigger than the few centimeters you lose. Genuinely tiny rooms are the exception — there, use the wall and save the floor."
   - q: "How do I arrange a long narrow living room?"
     a: "Stop treating it as one room. Split it into two zones along its length — seating at one end, a desk, dining table or reading corner at the other — and let a rug define each. Float the sofa across the width rather than running everything down the long walls, which only makes the corridor effect worse."
   - q: "Does bigger furniture make a small room look smaller?"
     a: "Usually the opposite. One properly sized sofa reads as calm; three small pieces read as clutter. What matters is the footprint and the visual weight — a sofa on visible legs with a slim arm takes the same floor as a bulky one but looks far lighter."
 ---
 
-Begin with the routes, not the furniture. Walk the room the way you normally do — door to window, door to sofa, sofa to kitchen — and mark those lines. Everything else gets arranged around them, because a layout that looks good on paper and blocks the path to the window will be undone within a fortnight.
+Begin with the routes, not the furniture. Walk the room the way you normally do — door to window, door to sofa, sofa to kitchen — and mark those lines. Everything else gets arranged around them, because a layout that looks good on paper and blocks the path to the window will be undone within a two weeks.
 
 ## The measurements that decide it
 
@@ -54,11 +54,11 @@ If the room genuinely has two — a fireplace and a TV on different walls — pi
 
 ## Come off the walls
 
-The instinct in a small room is to push every piece flat against a wall to keep the middle clear. It feels like it should create space. It produces a room that looks like a waiting area, with a useless void in the centre and no sense of enclosure anywhere.
+The instinct in a small room is to push every piece flat against a wall to keep the middle clear. It feels like it should create space. It produces a room that looks like a waiting area, with a useless void in the center and no sense of enclosure anywhere.
 
 **Pull the sofa 5–10 cm off the wall.** That is all. The shadow behind it reads as depth, the piece stops looking stuck on, and the room looks more deliberate. You lose almost no floor.
 
-In a genuinely tiny room — a box bedroom, a 3 × 3 m sitting room — this one does not apply. There, use the walls and save every centimetre of floor.
+In a genuinely tiny room — a box bedroom, a 3 × 3 m sitting room — this one does not apply. There, use the walls and save every centimeter of floor.
 
 ## Make the furniture look lighter
 
@@ -90,7 +90,7 @@ Split it into two zones instead. Seating at one end, something else at the other
 
 Cut the footprint of each major piece out of newspaper and lay the shapes on the floor. Live with them for a day. Walk the routes, open the doors, pull a chair out.
 
-It takes twenty minutes, and it is the difference between knowing a layout works and finding out after you have dragged a sofa across the room twice.
+Or try it on screen first: the [room planner](/tools/room-planner/) checks the doors, the drawers and the ways through for you. The paper version takes twenty minutes, and it is the difference between knowing a layout works and finding out after you have dragged a sofa across the room twice.
 
 Check the door swings while you are at it — internal doors, wardrobe doors, the oven door if the room includes a kitchen.
 
@@ -106,4 +106,4 @@ Check the door swings while you are at it — internal doors, wardrobe doors, th
 - **Skirted furniture in a small room.** Legs show the floor.
 - **Running everything down a long room's long walls.** Float across it instead.
 
-Once the layout works, the rug has to match it — [what size rug do you need](/post/what-size-rug-do-i-need/) covers which sizes catch which furniture. For the rest of the flat, [small studio apartment ideas](/post/small-studio-apartment-ideas/) and [small apartment organization ideas](/post/small-apartment-organization-ideas/) carry on from here.
+Once the layout works, the rug has to match it — [what size rug do you need](/post/what-size-rug-do-i-need/) covers which sizes catch which furniture. For the rest of the home, [small studio apartment ideas](/post/small-studio-apartment-ideas/) and [small apartment organization ideas](/post/small-apartment-organization-ideas/) carry on from here.

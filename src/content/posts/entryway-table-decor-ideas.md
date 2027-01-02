@@ -4,7 +4,7 @@ description: "Style an entryway table that still works as a drop zone: console d
 category: "entryway"
 tags: ["entryway", "console table", "styling", "seasonal decor"]
 publishDate: 2026-08-28
-updatedDate: 2026-11-13
+updatedDate: 2027-01-02
 heroImage: "pexels-30358305"
 heroImageAlt: "A slim console table by a staircase, with a tall vase of flowers, a small plant and a round mirror above"
 pinImage: "pexels-30358305"
@@ -26,10 +26,10 @@ faqs:
   - q: "What should go in an entryway tray?"
     a: "Only the things you grab on the way out: keys, sunglasses, earbuds. Post, receipts and coins need their own home — a wall file or a drawer — or they take over the tray within a week."
   - q: "How do I style an entryway table for the seasons?"
-    a: "Keep the lamp and the tray all year and swap two things: what's in the vase (blossom in spring, greenery in summer, dried grasses in autumn, evergreen in winter) and one small object. That's the whole refresh, and it takes five minutes."
+    a: "Keep the lamp and the tray all year and swap two things: what's in the vase (blossom in spring, greenery in summer, dried grasses in fall, evergreen in winter) and one small object. That's the whole refresh, and it takes five minutes."
 ---
 
-An entryway table has two jobs: it's the first surface anyone sees, and it's where keys and post land when you come in. Styling it means doing both. Check that the table fits the hall, then use three objects at three heights grouped in a triangle — a lamp or tall vase, a stack of books, a tray for keys — with a mirror two-thirds the table's width above it and a third of the surface left clear.
+An entryway table has two jobs: it's the first surface anyone sees, and it's where keys and mail land when you come in. Styling it means doing both. Check that the table fits the hall, then use three objects at three heights grouped in a triangle — a lamp or tall vase, a stack of books, a tray for keys — with a mirror two-thirds the table's width above it and a third of the surface left clear.
 
 <!-- [ADD YOUR PHOTO: your entryway table before styling] {file: photo-1} -->
 
@@ -44,7 +44,7 @@ A beautifully styled table that people walk into isn't working. Measure the hall
 | 120–140 cm | 30–40 cm | A standard narrow console |
 | Over 140 cm | 40 cm or more | A console with baskets or a stool underneath |
 
-**Height:** most consoles are 70–80 cm tall, about hip height, so you can drop keys without bending. **Power:** check for a socket, or choose a rechargeable cordless lamp. If no table fits, see the wall-shelf option further down; [narrow hallway decor ideas](/post/narrow-hallway-decor-ideas/) covers halls where nothing can stand on the floor.
+**Height:** most consoles are 70–80 cm tall, about hip height, so you can drop keys without bending. **Power:** check for an outlet, or choose a rechargeable cordless lamp. If no table fits, see the wall-shelf option further down; [narrow hallway decor ideas](/post/narrow-hallway-decor-ideas/) covers halls where nothing can stand on the floor.
 
 ## The three-height layout
 
@@ -69,9 +69,9 @@ A mirror is the better choice in a dark or narrow entry: it doubles the light fr
 
 ## Three layouts to choose from
 
-**Lamp at one end.** The most reliable. Lamp at one end, a stack of books with a small object on top at the other, the key tray in the middle towards the front. Warm light at that height, 2700K, is what makes an entry feel welcoming after dark.
+**Lamp at one end.** The most reliable. Lamp at one end, a stack of books with a small object on top at the other, the key tray in the middle toward the front. Warm light at that height, 2700K, is what makes an entry feel welcoming after dark.
 
-**Symmetrical pair.** Two matching lamps or vases at either end, one object in the center, under a large mirror. Calm and formal. It leaves less room for daily things, so pair it with a drawer or a basket underneath for keys and post.
+**Symmetrical pair.** Two matching lamps or vases at either end, one object in the center, under a large mirror. Calm and formal. It leaves less room for daily things, so pair it with a drawer or a basket underneath for keys and mail.
 
 **Tall vase to one side.** A large vase of dried stems — pampas, eucalyptus, branches — at one end, the tray and a short stack of books at the other. The easiest to change with the seasons, since changing the stems changes the season.
 
@@ -99,7 +99,7 @@ Keep the lamp and the tray in place all year. Change only two things:
 | --- | --- | --- |
 | Spring | Tulips or blossom branches | A pale candle |
 | Summer | Greenery in clear glass | A shell or a bright bowl |
-| Autumn | Dried grasses | Amber glass or a small pumpkin |
+| Fall | Dried grasses | Amber glass or a small pumpkin |
 | Winter | Evergreen sprigs | Brass candlesticks or a bowl of pinecones |
 
 In December the same framework stretches to the door and the walls: [Christmas entryway ideas](/post/christmas-entryway-ideas/) shows how without blocking the route.

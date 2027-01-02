@@ -5,7 +5,7 @@ category: living-room
 hideFromSearch: true
 tags: ["rugs", "measuring", "living room", "styling", "small spaces"]
 publishDate: 2026-10-27
-updatedDate: 2026-10-27
+updatedDate: 2027-01-02
 heroImage: "photo-1617103996702-96ff29b1c467"
 heroImageAlt: "A bright living room with a large red patterned rug under the sofa, armchairs and round coffee table."
 pinImage: "photo-1617103996702-96ff29b1c467"
@@ -48,7 +48,7 @@ Whichever you pick, apply it to *everything* in the seating group. A sofa on the
 
 Once the rug catches the furniture, look at the other edge. You want a visible band of floor between the rug and the wall — **45–75 cm (18–30 in)** in a normal room. That margin is what makes the rug read as a deliberate island rather than a failed carpet.
 
-In a small flat you will not get 45 cm, and that is fine. Twenty to thirty centimetres still does the job. What does not work is a rug running to the skirting board on every side.
+In a small apartment you will not get 45 cm, and that is fine. Twenty to thirty centimeters still does the job. What does not work is a rug running to the baseboard on every side.
 
 If the room is awkward, the margin is also the thing to sacrifice first. Catching the furniture legs matters more.
 
@@ -57,7 +57,7 @@ If the room is awkward, the margin is also the thing to sacrifice first. Catchin
 | Size (cm) | Size (ft) | Usually works for |
 | --- | --- | --- |
 | 120 × 170 | 4 × 5'7" | A reading chair and a side table; a hallway landing spot |
-| 160 × 230 | 5'3" × 7'7" | A small flat's sofa with front legs on, with a tight margin |
+| 160 × 230 | 5'3" × 7'7" | A small apartment's sofa with front legs on, with a tight margin |
 | 200 × 300 | 6'7" × 9'10" | The default living room: sofa plus two chairs, front legs on |
 | 240 × 340 | 7'10" × 11'2" | A larger room, all legs on, or a dining table up to about 90 × 180 |
 | 300 × 400 | 9'10" × 13'1" | Open-plan zoning, or a big room with all legs on |
@@ -72,13 +72,13 @@ Measure the table. Add **60 cm (24 in) on every side**. That is roughly how far 
 
 A 90 × 180 cm table needs about 210 × 300 cm. A round table of 120 cm diameter needs about 240 cm across, round or square.
 
-In a small flat where the dining table shares the living room, it is usually better to skip the rug under the table entirely than to put a too-small one there. [Zoning a studio](/post/small-studio-apartment-ideas/) covers how to handle a room doing two jobs at once.
+In a small apartment where the dining table shares the living room, it is usually better to skip the rug under the table entirely than to put a too-small one there. [Zoning a studio](/post/small-studio-apartment-ideas/) covers how to handle a room doing two jobs at once.
 
 ## Bedrooms: three options
 
 A bedroom rug is mostly about what your feet land on in the morning, so measure outward from the bed.
 
-**One large rug, crosswise.** Set it under the lower two-thirds of the bed — not under the headboard or the bedside tables — so it extends 45–60 cm beyond both sides and the foot. A 200 × 300 cm suits a double or queen; a king usually wants 240 × 340.
+**One large rug, crosswise.** Set it under the lower two-thirds of the bed — not under the headboard or the nightstands — so it shows at least 45 cm beyond both sides and the foot. A 200 × 300 cm rug does that for any bed up to 180 cm wide. With 160 × 230 cm, only a twin or a double bed keeps its 45 cm.
 
 **Two runners.** One down each side, roughly 80 × 200 cm. Much cheaper, works well in a narrow room, and gets the warmth exactly where you need it.
 
